@@ -1,1721 +1,0 @@
-%PDF-1.7
-%¡³Å×
-1 0 obj
-<</Pages 2 0 R /Type/Catalog>>
-endobj
-2 0 obj
-<</Count 1/Kids[ 4 0 R ]/Type/Pages>>
-endobj
-3 0 obj
-<</CreationDate(D:20261130230157+00'00')/Creator(PDFium)/Producer(PDFium)>>
-endobj
-4 0 obj
-<</Contents 324 0 R /CropBox[ 0 0 841.896 595.296]/MediaBox[ 0 0 841.896 595.296]/Parent 2 0 R /Resources<</Font 183 0 R /ProcSet[/PDF/Text/ImageC/ImageB]/XObject 322 0 R >>/Type/Page>>
-endobj
-5 0 obj
-[ 6 0 R  7 0 R  8 0 R  9 0 R  10 0 R  11 0 R  12 0 R  13 0 R  14 0 R  15 0 R  16 0 R  17 0 R  18 0 R  19 0 R  20 0 R  21 0 R  22 0 R  23 0 R  24 0 R  25 0 R  26 0 R  27 0 R  28 0 R  29 0 R  30 0 R  31 0 R  32 0 R  33 0 R  34 0 R  35 0 R  36 0 R  37 0 R  38 0 R  39 0 R  40 0 R  41 0 R  42 0 R  43 0 R  44 0 R  45 0 R  46 0 R  47 0 R  48 0 R  49 0 R  50 0 R  51 0 R  52 0 R  53 0 R  54 0 R  55 0 R  56 0 R  57 0 R  58 0 R  59 0 R  60 0 R  61 0 R  62 0 R  63 0 R  64 0 R  65 0 R  66 0 R  67 0 R  68 0 R  69 0 R  70 0 R  71 0 R  72 0 R  73 0 R  74 0 R  75 0 R  76 0 R  77 0 R  78 0 R  79 0 R  80 0 R  81 0 R  82 0 R  83 0 R  84 0 R  85 0 R  86 0 R  87 0 R  88 0 R  89 0 R  90 0 R  91 0 R  92 0 R  93 0 R  94 0 R  95 0 R  96 0 R  97 0 R  98 0 R  99 0 R  100 0 R  101 0 R  102 0 R  103 0 R  104 0 R  105 0 R  106 0 R  107 0 R  108 0 R  109 0 R  110 0 R  111 0 R  112 0 R  113 0 R  114 0 R  115 0 R  116 0 R  117 0 R  118 0 R  119 0 R  120 0 R  121 0 R  122 0 R  123 0 R  124 0 R  125 0 R  126 0 R  127 0 R  128 0 R  129 0 R  130 0 R  131 0 R  132 0 R  133 0 R  134 0 R  135 0 R  136 0 R  137 0 R  138 0 R  139 0 R  140 0 R  141 0 R  142 0 R  143 0 R  144 0 R  145 0 R  146 0 R  147 0 R  148 0 R  149 0 R  150 0 R  151 0 R  152 0 R  153 0 R  154 0 R  155 0 R  156 0 R  157 0 R  158 0 R  159 0 R  160 0 R  161 0 R  162 0 R  163 0 R  164 0 R  165 0 R  166 0 R  167 0 R  168 0 R  169 0 R  170 0 R  171 0 R  172 0 R  173 0 R  174 0 R  175 0 R  176 0 R  177 0 R  178 0 R  179 0 R  180 0 R  181 0 R ]
-endobj
-6 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR02"],\n["Value = +5V"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Description = Power symbol creates a global label with name \\u0022+5V\\u0022"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 88.9197 329.6 112.402 335.392]/Subtype/Link/Type/Annot>>
-endobj
-7 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR037"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 81.7197 314.496 115.145 321.696]/Subtype/Link/Type/Annot>>
-endobj
-8 0 obj
-<</A<</JS(ShM\([\n["Reference = J2"],\n["Value = OSTVN04A150"],\n["Footprint = TerminalBlock:TerminalBlock_Xinya_XY308-2.54-4P_1x04_P2.54mm_Horizontal"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 47.7706 295.056 85.4294 342.592]/Subtype/Link/Type/Annot>>
-endobj
-9 0 obj
-<</A<</JS(ShM\([\n["Reference = #FLG03"],\n["Value = PWR_FLAG"],\n["Description = Special symbol for telling ERC where power comes from"],\n["Keywords = flag power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 88.9197 434 128.173 439.792]/Subtype/Link/Type/Annot>>
-endobj
-10 0 obj
-<</A<</JS(ShM\([\n["Reference = J1"],\n["Value = Barrel_Jack_Switch"],\n["Footprint = Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"],\n["Description = DC Barrel Jack with an internal switch"],\n["Keywords = DC power barrel jack connector"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 38.9421 432.936 90.6579 472.192]/Subtype/Link/Type/Annot>>
-endobj
-11 0 obj
-<</A<</JS(ShM\([\n["Reference = J5"],\n["Value = Conn_02x04_Counter_Clockwise"],\n["Footprint = Connector_IDC:IDC-Header_2x04_P2.54mm_Vertical"],\n["Description = Generic connector, double row, 02x04, counter clockwise pin numbering scheme \\u0028similar to DIP package numbering\\u0029, script generated \\u0028kicad-library-utils/schlib/autogen/connector/\\u0029"],\n["Keywords = connector"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 180.285 216.936 266.115 263.392]/Subtype/Link/Type/Annot>>
-endobj
-12 0 obj
-<</A<</JS(ShM\([\n["Reference = R4"],\n["Value = 10 k\\u03A9, 0.25 W"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 476.514 268.416 517.086 292.192]/Subtype/Link/Type/Annot>>
-endobj
-13 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR043"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 435.628 257.6 457.173 275.976]/Subtype/Link/Type/Annot>>
-endobj
-14 0 obj
-<</A<</JS(ShM\([\n["Reference = U3"],\n["Value = L78M05CV"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Datasheet = https://www.onsemi.cn/PowerSolutions/document/MC7800-D.PDF", "https://www.onsemi.cn/PowerSolutions/document/MC7800-D.PDF"],\n["Description = Positive 1A 35V Linear Regulator, Fixed Output 5V, TO-220"],\n["Keywords = Voltage Regulator 1A Positive"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 196.92 428.616 242.28 472.192]/Subtype/Link/Type/Annot>>
-endobj
-15 0 obj
-<</A<</JS(ShM\([\n["Reference = F1"],\n["Value = 500mA"],\n["Footprint = TReynolds_Sensor_Design:TR_952017100000000_FuseHolder"],\n["Description = Fuse"],\n["Keywords = fuse"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 99.7197 448.776 123.48 472.192]/Subtype/Link/Type/Annot>>
-endobj
-16 0 obj
-<</A<</JS(ShM\([\n["Reference = TP1"],\n["Value = TestPoint"],\n["Footprint = TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"],\n["Description = test point"],\n["Keywords = test point tp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 136.684 450.216 162 473.632]/Subtype/Link/Type/Annot>>
-endobj
-17 0 obj
-<</A<</JS(ShM\([\n["Reference = C3"],\n["Value = 0.1 \\u00B5F"],\n["Footprint = Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"],\n["Description = Unpolarized capacitor"],\n["Keywords = cap capacitor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 108.72 227.016 144.802 250.776]/Subtype/Link/Type/Annot>>
-endobj
-18 0 obj
-<</A<</JS(ShM\([\n["Reference = U1E"],\n["Value = MCP6004"],\n["Footprint = Package_DIP:DIP-14_W7.62mm"],\n["Datasheet = http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf", "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"],\n["Description = 1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"],\n["Keywords = quad opamp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 146.52 212.616 176.859 257.976]/Subtype/Link/Type/Annot>>
-endobj
-19 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR038"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 136.828 196.4 158.373 214.776]/Subtype/Link/Type/Annot>>
-endobj
-20 0 obj
-<</A<</JS(ShM\([\n["Reference = U1A"],\n["Value = MCP6004"],\n["Footprint = Package_DIP:DIP-14_W7.62mm"],\n["Datasheet = http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf", "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"],\n["Description = 1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"],\n["Keywords = quad opamp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 204.12 310.536 249.48 356.992]/Subtype/Link/Type/Annot>>
-endobj
-21 0 obj
-<</A<</JS(ShM\([\n["Reference = TP4"],\n["Value = TestPoint"],\n["Footprint = TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"],\n["Description = test point"],\n["Keywords = test point tp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 228.124 338.616 253.44 370.672]/Subtype/Link/Type/Annot>>
-endobj
-22 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR049"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 298.855 296.496 332.28 303.696]/Subtype/Link/Type/Annot>>
-endobj
-23 0 obj
-<</A<</JS(ShM\([\n["Reference = R9"],\n["Value = 1k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 267.12 309.816 287.567 333.576]/Subtype/Link/Type/Annot>>
-endobj
-24 0 obj
-<</A<</JS(ShM\([\n["Reference = R1"],\n["Value = 40.2k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 214.92 266.96 238.68 288.576]/Subtype/Link/Type/Annot>>
-endobj
-25 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR033"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 208.828 412.4 230.373 430.776]/Subtype/Link/Type/Annot>>
-endobj
-26 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR041"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 240.12 238.896 273.545 246.096]/Subtype/Link/Type/Annot>>
-endobj
-27 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR032"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 248.428 412.4 269.973 430.776]/Subtype/Link/Type/Annot>>
-endobj
-28 0 obj
-<</A<</JS(ShM\([\n["Reference = TP3"],\n["Value = TestPoint"],\n["Footprint = TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"],\n["Description = test point"],\n["Keywords = test point tp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 268.92 444.096 292.336 469.412]/Subtype/Link/Type/Annot>>
-endobj
-29 0 obj
-<</A<</JS(ShM\([\n["Reference = R6"],\n["Value = 2k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 139.32 304.416 163.08 328.192]/Subtype/Link/Type/Annot>>
-endobj
-30 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR01"],\n["Value = +5V"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Description = Power symbol creates a global label with name \\u0022+5V\\u0022"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 141.799 255.816 153.401 274.192]/Subtype/Link/Type/Annot>>
-endobj
-31 0 obj
-<</A<</JS(ShM\([\n["Reference = R7"],\n["Value = 100 k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 277.92 266.616 308.687 290.376]/Subtype/Link/Type/Annot>>
-endobj
-32 0 obj
-<</A<</JS(ShM\([\n["Reference = SW1"],\n["Value = SW_push"],\n["Footprint = Button_Switch_THT:SW_PUSH_6mm"],\n["Description = Push button switch, generic, two pins"],\n["Keywords = switch normally-open pushbutton push-button"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 517.32 295.056 548.28 320.992]/Subtype/Link/Type/Annot>>
-endobj
-33 0 obj
-<</A<</JS(ShM\([\n["Reference = C2"],\n["Value = 0.1 \\u00B5F, 25 V"],\n["Footprint = Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"],\n["Description = Unpolarized capacitor"],\n["Keywords = cap capacitor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 252.72 428.616 305.945 452.376]/Subtype/Link/Type/Annot>>
-endobj
-34 0 obj
-<</A<</JS(ShM\([\n["Reference = R10"],\n["Value = 39k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 276.12 331.76 299.88 353.376]/Subtype/Link/Type/Annot>>
-endobj
-35 0 obj
-<</A<</JS(ShM\([\n["Reference = U1B"],\n["Value = MCP6004"],\n["Footprint = Package_DIP:DIP-14_W7.62mm"],\n["Datasheet = http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf", "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"],\n["Description = 1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"],\n["Keywords = quad opamp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 265.32 357.336 310.68 403.792]/Subtype/Link/Type/Annot>>
-endobj
-36 0 obj
-<</A<</JS(ShM\([\n["Reference = TP2"],\n["Value = TestPoint"],\n["Footprint = TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"],\n["Description = test point"],\n["Keywords = test point tp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 424.684 345.816 450 369.232]/Subtype/Link/Type/Annot>>
-endobj
-37 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR048"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 306.055 206.496 339.48 213.696]/Subtype/Link/Type/Annot>>
-endobj
-38 0 obj
-<</A<</JS(ShM\([\n["Reference = R2"],\n["Value = 40.2k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 187.92 356.616 217.659 380.376]/Subtype/Link/Type/Annot>>
-endobj
-39 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR052"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 279.72 285.696 313.145 292.896]/Subtype/Link/Type/Annot>>
-endobj
-40 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR040"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 259.228 293.6 280.773 311.976]/Subtype/Link/Type/Annot>>
-endobj
-41 0 obj
-<</A<</JS(ShM\([\n["Reference = J4"],\n["Value = 10129378-906002BLF"],\n["Footprint = Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 228.936 127.296 291.623 194.992]/Subtype/Link/Type/Annot>>
-endobj
-42 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR06"],\n["Value = +5V"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Description = Power symbol creates a global label with name \\u0022+5V\\u0022"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 283.32 120.8 306.802 126.592]/Subtype/Link/Type/Annot>>
-endobj
-43 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR046"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 438.12 346.896 471.545 354.096]/Subtype/Link/Type/Annot>>
-endobj
-44 0 obj
-<</A<</JS(ShM\([\n["Reference = C7"],\n["Value = 1 \\u00B5F, 25 V"],\n["Footprint = Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"],\n["Description = Unpolarized capacitor"],\n["Keywords = cap capacitor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 502.999 318.816 533.801 349.792]/Subtype/Link/Type/Annot>>
-endobj
-45 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR053"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 528.12 321.696 561.545 328.896]/Subtype/Link/Type/Annot>>
-endobj
-46 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR054"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 546.12 292.896 579.545 300.096]/Subtype/Link/Type/Annot>>
-endobj
-47 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR042"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 279.72 138.096 313.145 145.296]/Subtype/Link/Type/Annot>>
-endobj
-48 0 obj
-<</A<</JS(ShM\([\n["Reference = GreenLED1"],\n["Value = WP7113LZGCK"],\n["Footprint = LED_THT:LED_D5.0mm"],\n["Description = Light emitting diode"],\n["Sim.Pins = 1=K 2=A"],\n["Keywords = LED diode"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 499.699 191.736 538.901 220.192]/Subtype/Link/Type/Annot>>
-endobj
-49 0 obj
-<</A<</JS(ShM\([\n["Reference = TP5"],\n["Value = TestPoint"],\n["Footprint = TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"],\n["Description = test point"],\n["Keywords = test point tp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 417.484 302.616 442.8 326.032]/Subtype/Link/Type/Annot>>
-endobj
-50 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR047"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 439.228 300.8 460.773 319.176]/Subtype/Link/Type/Annot>>
-endobj
-51 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR03"],\n["Value = +5V"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Description = Power symbol creates a global label with name \\u0022+5V\\u0022"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 264.199 464.616 275.801 482.992]/Subtype/Link/Type/Annot>>
-endobj
-52 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR045"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 528.12 192.096 561.545 199.296]/Subtype/Link/Type/Annot>>
-endobj
-53 0 obj
-<</A<</JS(ShM\([\n["Reference = R3"],\n["Value = 1.2 k\\u03A9, 0.25 W"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 454.056 192.816 496.344 216.592]/Subtype/Link/Type/Annot>>
-endobj
-54 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR044"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 438.12 220.896 471.545 228.096]/Subtype/Link/Type/Annot>>
-endobj
-55 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR05"],\n["Value = +5V"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Description = Power symbol creates a global label with name \\u0022+5V\\u0022"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 506.52 268.4 530.002 274.192]/Subtype/Link/Type/Annot>>
-endobj
-56 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR04"],\n["Value = +5V"],\n["Footprint = Package_TO_SOT_THT:TO-220-3_Vertical"],\n["Description = Power symbol creates a global label with name \\u0022+5V\\u0022"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 466.92 336.8 490.402 342.592]/Subtype/Link/Type/Annot>>
-endobj
-57 0 obj
-<</A<</JS(ShM\([\n["Reference = C8"],\n["Value = 0.1 \\u00B5F, 25 V"],\n["Footprint = Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"],\n["Description = Unpolarized capacitor"],\n["Keywords = cap capacitor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 443.52 317.016 493.865 340.776]/Subtype/Link/Type/Annot>>
-endobj
-58 0 obj
-<</A<</JS(ShM\([\n["Reference = U2"],\n["Value = PIC18F57Q43 Curiosity Nano"],\n["Footprint = TReynolds_Sensor_Design:TR_PIC18F57Q43_Curiosity_Nano"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 327.457 169.776 415.08 392.992]/Subtype/Link/Type/Annot>>
-endobj
-59 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR051"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 262.855 228.096 296.28 235.296]/Subtype/Link/Type/Annot>>
-endobj
-60 0 obj
-<</A<</JS(ShM\([\n["Reference = R8"],\n["Value = 100 k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 292.32 237.816 320.927 261.576]/Subtype/Link/Type/Annot>>
-endobj
-61 0 obj
-<</A<</JS(ShM\([\n["Reference = #FLG01"],\n["Value = PWR_FLAG"],\n["Description = Special symbol for telling ERC where power comes from"],\n["Keywords = flag power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 173.513 450.216 200.887 468.592]/Subtype/Link/Type/Annot>>
-endobj
-62 0 obj
-<</A<</JS(ShM\([\n["Reference = C1"],\n["Value = 0.33 \\u00B5F, 25 V"],\n["Footprint = Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"],\n["Description = Unpolarized capacitor"],\n["Keywords = cap capacitor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 155.52 428.616 204.973 452.376]/Subtype/Link/Type/Annot>>
-endobj
-63 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR034"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 151.228 412.4 172.773 430.776]/Subtype/Link/Type/Annot>>
-endobj
-64 0 obj
-<</A<</JS(ShM\([\n["Reference = U1C"],\n["Value = MCP6004"],\n["Footprint = Package_DIP:DIP-14_W7.62mm"],\n["Datasheet = http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf", "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"],\n["Description = 1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"],\n["Keywords = quad opamp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.52 360.936 173.88 407.392]/Subtype/Link/Type/Annot>>
-endobj
-65 0 obj
-<</A<</JS(ShM\([\n["Reference = R5"],\n["Value = 2k\\u03A9"],\n["Footprint = Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"],\n["Description = Resistor, US symbol"],\n["Keywords = R res resistor"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 142.92 329.616 166.68 353.392]/Subtype/Link/Type/Annot>>
-endobj
-66 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR039"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 180.027 378.216 201.572 396.592]/Subtype/Link/Type/Annot>>
-endobj
-67 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR036"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 97.2553 379.296 130.68 386.496]/Subtype/Link/Type/Annot>>
-endobj
-68 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR050"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 36.0553 375.696 69.4803 382.896]/Subtype/Link/Type/Annot>>
-endobj
-69 0 obj
-<</A<</JS(ShM\([\n["Reference = U1D"],\n["Value = MCP6004"],\n["Footprint = Package_DIP:DIP-14_W7.62mm"],\n["Datasheet = http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf", "http://ww1.microchip.com/downloads/en/DeviceDoc/21733j.pdf"],\n["Description = 1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"],\n["Keywords = quad opamp"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 67.3197 357.336 112.68 403.792]/Subtype/Link/Type/Annot>>
-endobj
-70 0 obj
-<</A<</JS(ShM\([\n["Reference = #PWR035"],\n["Value = GNDREF"],\n["Description = Power symbol creates a global label with name \\u0022GNDREF\\u0022 , reference supply ground"],\n["Keywords = global power"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 75.6278 419.6 97.1725 437.976]/Subtype/Link/Type/Annot>>
-endobj
-71 0 obj
-<</A<</JS(ShM\([\n["Net = /S1", "file:///S1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 197.262 227.344 205.65 234.037]/Subtype/Link/Type/Annot>>
-endobj
-72 0 obj
-<</A<</JS(ShM\([\n["Net = /S0", "file:///S0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 197.262 220.144 205.65 226.837]/Subtype/Link/Type/Annot>>
-endobj
-73 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO4", "file:///GPIO4"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 280.35 169.744 297.995 176.437]/Subtype/Link/Type/Annot>>
-endobj
-74 0 obj
-<</A<</JS(ShM\([\n["Net = /C1", "file:///C1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 197.091 241.744 205.65 248.437]/Subtype/Link/Type/Annot>>
-endobj
-75 0 obj
-<</A<</JS(ShM\([\n["Net = /C0", "file:///C0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 197.091 234.544 205.65 241.237]/Subtype/Link/Type/Annot>>
-endobj
-76 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO3", "file:///GPIO3"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 280.35 162.544 297.995 169.237]/Subtype/Link/Type/Annot>>
-endobj
-77 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO1", "file:///GPIO1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 280.35 148.144 297.995 154.837]/Subtype/Link/Type/Annot>>
-endobj
-78 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 431.55 288.544 458.966 295.237]/Subtype/Link/Type/Annot>>
-endobj
-79 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO2", "file:///GPIO2"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 280.35 155.344 297.995 162.037]/Subtype/Link/Type/Annot>>
-endobj
-80 0 obj
-<</A<</JS(ShM\([\n["Net = /C0", "file:///C0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 283.491 259.744 292.05 266.437]/Subtype/Link/Type/Annot>>
-endobj
-81 0 obj
-<</A<</JS(ShM\([\n["Net = /S1", "file:///S1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 323.262 252.544 331.65 259.237]/Subtype/Link/Type/Annot>>
-endobj
-82 0 obj
-<</A<</JS(ShM\([\n["Net = /S0", "file:///S0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 323.262 245.344 331.65 252.037]/Subtype/Link/Type/Annot>>
-endobj
-83 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO1", "file:///GPIO1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 314.005 238.144 331.65 244.837]/Subtype/Link/Type/Annot>>
-endobj
-84 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 309.15 396.544 336.566 403.237]/Subtype/Link/Type/Annot>>
-endobj
-85 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO2", "file:///GPIO2"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 314.005 230.944 331.65 237.637]/Subtype/Link/Type/Annot>>
-endobj
-86 0 obj
-<</A<</JS(ShM\([\n["Net = /C1", "file:///C1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 265.491 266.944 274.05 273.637]/Subtype/Link/Type/Annot>>
-endobj
-87 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO4", "file:///GPIO4"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 314.005 216.544 331.65 223.237]/Subtype/Link/Type/Annot>>
-endobj
-88 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO3", "file:///GPIO3"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 314.005 223.744 331.65 230.437]/Subtype/Link/Type/Annot>>
-endobj
-89 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 280.584 476.712 283.608]/Subtype/Link/Type/Annot>>
-endobj
-90 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 273.384 447.912 276.408]/Subtype/Link/Type/Annot>>
-endobj
-91 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 426.888 287.784 433.512 290.808]/Subtype/Link/Type/Annot>>
-endobj
-92 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 419.688 302.184 429.912 305.208]/Subtype/Link/Type/Annot>>
-endobj
-93 0 obj
-<</A<</JS(ShM\([\n["Net = /C0", "file:///C0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 293.688 258.984 339.912 262.008]/Subtype/Link/Type/Annot>>
-endobj
-94 0 obj
-<</A<</JS(ShM\([\n["Net = /C1", "file:///C1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 279.288 266.184 339.912 269.208]/Subtype/Link/Type/Annot>>
-endobj
-95 0 obj
-<</A<</JS(ShM\([\n["Net = /C0", "file:///C0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 290.088 258.984 296.712 262.008]/Subtype/Link/Type/Annot>>
-endobj
-96 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 297.288 348.984 314.712 352.008]/Subtype/Link/Type/Annot>>
-endobj
-97 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO4", "file:///GPIO4"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 215.784 339.912 218.808]/Subtype/Link/Type/Annot>>
-endobj
-98 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO1", "file:///GPIO1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 237.384 339.912 240.408]/Subtype/Link/Type/Annot>>
-endobj
-99 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO3", "file:///GPIO3"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 222.984 339.912 226.008]/Subtype/Link/Type/Annot>>
-endobj
-100 0 obj
-<</A<</JS(ShM\([\n["Net = /GPIO2", "file:///GPIO2"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 230.184 339.912 233.208]/Subtype/Link/Type/Annot>>
-endobj
-101 0 obj
-<</A<</JS(ShM\([\n["Net = /S1", "file:///S1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 251.784 339.912 254.808]/Subtype/Link/Type/Annot>>
-endobj
-102 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 273.384 339.912 276.408]/Subtype/Link/Type/Annot>>
-endobj
-103 0 obj
-<</A<</JS(ShM\([\n["Net = /S0", "file:///S0"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 244.584 339.912 247.608]/Subtype/Link/Type/Annot>>
-endobj
-104 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 329.688 273.384 332.712 301.608]/Subtype/Link/Type/Annot>>
-endobj
-105 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 293.688 230.184 296.712 240.408]/Subtype/Link/Type/Annot>>
-endobj
-106 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 279.288 132.984 285.912 136.008]/Subtype/Link/Type/Annot>>
-endobj
-107 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 282.888 122.184 285.912 136.008]/Subtype/Link/Type/Annot>>
-endobj
-108 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 268.488 456.984 271.512 467.208]/Subtype/Link/Type/Annot>>
-endobj
-109 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1C--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.088 356.184 174.312 359.208]/Subtype/Link/Type/Annot>>
-endobj
-110 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028J2-A-\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.088 305.784 141.912 308.808]/Subtype/Link/Type/Annot>>
-endobj
-111 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 189.288 330.984 192.312 359.208]/Subtype/Link/Type/Annot>>
-endobj
-112 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1C--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 171.288 356.184 174.312 377.208]/Subtype/Link/Type/Annot>>
-endobj
-113 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028J2-A+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.088 309.384 131.112 334.008]/Subtype/Link/Type/Annot>>
-endobj
-114 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1C--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.088 356.184 131.112 370.008]/Subtype/Link/Type/Annot>>
-endobj
-115 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028J2-A-\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 81.288 302.184 131.112 305.208]/Subtype/Link/Type/Annot>>
-endobj
-116 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U3-VI\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 185.688 449.784 199.512 452.808]/Subtype/Link/Type/Annot>>
-endobj
-117 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 239.688 449.784 260.712 452.808]/Subtype/Link/Type/Annot>>
-endobj
-118 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 268.488 330.984 271.512 352.008]/Subtype/Link/Type/Annot>>
-endobj
-119 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 264.888 348.984 267.912 366.408]/Subtype/Link/Type/Annot>>
-endobj
-120 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 246.888 338.184 257.112 341.208]/Subtype/Link/Type/Annot>>
-endobj
-121 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 254.088 338.184 257.112 380.808]/Subtype/Link/Type/Annot>>
-endobj
-122 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 264.888 348.984 271.512 352.008]/Subtype/Link/Type/Annot>>
-endobj
-123 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 257.688 449.784 260.712 460.008]/Subtype/Link/Type/Annot>>
-endobj
-124 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 257.688 456.984 271.512 460.008]/Subtype/Link/Type/Annot>>
-endobj
-125 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 437.688 208.584 440.712 226.008]/Subtype/Link/Type/Annot>>
-endobj
-126 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 208.584 440.712 211.608]/Subtype/Link/Type/Annot>>
-endobj
-127 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RC1\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 186.984 440.712 190.008]/Subtype/Link/Type/Annot>>
-endobj
-128 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 495.288 294.984 519.912 298.008]/Subtype/Link/Type/Annot>>
-endobj
-129 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 473.688 280.584 476.712 316.008]/Subtype/Link/Type/Annot>>
-endobj
-130 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 495.288 294.984 498.312 316.008]/Subtype/Link/Type/Annot>>
-endobj
-131 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 473.688 312.984 498.312 316.008]/Subtype/Link/Type/Annot>>
-endobj
-132 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028GreenLED1-A\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 484.488 194.184 505.512 197.208]/Subtype/Link/Type/Annot>>
-endobj
-133 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RC1\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 437.688 194.184 465.912 197.208]/Subtype/Link/Type/Annot>>
-endobj
-134 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 524.088 194.184 530.712 197.208]/Subtype/Link/Type/Annot>>
-endobj
-135 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RC1\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 437.688 186.984 440.712 197.208]/Subtype/Link/Type/Annot>>
-endobj
-136 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 495.288 323.784 509.112 326.808]/Subtype/Link/Type/Annot>>
-endobj
-137 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 495.288 312.984 498.312 326.808]/Subtype/Link/Type/Annot>>
-endobj
-138 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028J2-A+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.088 330.984 145.512 334.008]/Subtype/Link/Type/Annot>>
-endobj
-139 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 88.488 323.784 91.5123 334.008]/Subtype/Link/Type/Annot>>
-endobj
-140 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 81.288 323.784 91.5123 326.808]/Subtype/Link/Type/Annot>>
-endobj
-141 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028J2-A+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 81.288 309.384 131.112 312.408]/Subtype/Link/Type/Annot>>
-endobj
-142 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U3-VI\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 120.888 449.784 141.912 452.808]/Subtype/Link/Type/Annot>>
-endobj
-143 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U3-VI\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 160.488 449.784 188.712 452.808]/Subtype/Link/Type/Annot>>
-endobj
-144 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 254.088 284.184 257.112 341.208]/Subtype/Link/Type/Annot>>
-endobj
-145 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U3-VI\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 138.888 449.784 163.512 452.808]/Subtype/Link/Type/Annot>>
-endobj
-146 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 236.088 284.184 257.112 287.208]/Subtype/Link/Type/Annot>>
-endobj
-147 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 246.888 323.784 249.912 341.208]/Subtype/Link/Type/Annot>>
-endobj
-148 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 189.288 305.784 192.312 319.608]/Subtype/Link/Type/Annot>>
-endobj
-149 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 160.488 305.784 192.312 308.808]/Subtype/Link/Type/Annot>>
-endobj
-150 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 189.288 316.584 206.712 319.608]/Subtype/Link/Type/Annot>>
-endobj
-151 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 189.288 330.984 206.712 334.008]/Subtype/Link/Type/Annot>>
-endobj
-152 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 113.688 212.184 149.112 215.208]/Subtype/Link/Type/Annot>>
-endobj
-153 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 113.688 212.184 116.712 229.608]/Subtype/Link/Type/Annot>>
-endobj
-154 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 189.288 284.184 217.512 287.208]/Subtype/Link/Type/Annot>>
-endobj
-155 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1D--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 66.888 352.584 69.9123 366.408]/Subtype/Link/Type/Annot>>
-endobj
-156 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1D--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 110.088 352.584 113.112 373.608]/Subtype/Link/Type/Annot>>
-endobj
-157 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1D--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 66.888 352.584 113.112 355.608]/Subtype/Link/Type/Annot>>
-endobj
-158 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 189.288 284.184 192.312 308.808]/Subtype/Link/Type/Annot>>
-endobj
-159 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 113.688 255.384 149.112 258.408]/Subtype/Link/Type/Annot>>
-endobj
-160 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028J2-A-\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 128.088 302.184 131.112 308.808]/Subtype/Link/Type/Annot>>
-endobj
-161 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 113.688 248.184 116.712 258.408]/Subtype/Link/Type/Annot>>
-endobj
-162 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 84.888 435.384 91.5123 438.408]/Subtype/Link/Type/Annot>>
-endobj
-163 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1A-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 164.088 330.984 192.312 334.008]/Subtype/Link/Type/Annot>>
-endobj
-164 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B-+\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 254.088 377.784 267.912 380.808]/Subtype/Link/Type/Annot>>
-endobj
-165 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 338.184 451.512 341.208]/Subtype/Link/Type/Annot>>
-endobj
-166 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 345.384 429.912 348.408]/Subtype/Link/Type/Annot>>
-endobj
-167 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U1B--\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 268.488 348.984 278.712 352.008]/Subtype/Link/Type/Annot>>
-endobj
-168 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 473.688 269.784 476.712 283.608]/Subtype/Link/Type/Annot>>
-endobj
-169 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028U2-RA0\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 473.688 269.784 487.512 272.808]/Subtype/Link/Type/Annot>>
-endobj
-170 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 308.088 370.584 314.712 373.608]/Subtype/Link/Type/Annot>>
-endobj
-171 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 311.688 348.984 314.712 373.608]/Subtype/Link/Type/Annot>>
-endobj
-172 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 308.088 381.384 311.112 398.808]/Subtype/Link/Type/Annot>>
-endobj
-173 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 308.088 381.384 314.712 384.408]/Subtype/Link/Type/Annot>>
-endobj
-174 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 311.688 370.584 314.712 384.408]/Subtype/Link/Type/Annot>>
-endobj
-175 0 obj
-<</A<</JS(ShM\([\n["Net = +5V"],\n["Resolved netclass = Power and Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 448.488 338.184 469.512 341.208]/Subtype/Link/Type/Annot>>
-endobj
-176 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 437.688 345.384 440.712 352.008]/Subtype/Link/Type/Annot>>
-endobj
-177 0 obj
-<</A<</JS(ShM\([\n["Net = /C1", "file:///C1"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 272.088 266.184 282.312 269.208]/Subtype/Link/Type/Annot>>
-endobj
-178 0 obj
-<</A<</JS(ShM\([\n["Net = GNDREF"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 426.888 345.384 440.712 348.408]/Subtype/Link/Type/Annot>>
-endobj
-179 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 412.488 302.184 422.712 305.208]/Subtype/Link/Type/Annot>>
-endobj
-180 0 obj
-<</A<</JS(ShM\([\n["Net = /Load_Cell", "file:///Load_Cell"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 426.888 287.784 429.912 305.208]/Subtype/Link/Type/Annot>>
-endobj
-181 0 obj
-<</A<</JS(ShM\([\n["Net = Net-\\u0028F1-Pad1\\u0029"],\n["Resolved netclass = Default"],\n]\);)/S/JavaScript/Type/Action>>/Border[ 16 16 0]/Rect[ 84.888 449.784 102.312 452.808]/Subtype/Link/Type/Annot>>
-endobj
-182 0 obj
-<</Filter/FlateDecode/Length 15998>>stream
-xœí}O%9rß½>EÎhzzF;“"#øW²/2öIÚ½¹|°Z’ey­,àOo™ù’Á×dƒI¾î¶vÑ»•E2È ƒŒƒÿú"V!,,"ü÷üñÓm‘ËZäò/eùãßø»¿YŒXşô"V-­QöNM¿ÿîo^âoœ^½ĞZÂ"-¬•Qf¹½H	 ôª#•ËˆÊ‚Z•ğJùå7Zi…”Uùû7YF6³j	ÿ«÷ agÖûû7!ş–ÓZ~#u–)Y…o³švÛZ¯ïC•+!ÖÇ5ı*S²
-ßfĞ ¬"Ô¡r^)­y…]…3F>ÔLi­5›(P	Ú»‡š)­µfÆÚUú¡fJk­YŠ0š+ÄÑ|˜”ØZ÷[ô]ä*â¢‰?üzÿéN“h]­×`MàĞˆ5
-‚¾ùë?,bùÃ)Äò‡ÿ»üÅşÿá¿ıÃïÿÏÿ×ÿüG±h)W'åò‡Z~zBş¼üá_–ÿø‡—¿Å:¢ÒweÒÃ:Lg]£D»:«„ìc§³nÁ¬^"º>ÖÕtÖ=ha×0Õuëz:ëR‚L6»ŞÍûy'[Aºád»İD7	Z/!µÖK¶Z/!µÖK6Z/!µÖKw Z1¥µÖ<bs@¯`… nõW¶7tpşä­¡ƒó'ïœ?ycèàüÙûBëÛBªŒÂiö>r7b•R«­~¾Ï%Z/!µÖ+½q÷ÕEë%¤‰JV	#ÖĞ¸‹qZŞ·ÕF	Úé“O	ÀÕ@Ø£åÜG¹s)Ê9x©äÇ¿™óù[Ê¹WÚ¬¼ÄfÆö5
-¥d‚ÍKş¦I=­»yÙÓº³…Ÿ!]OZúR‚[0 î+[üaıyxıª–?åıëR ”÷9*àª¢³ W@`\µÆµ)Şà<ê•5¬ÓÃœópÄ‡Åpìj;¿DÚHk0f…~P)m¢V°"œöxĞ‘¡Öa²am…9º—:Lïå…ºc|n$¾
-©6á…ÿ—zÿfp¤½Ñ«–2LæÌ«vçfÿhĞEdYp¸*£´±xB»bIéV)—?½[cÔ3Ş@0u¶m´>`ğæº»NƒÄ«)Îúà«Ûú ø¼y·Õk¤_ƒ	á\7a=À|›=ÌP«6ÆƒïXL vÃD)´°rğv®iš…»8§İ0=ù¸SÚ%ëXÛU¹Â¼¬Ì§½§Ôz`©|cˆ0l»«Pİ=¯=B²W³º…Î¶N@³¯fÛ¹šÑ«c5ó¹Añ*Pnœ ¼
-ÄWjã.,Ô¯Í¦ƒâßàş»ğ³İhâ …ù,–í¤ú.|}néáOQÿgÌ	§ømÇ›jB|Ö	H
-éäl9‰Í*şÏöÙ ö	ÏœhWaş.~.Ü1ï§€Kko%_:İZ­ı±3ÓÃ!µù¥XÇjÃÜPù)Ğ¨ûÆï_¬Zz<r¢[ÎÿßŸ£åÿ_şë"–x‘(Ä}y+£Üıã¶HÔ)M´ß–ß¼»R]¡”íºÚZ;ô§Ò@…WÎ"Vô µ=Ø<Ö~İr!é=x™ÒNˆ5\ß:©E‡_f ë”ñ»Åú1ô˜Š‹Ğ”ÂË¦…’´Bƒ¾vi‡L?©´îvi‡ĞĞğ¦y‘Ù[…6nšC:Í1Ls}"Z¦99ÛPĞô)ïîÊa	oùUƒËÿ±A6"]‘!/Ñ¯>ÑnQ*j xlMõ‰0¬Òç$ß-¶¼•ò ƒ•ÄU*oÄ[8a­åbH|Q‹†Ù‚‘8X0Š'˜¯*¬çÆÜ/îğ£'¬ä	¦j¢‚Š``º`$[0ÃWğ“Z#†Ïp«€K8“0†Ä†œøà~¡wH®E†9gH#LÑ„!´ß‰É9ÖHAi¥:ór(­ÜÏ”¡ªĞæ˜2F Ç”	¨{€»Ãù. r‡u›\ä"Vk„u*ĞÉwœ2"¸_ˆ 7í£mãH…ıcQ±‡ADá\÷Oï•ÇÛÊR¼£¹VSÂ–gµ+O2—–’Ä–ñ•¥ *4yÁ”>údãE˜ÇĞk¬[ãız¸Ñùm±F›ÕÈømVƒzÅí7rÅø©VËHµšğíÕªâß³ı¶zæàü^èV(åœÚÿıª|øİş¾µY!şF¸Õ†‹2§ÄV‹òzÕ:ü&<‹¿q¸ÆJÄ^­²¸ºPujRá8ü5j/¤Ã-\øÂıo´ZU¨ØlRZ®&şFlMk±ÚPÆX¿±şÂ…n›p9sÔbC·Ã¨İ[ŠƒGmãÆ¬R-tXÒÇû€j‹{ÛN­&´¥õÑ+o¶ÁÑ¨7µğk¼¢ÕÒmõÄË9~#`ÿ«†Š(·ŠĞRhrûİëUwAy½ºP‹ÒûoŒ4«½Rj/eĞ¬.ŒB·O
-íV¹ıfïU¦È_@'"ÇÛÌSøoÓöß¦íW:mÃÇ>œ.|ÿ}ã4ödG±éâ-9
-uAmBécµü
-V$eÛÿºµ&²ó =Ø¥
-¡18&íHÒ3Iš)çoÑM¿w8ãmCe(ÖH‡ Ş]cßH8ív8TS<mä~8ûè°àu¸åD[|Y‡åŒK^‡Í`Öéàœp1<,3x:™8‚O­¬JHmõbxĞ^ğÆ¸{bìŞÁ³"˜MÑ[ãp¥ØM)Ëwß‡_58V0Ì(ŒıCññØ{5Ô*·×¦AiuhQÄ±şUò¬²½¸¨yQ=¢»8Çç×*‚«*’WU$øÅA>–8"ÑÑZÜ„v¡&Á]G!Ş…i‡¡ÒáAÇÚaæ±£a¦–•Ú…i‡/Ø…›:,*tÎ¢f³<AÊFœĞaÕİá–WŞ´Ã²ÒáASšv˜3¥àö*½¤±ho9ë··Xéí ‰ö–³!ı8ø$"1P³M1Úd -WÑÉ9¶ÍÇ×Ÿ^~ıy7¢ïõŸŸ·s`>¾şô»×Ÿ¿ßM	Ü~lŠŸKbùî—@~ug¼Oæª%ÈK¸Hù<­á©µcRì-¹Î3Şy0^%åœ 4¼÷R]wYá½<~Æ¹2ïÎ^Ç{±®[xD\æİ©
-ïPá]^È{©®Àûs³<Áo/6…7iï	/Tdïöblµæ!î.İ,<KGÇÀñ~Òš5†,€ÏÏ$:AüÚürÃÄË‰@{nÛh×¿`´ì¥P«5hà¶]œĞÎ€•Rßß2p¸ğÁÊ{„$‡J}—Mê#MhE$}Zñ]6 
-4F;PÔ¥¹ÎvJè¶YÔN¸_‘Ù[…6Nı	åíj0xĞpO¢½>ÒÀ7¢ ‹Áp÷¸y²ÄË¼a€o¹½6À— Ù•Øâ­á(éƒÓÎ¯á•¦7·È’>^ïQ
-ÖN½ØCQvj#4í;ÅòØ×_G…³~ÅğTÙ‡k>s—gQ¶Hçì)ÜúºÌyù¾Ø)lüÊ‹† 
-sJ¾Û|d/š<JÆEÈÇëfôu)øäÈÀº/…\:­ôO¼’{[
-öÃ¸>Î}+G¶/iâöèÂÎµ)9şu¥TÅõ¸Ä–>¿|ŒË¼HUw,y£æ"{·i«5ñ^VŞÛ5„ë },…Vïåà­<Üu@†ıg•1œîbÂÎÄx1
-ÛR Œ‹æ»â{ˆg8ïâDİ¾”TzÕ‹ôˆÁÏ„—5K°iÄşó§Ö.øŞi”s÷:?İ¿\t¼—0÷QgüùÓÙŞNR’:ÿ÷»qù¢°;¥Í9Z
-¡Î€>qÑ¶ëO8BâŒŞÎ[»šc`	*‚É,ª_¾,ÿôİëÏßÏ›á@”}xz? }Ø|ÆğL$í€+·¼×ù›“¡!·IšLkBSÍ{¹•³åšî ‡ÌA«Î—,ˆŒ—,'‹(—À{o³y»µcqÒ£ ¿¬ÆõÜ×Û@rú¶—Òô»R»·¸®ï	a—[.moHßÉZbS†xó›²Áã‚¾,K¦XüT2!9ÃâÇÖG¤í’ï®N:ç]ã½ÃğM„OUã0½Ç#¡tÇs*œâÇpÌøá8P·Íı‹ÎÓ ’kp$[ µŸ3@¨´.bn‚Ğ§²ìeÖNI%´·“:Õ?´S¢5´SföjİöŞÃõyÅ\o¿’+†ÔfRôf‹ 4`ÊBËa…FoÄşyÔÕÅä~´ïËÜ^P¹»ĞYç†{¡C—	]‰6ÎL÷ñÕævÖàÆ{¹>rExB:3Ö•Š©HeJ€6*æ­ì€k9"ÓèeŒo¥E}úR‡ã¨‡_„¤Ãiœ~	Ç@T}RNEXõø2EµÁœÊE÷ Ï÷Ÿ?#/Â£Í‘rî^ç§ûFxô,'“:åş—G{H9Hê|7¬J7!WÙ ìÍ€˜Àª*j->¬:Úe¥9aU-ì×«îSDé4¦¤$†NFëò¥R:ÁŞ–¥íšékG“ºÒ¡2¢@ën‡œ<)x'È2³·
-mØÚTR‹»WÊ¹$û2âM¢%‡!£uM‘z;2¥–SÄÏ­OiP)‡×ñÖ•ó®t…SáİUÊùy÷eŞµ,ó ¡Ì»V•rú:ŞÓºò¹©ys³<Áo9íÁ&m©YWjbf Ã$@.Ïı@ØázÂ%òœ$ : Ï×£"}£C ¸…8b¦Xo'Áb• ºRø"(S÷mO×º„ëx/Öu‹¾vEŞeyü08úywò^ª+ğîË¼ƒ,óNÜó3ŞA]Ç{±®ÛB\.¹í”'ø-{âı€C·x„æ5cµæ1v0ruÎ[£‚ß>ON¸"Cg°ÕmŸoW¥6yQóš¬Mïˆ®Ó}÷N˜Ş;i—ëîÓq0—Å=B÷ê*Qi§Dã®w¯÷+½èßÄá¼wÒÏ¹wºcK¶šñ"£u!ĞŠñvÒvèÓı¾vŠ!–Jˆ€Şvè”'4ff2³oÆ:¢ß•ïô!ûr¦¼.iòÛ‚¦´0¦ˆöe-oÄuZŞT´/¥u¶SÙMt‰Ö2å‹ÌŞ*´S^}3Z~{d¡ ¬ıËm7"Îìêşx½ÿüiAçwõHó2-·mnçÇ—ŞnDîå0©÷:ö6š&åtRçûoRÈÛGU?Ìƒ'ïGv^—»˜rÌğk»ß¤t` ïbV‰”YÉföÉ7) Sˆ¾’ª/hnµôe¼b^ƒ4E@&æ€BAix!ï¥ºï²Â{yü@¸2ïÂ^Ç{±®ÌU/ç]¨
-ïPá]^È{©®Ì-ÛNy‚ß^€¤“k}ÕVf/{úóXó÷Ö$¤
-3¹—°?wÂ¸kQ®çÓ“ )djÊ®ªh®s‰%u…v\‡Şvt®7úûSiàâ‡ï|ÈbÎç”È<´>/'Òè]ôÖ¶Ù«Ù–©µãHô3z;LÊÑ(\èSÔÛA¥\ßíp±®œw§+<˜
-ï®R®ïv¸XWÎ»—e²›Â»W•r}·ÃÅºò¹É½Õ(Nğ[Nk½.²—Õ¬Ä”ÛaŸ‚I—>Õ~}¥A¸´,.åıezû›Ä â.T¤å¶ÿŒ#„Eqxe…x–ûx±ªğåü²ãßbtœ”0`eø›ƒ¦H9u¯óÓıK˜P×½œğgÂï¹··Ó)'’:ß6½LAŞÌÕÒ KÛÛànvæşµŠ2éhnÎ¬Çh*Ÿ¦&RĞiÏ¯}TrÛˆmu£y´·Ó)gzFSWFK´–¨“´âlk¡D{nÍX§5›jÍ#´–Ey ™ÆGÌx©'Ü[@­V'‚Ã7õìÁ,û»_’ôÒIdL#I"#`±€Ğ8w
-i;Â•Û‘Øn$‰Œ@i­x-M’q=âOc_íÇì5Ğx.™™H¹‘0ŒÀj<FF`hU"ä3µBn·¹±Y•ôÆ¯á2{ıóY¥NwŠ^9*‚âö]9VÛ!N˜j*u&ÌxP©SŒò‚ÒğBŞKuŞe…÷òø¡wEŞÑÛËx/×LP]ä˜È¼C…wy!ï¥º2ó™ÛNy‚ß^IŞîZw­"{7z÷øXóÃT%øòækÇ
-,'.Ã¬tzvÊà|ÎÃi4e9™ŞÒèñšz©ÔBĞÔ!å”/Ó4õ8õ*v?–¤¦,âª-Ñ¾SçshÍŒ¸zısh´IrJÍ‹¶Ú”4‰HET¤ò%j¼TK*BP©pRY5dv*/ÕÛ‹Ââ2¾.|…‚´·œ<VãÚÄÖš1Mö÷ø$Îø˜	¥bpú%¼Ç×1|¨òÛ{üãk{W¯÷°£Ê‡7÷:†$İ~şlùí]ıNs¤œ»×ùéşµ½«?ËÉ¤N¹ÿåÑŞFR’:ßEjâÏ@ü3Ú¤ü	¾ÇQè4Ì©lfŸı?uÿOr›PZŸk0yBh;4PW_;åÀcÊŠ­·Ì¦¦<0m»"³·
-mÜ{|HŞãƒã=oı2\ƒxuHE—ÑúqªíÈ”Fnğ³räŒOi¶R‡†wWæ]Š2äú'ã]b¥\×A¹®ŞM…[áİ—Ë¸÷´®|n2Ã|”'øÒTë;Ò2{·œ6Åq2½BĞñ¢ƒáq1á A,FŸÿ”äÖôô…‘'oæûÂúêºC”]/™ÈéWĞ—?e÷¡Şvrxûb+Ú‘gøA)‘†<÷<?¨/ã6½E rrFk4Nˆ–ô–èT´º@ëC}ö+‘ZÚÛ!¨kŞÎoÊÌ¾rf¢“§ÓJ<%+àeZ>ö,øi.¿jÜYDcî#"}™],ùm`@Ô¸¢Óì"]§óø–˜ƒ{NŞ„Õ–5®]“n|N?"µŠ7­œãÄb¤3«E ‡!ıOß’,Ï“NKN¿T: ÊÒ9wZYX•^éxwA: …cEœ‹ì¡j“ˆdEDS¢+RÉD¤‹ˆsÓve@EÍ¹§%"bŞÓVt0ùÒ°"¢9BˆˆğÙÁ"ÂÎÜ1£h¬\Cˆ^ÀËñóÁÂ¨´>ÌHé¤\@ó¼3÷×11&º2aU~ø1\İ›ğûô²SíIû”“>ÁR¤%ªJßxÊ¾Tôåº2<Gš.<›`)í\ĞŸJÚ@œ%yÉµ%l¿®yŞ£XCâJ8‚­d´®[ICŞÁ8CÚ¡4ÛÕNÑ3ôç:/eÚ½ıÌx`æ™©xœV:2Ìc 8Q9Èÿdl…¼ª±2uw¦q°)Mw½J¶€åvÙNt}´$MHdS­û™„Dõêmo5¯¹œˆiØ4©Î ¥{ö‘ÆW5£]ÇŒwZ­Ö„gµ‹âíœ×4V„Ä,ÇĞpÚå¾¦±ZCşKmÙ=f¾¦±häı%³í'ì»6©¹Æ£4İu§a³ld´¿¯QRKEMô¶Sy­xû{™Ùçè»46æ•è«ÛwÑr;M§<¡õ%¤±äjKÒ)Oi}S8qĞD1•ÇÙ½íĞ)oJ·Ú-S¾Èìs^™§nÛ5Ş×:å‰C†¤>Ÿ­ÏçSĞ›¡¢³F¸#¹Ì¸Ï‚ï—o§úÚÜ)„ğÀ¾¨k6â¬±]³}­SŞBb;Å³,&öĞW$ˆÆ­V.¥YÛg«A™wpeÒ8ˆ´Z9w!ïéøQÜÍÊ­¡ò0kîI„ÖÊ/ãÜ”{EÛ)Æoùht<8¬Œ9
-­AµÊö|µæ![²Ş¯‚Á³}ÒÃ3Œøïçq›ÆÆxô¦Ó­>†‚QöK…ğ/\&X:÷ÑÏ3åâ[$ÜßLí_ûÛ'·¿aŠ(„±¯·Ÿ?…˜ğÛÛ§æH9w¯óÓıkût/'“:÷7S÷ö6rÔùş7S®ì]Fi0chŸ¾™Â®7Sbôl×6y3¥Ô×úfÊ ‰¢Lo'ÀhœÛ	%›¢ù 4N;Å}¥13{íˆdy;%ZËöWdöV¡|Ï˜z~Ê¯ÚóÓ¦Q¸(Fó0óD~Î	ÙP mù9zÛQæòşT¸8AÃ;=&“ ÉÆ|mA’	ö¦ŒKƒ½—[Æ¥Á^‡Kçfê~³èóí”qi®ATföV¡ÍÁ¥Á|Í Ñ²8EŒ¾Àr~W;di‘—¨F«"Fët¹ZJ³ò^ª+ğîÊ¼›òø#Ë¼¼÷b]·ÅUáİTx·Şı…¼—êº-Æ^07ËüöbTU­¼Us‘½Û‹±Ó–Ñ‰ã x^ÔEÛ—4é}Œ¢Ğv•ñF{Çt~Œâí·éF™3Õ*³q´+Ã‡À˜$±	³åûÃ\#qxÇ2ĞÏuàCz«Ji}·ªÄlDz«šÑºlÄyé­*ñ{Ã¾[Õ¬ÌQ0¥1oUËÌŞ*´9|øUßªp-Iôa‰èú¹”ëÊ.Ğö…áµv.èO¥
-m I~ÁÛŠŸè2æ#Uô–œwUïÙ¯TW8s§<ôyì“#`ŞÎı©4P¡Ó„&õ/ùz<ö‰û²)º(ßƒ¸¾¬´ÃÓñ"•BÆFBhÍV)­¡\ó ZédîEÃ¾üøãpû#eQ1XìÈ`´<3°çú0cÏŒ ÌnóMqf`¶ıŒŒ 1&…7¾2#–_Á›Æ0Šm.GßÓù-¯2	î¤!‰rJÊ”–FN%)•–¤µf%Çx9éÎÄÌÛ+ıñò­ŠFŠ†Ñ±/èT•©0Åb¢bá„“‘C‚^P±HX‚^P±ˆŠXæ¶JÅ¢<C,ƒX>n!d„ıËÁ<5„¼P4º~Y@jN S" ×) €ÁR' †€T@®" )ÑŸ©€,o¿ÙÃ/Hh@Ô*!Ç’PK¼*![‘ĞœGåDB¦_B×¡²	µ$, â1ñ˜ùâÑÌTñyz·r1¹|àÊEWä2å±•‹êËàS[xlÙ,—¹rQ¹LA=¨\xyCÃ}CPgÃ—Œbˆ†}XÃŠh¦ÄÌ¤¢áeI½‹fÀ9Àx{¦#C¦	š¥"k’P‘˜ãwN%ÄD¢R»>æ!è@	T%˜óZ•Š‡t6ˆGŒ^=L¤ :ĞUA&…ÁNÅƒ´ Šç‡Á²a‚Ğ`(Àù@r€‚#ìïxå†L” :¬ 8)@&R0.ü/•%b#XA
-p>R€L¤Àn!´GX=DB” Hˆ‹`)ÀùHr‘‚]<£U,âáXp>`€\À`w„`˜ñp0ƒ .n€Ü çãÈÅHÀ·‚á A0ì“[5Àù¨òQarÓ|€x˜¨ê@°‚à|Ô ¹¨Ágb3Œ8x¸zj‘P8˜ãM%Äv	Ş{¸^ØV°œ ;Ø%4úlÍDT‚ğäJ%b"“ìS`"ªA€
-‚ ó`"12ÿø“0„< K“„*Âœ‡‘TBÂ„ `"Š‹ @A€ùt ƒîN‰x˜‚â"PA`>‚ ‚F &‚ ]ÉM¬m‰6.h—'×øœ@±]«CĞºx‰,/—6ê”×ÅZ5àt1mx.Ÿ)F¼S çc½gƒû-"¦!ô€s´HIT¤4ÅÒ
-P­!e¬eº\gîˆ×+:*%®Ïu  i÷²”æø]S)1¡DJÛDJ\Çë¼£EJ®"¥)‘VæÌ¨Êu¾g²R	1¢¼£EB¶"¡)‘V^È5Äo`;_ã?S\â¦bD-2	M±‰´rB¯ÖY%€ïnU¯¿¢âaD¦Q âÑñL±‰¨x:l"}½ÛÓ 2p•ªÈfÊ•*•ß;¦\¿í¡âa^¬š8Š+â™r±ª•MÎpîØ£OÌ‹UÃ…TN˜œˆ‡«ŠcĞl*&š`Ø'·
-š0Ç›*7ş•jô¶}rc"	¶IP$a;6‘Û{—Ğèí‡‰"Ø+(Â§l*!¾SvĞhÇuÊ¶V„9NÙAøòœ²©„˜BhµIBaS69&t8e3Ø>åzdÛø +ğÁ§l*>| Ì`û”ë‘m;à¬Àsœ²©xøğx@QHˆ‰ X.‚€aS6Oßcîáâa"–‹ `A˜ãšMÏo|AÊÑ{>°\ø +ğÁ§l*>| åè‡‰Xö™­‚ÌqÇ¦²éÀf¨5v !P	U°ƒ9îØDBîØÑOäú·tTB<ì@4ÆB ‚
-v0Ç›X¦_;6‘Ó[4†C ª`sÜ±µ²V!Â*êrÇãñ7¦;¶hŠ@%TÁæ¸cS	u¸c‹ñøÓ[4E ªÀs<²‰ÄöÈş8añàÑŠ§ÌñÈ¦âé7|õğ°AÂ!ñi×‘ËÊ-šgáƒ’q†ÿxœˆ?üÕë¶ÇG×ÂX•ÚjC’÷úÓ/ß}ÿï(­ô=ÂwDÂ¡áõç×ŸæjIvA’F™Ò¤ïÉİò\&í m‡¾îk§hÖ/JßZw¶CsDe<ğó”™½Uhs×j!W¥ñxàÍ™Q¾ŒQtô´.Oİ•#ªŞJi$ıZVR”0)M–Ë©®Ü.åºrŞ•«ğ`Ê¼+])×•3«\×ïPáA”yG_.‡ö:ŞÓºò¹ÉÌÎ^à¹Zy807ÕŒ•šçÄ!!™ÄOaÙÑu”4)—’•Z&bwá_ûéE¡¸†”ÒrÛG»N×á&3@¶_J#“mmRÑ»Y9²¾À¨÷–ã+*ªĞ†­PÂÃğTi£X©ê!<ÒÛVÒ5Äwú‡pNÖK'ÉÑ MZf$ÉĞiÒ2BkWä´áÊí^†¾˜Ò4eFj2kíaÖ¼5h¤´°ÅšµŸ25œzÒÄÍ¸=qU†p	É£=ƒË#?šáYÃ …’+Ç 7G#au¨Œ2Ü®ss¤õÊ¬2ægæ¶ı„i ‰y­IÏ`4†*•ÖE÷JĞ§¢dÖNIe´·ƒ¢ÒN‰Ö²™}îŞÛÕÄU½hËÚ‹{Mo¹ÈE¬6l*ĞÉwœò=Z!ÏVúTŠŠ‰ˆ"1´œ¨ĞˆOÓòÏË?½WÀoö6=1ÌîGã	 ÈÁíT-GâE¸5`o&À§:nÔ1DS[™ÒìKø*äõW	Òõfl¸#¥"ÁŠH¦˜ıT$L·ë#…H›ÛÑ%+³Ù@"2ÎfôSù8˜MéÓ)Î¹ÉÃp§~8 “¶kç«N€)ªHßÎ/^"Ğ·óí'¦j;ÉIS¶Ây€Ö÷NÓ–Òà:Ş‹uİXæ]–Ç¤©ğî.ä½TWàİ—yYæ=µrŞA]Ç{±®ì4Ïm§<Áo²©h9¿ç5cµæAçw#Wç¼5!a%òèÌñb£’ğ!,Fƒÿ@85˜‘Ücƒ±,Lj0c<«ÕNéXµPó~ùs@zŞ-ßZ€í³·
-m °ŒiÃÊ-Zñã—q-miZßJƒ.üHÒi ´:EúÚ)OùŠ%ÑÙ½;Êxà-­2³Ï1‰0qİØM¢¯tÊ;[˜Õ·…’ºt¼#óÃ’VèÔéi…ØÍtúëô»/ÂCKÑpoh¥Èé­LçŞ)ÒyşÕÎÁIEIåÜ©HØU2H9åË´LÃI'÷£'¥5={¦J¡S”Šé_RyqØÎÈ	Jå"Êróå"Xr è¹¾\Z`İâŠ½½H]\Í×İ+HEb+ó;mGC‘©§‡ÖŒ9{ªI3šSaSĞ”Áé— šJ™ô<9Jr¥îûÌ £·À‹Q 1ÚI¯¬Y;)­³]nG–h-fO‘Ù[…6P—«äÚÜ¹67°jéíò§í!V¡ÔËç~ŠCVûƒÃ*íV1Åe0Qšºğ”¥—ù/c4{4è«®¯u4Ğù$í²F#ÆxWrO`¿…a«ÒØ4Œayx–ùmğ†â[\,œ¡È‹ùö†…§Qé°|GûdXBPÎFc_Ã›	ø÷Á)şã«ÀpaŞêoa„èÄáLèÄQßÄ°øTãÆÄùf4®R>9¬iŞúf®t4{4¾‘¹ÆÂª”ğJÇ pÿ¶íÄaD©jæ’ù¦·:qà‚‰óml;Æ'Ûåm;ßÈ"3„wtû­b:,ò‚a¹Ôş	Ì¿?Áû÷	m–cáß^Lêàô'ÿ€69íĞˆm&E8¢½7¶“Ş|e™Bw>Oc´“º3ä)T|‰ÖŞN9°@–˜÷!è@[;˜º4`%}öC¬÷Æş /YªAÛA’ƒ0©P¢1Ú!kDTÆ­o¾Ñv°ÒNîÕÓ¬´“?êi*ít®ÒN%±õCöÆvlI‡İ2úô­KUú“‡-ïi§Ò•_b÷è·Z¬¦¾y©N–Tİ'ûôm‡êÑ2ŒvÒıÔ(ÚBÃ®vÈCHEô‡L•?èmk‡ÖEŒ$İOûúcJ.S™OõÃ‡q«=.½tÜ*³ı)Ëú­ç£íÈò¹*›#}ò©!ë§o¾!–êº½`58M‡>ÈÎ;XÍ%ÛÚyšµ#
-<0ÚI¥²ìÅ¨J´Îv2çÆ2WËçÂq+Fb8ßªíôí?F–Îœ7J{ˆÅŞaŸf1ßÇµc*íô­SãÉ´c¡Dc´CÎ‚t\‰ĞşdíûzqŠ<´·–ü)kªßL5>zÇúÉÛQ×µc±T×íÅb‰‡ŞşÔÖOg;DÖÔn´Äí¾Ïn|ÿ¼îk§||ëÉpc;•Ä”ÖÙŸb]·ìÙÙ©«v¾î³O‰“ÉKÁÎ}»Úî­`‰ßRöÙ?µş”Ç”s¯íOùl›Ÿ{ûæ5µu)DiÎ7UyÃÜÛ{oúp±2FpËxèÔ£†œ9é¸	] u¶ƒÙc•"ã–¯QZ[íí>Ñ7Qªï4Jñ(j-ÔŸøğ{Sk¦³;å…x«®w²éò¤¦áã{ÁÄˆtaTyñôö§ú<DhŒyPŒğr-8JA¤
-èòğ¤´ÃØÎ6S%Zo;Y:2_¢1Æl05¯D*î¹Qo/lÇ’şš`¼ï’‰Dz¤›¹(îT×åºn•éŞşd—š„Öy\¬+·ŞvŠáK.•OyÍß^‚z»J "Ó­ÏXpdıd—×9m”uØC.Ô£™SMÑá¦·?5ç>§ºogÆ©zŸ±½ÜßŠníœß!Iœ“2¤±V%‡¯H”š—LkÍK6ñ¤D…'_ãé¡dÊS^²mœT…'¬S^2­5/ÙÆ“­ğdª<å%ÓZó’m<A…'Yå)/™Öš—lã	+<A•§¼$éiO²Â“¨ò”—LkÍK¶­»Š.PU]ğP2­µK ©Œ“®S^’h½F”±gi ½UÎÊ ï-¥f%I­}:³2ŸTu>=”$š¸‘')“éÓš%$#a¤¢5gTZ’ÖªzÆ©¢ÇUU?”LkíÒãª¢ŸTU?=”LkíÒOº²«êüP2å©kV] ªºà¡$Ñz=<Ae†êüP2­µu&š$›D=Ì
-JÅ²~jOYé
-Oùîq\á©õ\@K‹2O§EÊ“(óÔ|Î¤<Uö–‡”R+{Kóœr…§|‡È$[á©ë¬•³ÊÃNJ©•³JóLwpW9Øê¹ÀUÎyÉ6ÙÙŠìr-C©¶"».AùŠwU=—LkÍK6“®Ìq]ãyIRkë§£\™Oª:Ÿò’tFtSEg>ìîÙ(VxjÕ™ˆÔêIkF$¶TvZÌ¨YIRkã9“––òlF­ğÔzö¥²«ìÁººç%éÊé’TÆ	ªã”—¤(DÏºS•9Ÿô³º2Ç[m„LãVxÊO°™–¯ğÔe£¯œŸrmœ®*ç§.=®*<=ì™öªŒSOPÙƒNúÙ©¡r.èÚƒu§{XÑ”ZÁéšuAÖ£Ê8Uçx^’¢5]øSÅ†ªüP2=gvÙÁÙi1³*«gß¼$±dyº>J$
-÷ áÈÉwõ*BÆÖñÉY´@\Ä0ÈÉxõñõ§×Ÿ_Ş’1Çà­êÏ(®[TŸ~÷úó÷{l<…è8Ä„´.Ëw¿êûC¾R§(êLÍ0wD¿*;¡¹wö·!ê+Š0·ÃPéğcBæfÆğfKXV:<(N4í03NtC`lÚaQéğC”ÛfFoÛŒPî0y8ªÃª»Ã¢eCyJÓšÒ´Ãœ)ı··Péí E{ËÑX¸½ÅJomH´·œéÇÑ‘$±GNº =½S9•N»âÙSgßÌ[¿êÜ:]ÿõq€@8ëÏ¨¾ŞÃê%¢kR“ØšWä¬)eV§z\ŒÕ}ŒÙ²èèË²dŞLŒyæ×&™¶Ì"í’ïÅ=åFc–ÑætşŒævH4ÿ¦iÕôœeÌxãÜ*¥ 42‡D†³Q˜^ÜÕÕò bÈ0!”_…KjQÑñ±y ¤ÖV™å3$E™óÖ®ÆZiô¢›YT¿|Yşé»×Ÿ¿¿ìtå1NİÉŒì@;ø–×
-gÌÌU]öe~ËÏyÌñétÆ®é<”Ò6™ÎJÍŸÎÄŸ|­©¢d“R’&vOgò<@UåoH‡‰Ò1—v`Ü¢‘5$ dŒCûc‰0«?üÕ†YJóë90ïNé¬JHm5¡¿ğèw¯?ıòİ÷ÿÁ€ÒJ¯€@pG$L„×Ÿ_zÿÄP$ÀU%X¡Î×Š2.Í­ŠHJÊ”&–¤TZ’Öš•3Li3×§şxy~?e!IÌ0¥VÅXgùTÈãĞL‹`ˆEfÙóFˆEòÄÒ€¥S±TÂ°êüEÏx±(Ïºq"Ü!AÜËşr°€O@Ø¿¢ñËzxÊ>A@®S@ ƒ¤<O@À«hŠyCdyûM¸y•Û¹êør,	µ\®P	UBt?¼^ !Ó/!5XB–!¡†Û U‰°EÅ“O˜ w†°'ÈÅ0äÒpoEåR‰ şQi‚\8Î(‡\ŸÚ”fÈåG®\*‘Ì'YÛD.LÛÒnêlø’QÑ°k•dAï&ˆúD3à`ü™n]!ÓÍ‘µH¨‚HÌAï¨„˜è@Tjv°x¸AJ *(ÁC´Ú	âá »xÄèÕÃD
- -P´à!şÇxñ -ˆâùa°l˜ t X
-JO(Øö`éŒVnÈD	 )ÈSÃÓàL’)¸ß–%b#MÉ¼&Hˆ‰„;+=Æê!â AB\¤ )§Ûñp‘‚]<£U,âáM)Ã&ˆ‡ì·áS"fï§¹âiÉ€6A<\Üàã‡Á‚á A0ì“[KŠÂ	‚á£Âä¦ù ñ0QÕ4%]œ !.j°Ÿ­[¦È®Z$Ô’~s‚„¸ÀÁ.¡Ñ{×Ë ;hJø:^BÀÅv	>[3Õ @AxHå5ABLa’}
-LAu PA`>‚ LÁn–£O
-ÀDr—æ&	U„‡4[$Ô L¸&‚ ¸T„‡,‚ÄÓ º;%âa"Š‹ @A€ùt rü˜‚j@tšÊ$sç&!èÜ¹Ç¼QàäêƒO·b»Vc¸Ş—ÈMOPßÇŸQ§|¸.Öªá Gå#+ò™bi¥„X½S çc½ÉÄ¾„F‹ˆi=à-R)M1„´TÇKa–Ëuæx½¢£Râú\·
-ÚT^-Úm’”˜ÆP"¥Çm"%®ãõŞÑ"%W‘ÒƒH+ãÌjÀ!ÛùzœÉJ%Ä4ˆğ	ÙŠ„¦DZy!WŸÂ±¯q{A*®?qS	1¢‰	™Š„¦ØDZ9¡Wë¬À÷¿·ª×_Qñ0"Ó†(PñèŠx¦ØDT<6‘¾ŞíŠŠ‡i™8AW’SÙL¹R¥²á»b‡„‹T<Ì‹UÓ 'Pñ`E<S.VÃ³ôó×é=útÀ¼X5\8!Ï&WÌh7I<ü[UƒfSñ0ÑÃ>¹UĞ„9¾ØT¹ñ¯T£·Õè“I°H‚ª 	sÜ±‰„ØîØ»„Fo?LÁv XAæ8eS	ñ²ƒ„F«8®S¶í@°‚ ÌqÊ&Â—ç”M%ÄDl‚€aS69&t8e3Ø>åzdÛø +ğÁ§l*>| Ì`û”ë‘m;à¬Àsœ²©xøğx@QHˆ‰ X.‚€aS6Oßcîáâa"–‹ `A˜ãšMÏo|AÊÑ{>°\ø +ğÁ§l*>| åè‡‰Xö™­‚ÌqÇ¦²éÀf¨5v !P	U°ƒ9îØDBîØÑOäú·tTB<ì@4ÆB ‚
-v0Ç›X¦_;6‘Ó[4†C ª`sÜ±µ²V!Â*êrÇãñ7¦;¶hŠ@%TÁæ¸cS	u¸c‹ñøÓ[4E ªÀs<²‰ÄöÈş8añàÑŠ§ÌñÈ¦âé7|õğ°AÂ!ñi-îÉ'÷m¼-Q¼øòc²§<4C“	+§ÓC"+/Œ‹´qC¢Ò4WˆÏ’rn´7ó¦m¬\•´¸€aIÈÚJ6Ç!ŒJëÃXJ'åšÅèVï]>?„T}İÓäejwx°ÂM_úHš}‰6N¸ˆW9#ì"]g^£-¸u±{SÙ!Fº$¸¥tãSÍ©ùŠÔ¦d£
-7Jw“TúÎ]ƒ¥ãÇçÅ%¯çDY:ğ5uŒÂTV¥„Wz	¹6˜Òu,¤ëÔDDÀLlÛ’É—ˆHVDôçu¼ˆä"ºŞ±ŠŠˆ™l¹%÷0TDôœv¼ˆàVtÀK Ş”-™ˆ+"št2LE„ˆèz ›Šˆ“x¸a*’¼|Ûf>=/_ùsõùæ±ÿŸÉ”Š^‡$®(¬ğ‹sÂï’{šIÃ—ß»˜U"eV²™åæåÃ4÷QTv¶D§l2dXay
-‰ñ\
-–­Ñª…ö¬tè…Ñ«ŒøyGaùí-+aĞ¬F£VÈíö†Ñ¶ôÆ¯Aõ"³×m©sÑ$zËHMÖ¡=œgšj¶X³d&¹‰™–›¸¬\¢x ]ÒZòöÑÜ‰z<£‚ÅèöbBì8”]ß/5¨Da úö¿qY@%JJF›²,”:Äêçd1/kƒ§h
-H»?kHÒ¬åùiĞ3šG¸MšÑÜÎNªu‚Ò¦x °¨İÉŠ;Ò¯G«|oÓ¼rN1Üİªô¢ÚIo²§ôTn—ÙYáh;ó„µáõàËïÓÁ•hãô®×Ø›*L^qÎv¦kÃé©TLE*S\^¨T˜./×‡æ¢RáÆÚ­ĞD²m%º¶MÌ¬tşÜ6ÃAtò¶)Óyo(lKiSÆàı™Şp|‰rgÄ1gU­ô
-Vk/ÃÓ™`?ü¸o—>¶Y·D!zv¾Ğœ>CræuĞV6ÑV†wÒtŸšF4Ş‡TÀßÍ/Ïkî2}ÿNö”2«Ó½Z´wş.ªA7ñP^4ä:gÑ DíùÈ^4ánêú{)¸`İŒÖÁÆ)sg²'°ÅhÃØiÍ
- ”eÇwØ\¿Úqmcµğ«;·m´+Í7^
-µZÂ%p[¾ƒˆHßJ©a!…f3 ß¯^‚‹ì©Û,Q/6Uş„öìÒ¸rÍÆVk2Ÿ•>!b¥UûÀ~üqô’Ã”EÅ`±ãÍhyŞ ±çŞ cÏ4f·¹ËÍ8qŞ 1Ûn9 6¹ ‹ªp_SÍÊ5OÁgŒIndöà¨ÍW“Œ´ÍıÜ Ş*´aÃ`eêüny7´Œa(«î7ÕúaHß lÕ¦;äØô°œ½ß+ÓÆ‰ŞLÙ/E0dPñßÏ»ï¼øL:¶!kÜ£7ï „ÿRôî{|ëBç>úéB9YNXvé¾U³¬Ô,¦§á±éU÷»pşRJïY³peÚí²Å~®vÉîƒÊ´ûN03óÖÜoÇ]Æ>×NßM-æ	sĞµ"ÀÇĞpÚåtmx\²¢2J[v¹v%y²™ç±–ˆ4åõ ê÷£oizõE­4”§«ó"ä¶ß±- V«(ƒ‘Çút0Æşî—?kÑ•Mª›Æ[5ë/j;2Üªk¹i!‚ç~çı Ğ‡‡ÂÒ¶=J,®ºÛ‹”Ó×—èW‰á$7ö<è^ÿ"Å\Ï
-*UÌË†éX!†8WPÁŒw® ‚ÁŠ`¦DìóÒÀêƒdWwÇ÷Ã£W7Ü?W0PÌ”D0¼h}Q©^1Ü`}£}I 5ßğ)æ[YÏ>EƒÖÁNšÅ(Ö-kğ‚=^@ˆ! Ğ
-:O7õ–zéaÇ­B74ÒgF†q3á éœÖÁåq•f´Û{ …’ktKG\+Œ‘°º`æn×¹V.X¯Ì*cdnÛMMÄ9ƒ>ˆ‚¢ãÆ»^~ÒôA¡Mzæ ÿÌ¡Üí'	$Mr|]#âıqôîê“×ÚšchuùÉCjõç/˜T‰v¡Ÿ<`ÚÎ¨!´LvgY“¥+Ñ†MQéÅéÍÌš<âTš`eJn±ˆH°"’)F	3ìú Î&ùß5Ó‚Ë©1'ã°é˜	|Ñê)ÑäÊ//Ÿò*SbspŸR³‡¤¼’²Ê´HGä)“Ä—çH‘4nŠH›UÇ·ıv^Œö%ˆ…æX¾]Ç‚,=_lB§›3Áå›…O‚Ójîû„(V‹²\¦„££rá…£p®"ra kŠ.Ó§®š¡“ºD»ğx/UÚifH·<Îø˜9“ÆN`†íİ¥DY¡Ò*Ò\|Ä ‹PNIñ–lhJ´aCã4Ü0¬÷„{€àÑ8§VV%¤¶šû¢0Ä¶EØgF½Ç½;-ü¼Käòİ÷áW¾R–1l:ñqºkÔ”„©oúh‡›Vúˆ37£–õK:,+µ‘37¢Ñ§k%SQq"É]zäI•iã4:ÌGÛ‡Äå™Î’q­HÄ1•ÅFµUÿ‡¦šu¥æ)a+Ğ+8Óy‡oæ£ÌXHï­W«‚_–ñaLã\ ‰#²¯ÈùCı–@©YÍ$çcÍCTd;v{ ûÜØ±Š”+Ó%N.ÿ3åaïõÍ›ºhÌ"Lßu9Ş,±£]ì)—–Åå‘¾ƒó;øÊàa¥å¶ß¶c¥‹#{ö–ÑZw,RºÎù³KR;¨÷šÓï¿û›±
-ôh…\şô‚
-aš¸Ü–ãB<Œ|1Œß¢,šŠQÇGŒáçOáË‡¿9hÆ¥å¶¯Pç§ûWxyj“r±[{áçOI{mãå(wòùiùû#–?5uD¨ Â8.·åø²‘a[Ãà	×ì:Øq±£ 6†Z(–Û¾ŒÛşrûÒ‘á³\¬m¯S‹í/ö6ÚÆËQîä³££¨Ó¢¦E}vtûùìèAåÏrÛWÚQÔ´£¨Ïn?JÚ;;z–;ùduTû8%Ü6u¯m
-j¿O%¦§ã¼ıü)|mSp§Åéy/·}mÓìøÚ¦àY.â{ÛÔ=ÛÛh/G¹“OVGv°ÂBG¯a£ı6Â>tÆ˜MYl5Fl’Ùi¡ü½Üşµ1u|mŸå¢ùº×¹uôl/Òv^ör	Ÿ¼BªŒ¯aH•Q|_~WFRe•¤\ªŒ¯aH•ÑQçŞQH•ÑÁËQ®Si+€}êî_ût{Ã§§‹LÁ>uİÎğN‹¹—Û¾ö©»íSğ^.NÏ½Î}êŞÛÛh/G¹“OVGÑÅ)ql/û×¾M¸}*m[ˆßvÉ}{ñûÜiqzåö¯}{Ù¿ömâ^îœ´xl/÷ö6ûvãe/—ğÉë¨#ƒd‡î_›öD»°QA³Æ³ãşó§ğ>h¡üYnûÚ4äñµiÏ³\Ô·{›Ö=ÛÛh/G¹“OŞöù¶nËñµo»r0·³­œ}{Ù•ÊA#}/·íÛËşµo÷rq1çJı”´i;/{¹„O^GMœûf›ºÇìïkÆ`ìL\O÷îkm§Åux/·}É½£Û—Ø;z”â¬s›ºg{mãå(wòÉ›ºD¢H$ŠD¢H$ŠD¢H$ŠD¢H$ŠD¢H$ŠD¢H$Š½5q‘GX)l/û×Æ°Ù•ƒÂĞã7Ãnë¨Ù•ÊA¹—Û¿6¦¯á³\\{[GÏö"mçe/—ğÉê¨Œ'C¢Ç×Æ°ÜO*›ÔbäÊ»Då~Â9hÆ¥åL"Ñãkcø,§ÅYçÖÑ³½†–ÃÎ5
-iG¯]©@ÚÑè®{*#H;sa%åÒ_»R´£G»2‚´£/G¹Şn‹üèèşe©2Ú5ë¶¹;ªŒvÚv(°©2ºkİíKSe´k]½'ß%Êh§m¼èTñ;*e\äbŸºû×>å®Dœ°İ&íSv¥²Ó¢Â9Êí_ûÔİ¿ö)x/§ç^ç>uïíEÚÎË^.á“©u‰á­‰á­‰á­‰á­‰á­‰á­‰á­‰á­‰á­‰á­‰á­‰á­;ÏºÛ‰#B©÷“‘rôd¤Üy2Ú~>OFm3ÅÒ“ÑVç§û=)wŒ¶Ÿ?%í'£³ÜÉ'«£
-CÑíd¹-Ç×Æ°Â­a-Cg6¥¿ıü)|E†Z(–Û¾6¦¯á³œg[GÏö6ÚÆËQîä“×QËûÉèøÚ¦ û!;~"†¿ÿü)|m‡óîG¹ık›fÇ×6ÏrÄ'îÇ†OI{¶ñ²—Kø}ùÛÿ½õI
-endstream
-endobj
-183 0 obj
-<</KiCadStroke0 184 0 R /KiCadStroke1 198 0 R /KiCadStroke2 237 0 R /KiCadStroke3 246 0 R /KiCadStroke4 257 0 R >>
-endobj
-184 0 obj
-<</CharProcs 185 0 R /Encoding<</Differences[ 0/.notdef/g01/g02/g03/g04/g05/g06/g07/g08/g09/g0A]/Type/Encoding>>/FirstChar 0/FontBBox[ 0 0 1158.62 1408.62]/FontMatrix[ .001 0 0 .001 0 0]/LastChar 10/Name/KiCadStroke0/Resources<</ProcSet[/PDF/Text]>>/Subtype/Type3/ToUnicode 197 0 R /Type/Font/Widths[ 0 952.381 952.381 952.381 952.381 952.381 952.381 857.143 1000 1000 1000]>>
-endobj
-185 0 obj
-<</.notdef 186 0 R /g01 187 0 R /g02 188 0 R /g03 189 0 R /g04 190 0 R /g05 191 0 R /g06 192 0 R /g07 193 0 R /g08 194 0 R /g09 195 0 R /g0A 196 0 R >>
-endobj
-186 0 obj
-<</Filter/FlateDecode/Length 8>>stream
-xÚ    
-endstream
-endobj
-187 0 obj
-<</Filter/FlateDecode/Length 121>>stream
-xÚM»BQC{¦ğQœ›ÏÍ
-´¬@… f}"ø‘,;&k
-ç@À|Ie‚¤J÷ÀÊ®Yb‹x‚8Ïİ°“ÒXzô<`­â•_sÇQ)lıK}1ß³6#Ñæ£æ!):¨éb;G}ê©LÉ¬wÿéXÒ'u
-endstream
-endobj
-188 0 obj
-<</Filter/FlateDecode/Length 142>>stream
-xÚM½‚1D{¦¸	,ÿÅvV e*ôQ³>FJŠHOO¹;Ï¡d%`¸4¨eD„iÎ‹Oi™¤&ø@pï÷‚N&Ïş¥œ$nxÃ¬ˆçh5¼«ÜŒÌ¬»xÍ]ˆr§êYŠÈ3Xâ¤uÔ·
-¡Éãwà‚C±¬†¬4*á6êJ5{ïÛæÛå#6)
-endstream
-endobj
-189 0 obj
-<</Filter/FlateDecode/Length 154>>stream
-xÚMË0CïL‘	¢8m~+peNÎ¬ODAí!’õä8N™òHĞD#ƒÃ Wµ¾Äƒu€Şºö<Ú®œí’ô¢tp‰mô$ÓdP)xj5ñXj“>ÊîAƒÒ$1YÓ)Õõ%¿è]Éô ³V½5*Øq&‘ãúnØ¯s`DKx†[ÿ_wò.&Ç@
-endstream
-endobj
-190 0 obj
-<</Filter/FlateDecode/Length 108>>stream
-xÚMŒ½	`C{§Èáşï»l]ÁJ´v}±„ÇK&~‚Ğ-	gWAU…3[BKw]Ø4W¼¡¸nX•U©¡ÄÁëG\¾ÏOÜv˜½{O¡ˆ¬f#Œ.”'[cµ‘aZü‘.ïRÄ
-endstream
-endobj
-191 0 obj
-<</Filter/FlateDecode/Length 160>>stream
-xÚM»‚1„{¦ğ'??V e*5ëcô+J
-K§O¾³¯¦ÂRˆiH‹I:áN"Â¨ja~‰§4¨	}IèŞó¢”Íÿ_A2KpÍŞ¤Åá”êâ&k)Ãò'ÃfF¥‚¡ÕÄãR›ôcpÃµîïätAñ¤°~{êAF)rÆá²
-¸œÉ6Ì|\ß-Ö‡›¬Ûµšîäİ~¨G0
-endstream
-endobj
-192 0 obj
-<</Filter/FlateDecode/Length 194>>stream
-xÚM»mEADsWAˆÿ§§náE–»}ó´ZqƒÕ¢#fhÔb 0ÂAL1#€™	»§Ğ8Å‹&Š2üÃç¼o˜VŒÈé¢côÜ´è¬ÆÂXÜÆ]ŞHUu%²é ÕBj¦0”ŠAÒ„–•ŠÅô Ö‚åùi'÷›”c²:!=Ø‘"MúAî*«*>s¬sc“?Ò/I=	«*9wXçİâ¦·œ'\r·XÕİtï56ı>şd]Š
-endstream
-endobj
-193 0 obj
-<</Filter/FlateDecode/Length 109>>stream
-xÚE»QsªPëùù×éµ@Ä1íŸ“ƒ@ÉV*Oá6(6ÅÊ±¶IF€J—ô-Tº/‚LYF|A<'o¬VÙğ*Ñv|0²Däœ8Àöñ
-¦kN8-_%³x£”VÇŸx\ôyË
-endstream
-endobj
-194 0 obj
-<</Filter/FlateDecode/Length 191>>stream
-xÚm½mƒ1DûLq<Rü[!mVp8uÖÇøTD á<>’ª*» Xï€-—Ê-É =Uf7nXbN|ƒxßõ‰,Ê²A[
-Gñ…æëDUKqG'e4P¾ƒÂ6	[H)®ƒ¬1é¨£Ë§¶Ç<È_²ÇÓùâˆ®†«mùÇ,÷ø‡ğB/éí•%³@‹µ÷·cMK¸üpâ~¿Ÿ)Ÿ	WãØsÌ•ŞåÒÔCáu·Ëó"xû\"Rú
-endstream
-endobj
-195 0 obj
-<</Filter/FlateDecode/Length 175>>stream
-xÚM½C1ƒûL¡	Q–V¸6+¤
-îê¬Œ‡çB€ñAICDx†„l¤n¼2	ˆâD,…»“^¸Xô!ĞÏÌ›ZšC¬×l7ıQ%¸%Èb_ş¥…fñ"I5.ÈA¼Æ$ôPM^prñ¬bÅÒAáÂ¾rˆö~-Ûê›ÔÚ·
-’ÎZyœ;ıíŸşz„Äòjr «î!¼ş*‹á6èI/
-%H	
-endstream
-endobj
-196 0 obj
-<</Filter/FlateDecode/Length 156>>stream
-xÚ]=BAƒ{NáDñäg2W å
-TèQïõ7»OÀˆÂÍÙqBU•N±
-7™™ £$ ¥ÊZ‰;NFü€¸¶0+Ñ0m'oÂ:3…Kw4¹D½ÀŞûF£¢Ë¨ÿÍKbøJÊÒÎÒ<g–Ãš&EİÈ´îc³…«øÌ-Û=ú€Ú
-Xœø´ü”ü>îÀ—_{<è
-endstream
-endobj
-197 0 obj
-<</Filter/FlateDecode/Length 266>>stream
-xÚ]‘ÛjÃ0†ïóºì®ìÚm¥#Æ,{×V2³Å6{‘·Ÿm•vaóIòÿ#Éì4<F`ïŞÊLÚ(«½x‰pÆY›¢¬@i®Q¾å"\Á¢xÜÖ€Ë`&mì#×à7Ø=ë“PwÀŞ¼B¯Í»1xû½5!¦Ç‹s?¸ 	À¡ë@áı^„{Ëj¤$ÿ«n¡ÊqII«puB¢fÆ¢å¼ƒ¶ï»úW+9IÎ“ü>>-ãSÎë²‹\W‰kâ:qCÜ$Şïˆ‰ï37Ùç8û<gŸ#q“»vZL«¼M./ŞÇ¥ä}çyÓ¤ÚàíKœuI•Ï/…g
-endstream
-endobj
-198 0 obj
-<</CharProcs 199 0 R /Encoding<</Differences[ 0/.notdef/g01/g02/g03/g04/g05/g06/g07/g08/g09/g0A/g0B/g0C/g0D/g0E/g0F/g10/g11/g12/g13/g14/g15/g16/g17/g18/g19/g1A/g1B/g1C/g1D/g1E/g1F/g20/g21/g22/g23]/Type/Encoding>>/FirstChar 0/FontBBox[ 0 -81.7524 1198.42 1400.8]/FontMatrix[ .001 0 0 .001 0 0]/LastChar 35/Name/KiCadStroke1/Resources<</ProcSet[/PDF/Text]>>/Subtype/Type3/ToUnicode 236 0 R /Type/Font/Widths[ 0 1000 904.762 571.429 857.143 476.19 761.905 1000 476.19 1000 904.762 904.762 476.19 857.143 952.381 952.381 952.381 952.381 809.524 952.381 476.19 1047.62 857.143 523.81 761.905 1000 761.905 904.762 904.762 809.524 761.905 619.048 904.762 809.524 857.143 904.762]>>
-endobj
-199 0 obj
-<</.notdef 200 0 R /g01 201 0 R /g02 202 0 R /g03 203 0 R /g04 204 0 R /g05 205 0 R /g06 206 0 R /g07 207 0 R /g08 208 0 R /g09 209 0 R /g0A 210 0 R /g0B 211 0 R /g0C 212 0 R /g0D 213 0 R /g0E 214 0 R /g0F 215 0 R /g10 216 0 R /g11 217 0 R /g12 218 0 R /g13 219 0 R /g14 220 0 R /g15 221 0 R /g16 222 0 R /g17 223 0 R /g18 224 0 R /g19 225 0 R /g1A 226 0 R /g1B 227 0 R /g1C 228 0 R /g1D 229 0 R /g1E 230 0 R /g1F 231 0 R /g20 232 0 R /g21 233 0 R /g22 234 0 R /g23 235 0 R >>
-endobj
-200 0 obj
-<</Filter/FlateDecode/Length 8>>stream
-xÚ    
-endstream
-endobj
-201 0 obj
-<</Filter/FlateDecode/Length 156>>stream
-xÚ]Ğ»1ĞÜU°‚‡‰jÁ©[pd¬ãkÿ¸XÜYp@@x”¨‘¨ªè•X°^XY2Õ@O[JŒ¶¡Ü»^â^Ğ•âjğŞôşşÑ!9¸t§ÉZæ°¦bÀjœ7/¤ÅIƒXÚ³t\½C–^Íš¢n2]±Ò¶cŠ˜c›‘0¯-€çõŸ”Ÿß;ä!·_MD<½
-endstream
-endobj
-202 0 obj
-<</Filter/FlateDecode/Length 167>>stream
-xÚM»1DsªØ
-Fû··RZ B¾˜ö1X‡/°Vzãù;Z*1yA™IC]H81a)tïôüBAÎOoºÏ÷¢–‰ÌFÆ
-›¶ãOº&¤˜µÀ3 TàZ“¤º0U.e›ÁÌ.Ä¬ƒ+.®ÇnÏe[êÙ¿“69“N× -†·$÷€Z¿ğu·+-ĞÄ/ÉÙ×ÿöMÎ…Íú[}û ™?G(
-endstream
-endobj
-203 0 obj
-<</Filter/FlateDecode/Length 121>>stream
-xÚE»1CûLÁ	}mk…´·ÂU¯ÎúäR¨y$Ÿr*Ã
-‚(š,•¹ÓŒÖz:µÁ©PQî¼¡xö½ •4_¨Q”X¸sPKn²qÀ}Q*Û%Fo×u£ˆ¯`ÃWrjÀS(ıd#–°Òğ[í[ş'·€&š
-endstream
-endobj
-204 0 obj
-<</Filter/FlateDecode/Length 148>>stream
-xÚM¹BADsªp#ßG¤´@„>1í³}ØÀÉÏÑQ7bò2“† ZH˜³a´7İ?PëéEB×uª%ò-¼”'¥Z˜Œ¶‚r3˜ÙFÌ<ñs¤ÃğJr¨õFZ2¼¹F®³%O~W¿ö?9ş]•‰ÌÚ’ORÆ˜Ğ­=-Pâ‹Üèò6;Ï
-endstream
-endobj
-205 0 obj
-<</Filter/FlateDecode/Length 131>>stream
-xÚm¹1sW±,øHÙ‚ÓkÁ‘qİ¾ø¹¬€	9;¶ÔZÑD`]ÙS¬y¨a4+Ü*Ê˜ÈŠëœ;Ü“R^ƒ¡…<;‡6xÊd÷ƒ£Oñ+a±b>UjûíÊ”ÍÎm9œ©gSÚû¯£íŸùzV©—X8X
-endstream
-endobj
-206 0 obj
-<</Filter/FlateDecode/Length 61>>stream
-xÚ373Ô³40U0P0±Ô320P0²„Ğ–†Fzæ@	= ?ÅPÁĞÀPÏÈ,W0Tğâ,. €r
-endstream
-endobj
-207 0 obj
-<</Filter/FlateDecode/Length 106>>stream
-xÚeÌÁ	BQDÑ½U¤‚a&yñ'-¸µ…¿]Û¾Qáp‰Hbf´Õğ9<…,™”D(2 ‘}Âqìn²ÓìbvZĞİ>¢7]ílÍFúúÊVnµJü©ôÿm‹WşÌ©#Õ
-endstream
-endobj
-208 0 obj
-<</Filter/FlateDecode/Length 116>>stream
-xÚmÌ±BADÑÜ*¦‚9°ìÒ‚©-y4¶}×Àoò’Ç…œEµÁM7ƒq,¡¼Ø{¡Aípdbmó†pİó@Ä¢õ@˜36z¥«i¹ğÄíhú3ocÎ‚|$gùv‡r›TÆ7­Á©<U¿_§‡7\>dV+*
-endstream
-endobj
-209 0 obj
-<</Filter/FlateDecode/Length 174>>stream
-xÚMÍmAƒï©‚
-,ÌÏ´kZx§èåœöC´ZíĞ'ÙØPU1#*Ñ°Y,‰,
-™Š@O‡¼*±†ı
-åsæ[Zi!Ş‹-?R‹hMñ¼œß²ÙĞ(q5ø½e™£¨‰RtÚ¡òJl†D$ÌëŸxA;%C{±¾¶í—ú!µ¯ŠºVë°Wúç>-{Ù’OÊ»Éîº‡ğş	M7>èK>ş ÒÖGŞ
-endstream
-endobj
-210 0 obj
-<</Filter/FlateDecode/Length 156>>stream
-xÚMÏ»1Ğœ*TÁ$[¿HiˆábÚGsgNWòºx"\‰i”™Ô–BÂf°¾‘aÒòü¡À;ô!¡{Ÿ…;Üƒ+F‡Kä¤7=VÌÜòL-Z©™Œ2İd¤!d^S-#Áe4*àR-ZŒŞõi±IDÂB¶©ŒŞ6—ş[¬×Ë<³ål¸äüÅšzĞíHˆ@I
-endstream
-endobj
-211 0 obj
-<</Filter/FlateDecode/Length 108>>stream
-xÚMÌ±Ã0À>S`AŠ²´BZ¯à*g×Y?La%›Ài[wÚ¤›ÁSÌ!È2™•(2¨’ã‹b¯ÒÂ³î…ˆA›‰áš†}›Ï%'v5úèsF½ºÖî–s‰~tÏşhÇãZí#U
-endstream
-endobj
-212 0 obj
-<</Filter/FlateDecode/Length 104>>stream
-xÚmÌ»AĞœ*\5ÿİi”ˆĞÓşMpÉüìXEm š&KenEY±§ˆØm¼*Êòƒâ9ùÀ}S:á½Xƒ¾ğ\ğÊØãoÄès|ÀZ«îÌõs·záqÑ"+
-endstream
-endobj
-213 0 obj
-<</Filter/FlateDecode/Length 109>>stream
-xÚEÌ»AĞœ*TÆö®-^DÌ]Lû˜ ”<iTÔ½ ØM¹ÒK¡"ÉF—/êÈãƒÊ˜ÑŠûä	káÎ€WQÚq!#‘?9q@Ûi«°Ä¸æê‚[Ñs¿t¢BÙâøËÛãÊ©
-endstream
-endobj
-214 0 obj
-<</Filter/FlateDecode/Length 122>>stream
-xÚM±Asªp+¯Ïö[ ¥"ñ·ÿ†×¥Õh´ë
-ÃX/˜ªXÑ€Ô¾Ãˆ#Ü;+‘-mB¹ö=d%Q2ôèy‰•Âg~ÉSn3ÁÒ?ë$üi¾ÖËQóFc&½wÓa+õıJ"s~ú/;='J
-endstream
-endobj
-215 0 obj
-<</Filter/FlateDecode/Length 190>>stream
-xÚe½m1ƒûL¡	ıÛZ!mVH\ê¬ÿ|8øY@
-Ä‹U¡°)Ääe&A, Â¹…Å#¾—fA®O$ô¹Ş…NÄ¸ñcôK©†)|ĞEC
-ì“DÃ1Ro”‰Ì±ˆÛBS:sE‹ 8n”*¸V#9f}ÌK1c4o«”jX0x¸Ş[%w•CÜŒ3e30Ä›³ÙW´t-†lnrZì©Vu[·ƒìüv¶÷¾è‹>^ò‚Z;
-endstream
-endobj
-216 0 obj
-<</Filter/FlateDecode/Length 194>>stream
-xÚM¹mD1DsWÁ
-<Ä«§na#Ãİ¾µş@ñÀ™!Ù®°bZe&uo Âyæ§xíš±›şHès¿oÊDäîâcôKiôC«íJ¢¾¡od3Ûˆ²l#³·ï”XĞŠ´+ƒ*%ü «åùY'BúMÊ‘²ÈœÁÌf¤HÁÒ~»Ê¨JÎã\!höGú%i'aT¥çã<[ÜôÖóÏ„Cî£º›ó½Æ¤ÑÇ?]_
-endstream
-endobj
-217 0 obj
-<</Filter/FlateDecode/Length 196>>stream
-xÚM¹mD1DsWÁ
-¼œº…ŒïØí[ïJ€ âQ3CjBa-Ääe&A, Â¹‹]<VÍ‚\~IèsİoÒax%Y0xu~ÈÍ`fd¼/Ê¸ÎA*™õR]ÔâĞ^>SH™›¤`8Ö\Š:Htƒ'UöÎ|;—1&ôH¯jDİéŞ»×š¹Ó­%N]†–'±1ºÕ×kÓõ;â@ë<'{ëD¹ n‡¹h8*õ˜@/‘{ŸèßCøE/,Vq
-endstream
-endobj
-218 0 obj
-<</Filter/FlateDecode/Length 95>>stream
-xÚEÌ±€@À)<•äÿC²-+P¡§f}B…¥È99$9¬CĞ“&ÊŠta«‡Š&£}oz™Š­rÂº1ÆZ:)….¬îtÿ›ù™&ÆVËó3³cy []S
-endstream
-endobj
-219 0 obj
-<</Filter/FlateDecode/Length 112>>stream
-xÚMŒ1A{^áXÎn’İ|ö¾pâj¾O¢°4šÄ®œÛ xqHaŒfš´¸Äİ—³YÆl|Ápï<°2™¹PY”o\?3õ]~â@ŒÍXİŸ!ª.Œ}%r—y¿•Š1üÏ¸½Ú ™
-endstream
-endobj
-220 0 obj
-<</Filter/FlateDecode/Length 82>>stream
-xÚ=Ê±€@DÑÜ*¶†…LmÁÈÑØö%Ñ`“·¬),…b”˜*,(1‰´”êƒ.l8*%»y@l½îS´®&ŞÑı?º°cyæ
-endstream
-endobj
-221 0 obj
-<</Filter/FlateDecode/Length 86>>stream
-xÚÌ±€0À)<e'ŸğY–¨Ô¬Ï–,Ÿd+vN/±Ø$¸3rÂ^É(pHÌ‚Ë°ÌYõƒqTîZFcÏ¢>D•½ğl=1ƒ­œØ~‘?
-endstream
-endobj
-222 0 obj
-<</Filter/FlateDecode/Length 104>>stream
-xÚMÌ±Ã0À>S`AŠµBZ¯à*çÔ^ßJ'š•ƒjC›t3xŠY‚ÌçjÔ’ıƒb_£Âså…>Äæåš†7"Š6ó–ÛmaÎXW¿•¾t ÔèÕÿiÃãû¿
-endstream
-endobj
-223 0 obj
-<</Filter/FlateDecode/Length 101>>stream
-xÚM‹»ÃPûLÁ	QŸg½Òf…TSg}«1‚Íñ®<Ø2rÓÍà%VëH®9Ô€· ×8?ÏÙÙÆ]0gŒôEtñP"ÊhãˆhÚ.d=úèÎN¼ğ¸ bÛ8
-endstream
-endobj
-224 0 obj
-<</Filter/FlateDecode/Length 96>>stream
-xÚUÊ±Ã0CÑŞS`A‰”¸BZ¯à*—ÔY?lr¾h>ŞJ±,`˜E7ƒ‡[(9W1¨— ³ÍÂ£÷„*èc·2çhõÆÊdæºÓ'æ6V8nö+ìøÛ!
-endstream
-endobj
-225 0 obj
-<</Filter/FlateDecode/Length 153>>stream
-xÚMÏA1Ğ½§à?|Z
-½‚[¯àÊŒk¯/:i:MHšW ¿TUT‰JŸ°º˜ÒYÀæ,y*1Ê>B¹W½dê„[—¦†VMoñàT‰HxPyHk	~éZÂE‡'´ç•’–ChŞÃ~4ˆ©5h`oE+ëüß6ÍqîÜsI½,O;ï;úŠyıÌíÙ=`
-endstream
-endobj
-226 0 obj
-<</Filter/FlateDecode/Length 120>>stream
-xÚ};AC{Ná¬•dfò¹í^
-AÍõÉhEK)²Ÿã„+K³h"8RËPjŒ6T´˜3ñĞ½Ó›ù@qïyÂ¦1W ¼(½1SXb©xáDèåş£F.†Nø¤¥oa$¥ú§{´ğë:Æ•İ—o_Ió&"
-endstream
-endobj
-227 0 obj
-<</Filter/FlateDecode/Length 130>>stream
-xÚM1Ã@û¼b_°8øBÚ|!UäÔù~Î²d»@B³ÃÒâœixÓD`¡ŒR¨D0V¢¢ÍòÂ{‡Ê\ÒŠçšÆ(J:›²¤ïI†Ç*Úğ:YÍÁRÙ­
-Nu´)İzY^Â;›6¤öE¦Ûu53™9Q–Ô–¹ÿü½‡.
-endstream
-endobj
-228 0 obj
-<</Filter/FlateDecode/Length 173>>stream
-xÚePKB1Ü{
-N0Z~Wpë\™ºöúö©M_â‚„óŠ;Â•˜zA™IM`)$l›a)dOº À'éEB×YêÉ(Sj¬hSö¤–†NÍ<¹ƒZKpµ
-¸ÔD´=|f*Òâ„D$,ä¤ÊhHùøüœK]Ÿ•^^à¹â ×/{#!ßn«ÂîqrNéĞ<§/do¸TûŠå¼/]éëãï?ƒnty>ğJŠ
-endstream
-endobj
-229 0 obj
-<</Filter/FlateDecode/Length 163>>stream
-xÚM¹mD1DsWÁ
-<E²§na£…»}Ëü¥@€ğ†s7B˜¼¡Ì¤!ˆêÁ°%K£¼è%ŒuóCBŸë½I›á9È‚ÁKù&«@Š“±ÂVÎ¤Èi¾ÈHk?®I¹Jx•¸Ôê&­¨ÈËUà+yØîœäf0³‹˜íëQ[™ÏæÌB¤\¤tçWëî<É=ö®Ó~ÈÿÂãú¢_¥ªF“
-endstream
-endobj
-230 0 obj
-<</Filter/FlateDecode/Length 82>>stream
-xÚ5Ì»€@Ğ)<eßÿV e…«Ô¬O
-("YÏrz3§*„2™$¸6æ’1Ø£(Gø2,³E|`ìqgˆ¨¤NÇèÆøşıráÀößª’
-endstream
-endobj
-231 0 obj
-<</Filter/FlateDecode/Length 116>>stream
-xÚMŒ»BAsªp+Ïv¤´ğ"1íc8éA`i5;Ş%ö"&o(3i¢„r5j
-aÙáOÆçEB×¹;™¸ƒŒ6_Ï“ôÚÃº,³ùµ*âTi(á±ÜfF­×ºíßÒÒmÿo_Ş£·&¬
-endstream
-endobj
-232 0 obj
-<</Filter/FlateDecode/Length 190>>stream
-xÚM»1DsWÁ<àGüµàÔ-\tXÇ×şi±°´ â‘3C±y C‰i4”™%HWv‡ÇYH£FÑœ5bı‘Ğk¾_ÊD$u4x}o¸:(åêÅ€VL)Ú$×äAénŒá3˜Ù˜¸}‹Ş+ÊœÁs­Ïr6VXÉiT—Á&V”±TÛÚ:Ò“h3FÆ<Š¢<o$³à)7U¥¡„oÎ­×;ı{ı÷MÖ	—êMïÆQ¦
-endstream
-endobj
-233 0 obj
-<</Filter/FlateDecode/Length 109>>stream
-xÚMŒ±Ã0ûLñ<H½¨+¤Í
-®‚¸öúV 8IAp`Z1Z‡¡›Z8#5Œšƒ+DŸbs¸9Çl8ó^’VY£f´_ê'ºDI¹¸ãîEë‰ÿêr5Ï"?ÕíZk#z
-endstream
-endobj
-234 0 obj
-<</Filter/FlateDecode/Length 148>>stream
-xÚM¹BACsªpë«RZ b>1íc†¿“gK–Ê²Œ˜VC™I]à%$Ì‰°4jİ?Psô"¡ëÌƒ2IæÍ“"K›Œ6F­b´ëF¬)ë¯bn'ëDHÑf¬ŒÉ¥(Ïd<eSUJxsnı¦8¿w4xjÿ„'ùµ8U7º¼78o
-endstream
-endobj
-235 0 obj
-<</Filter/FlateDecode/Length 132>>stream
-xÚM»ADsWA#>-8uYçØí›Ói­HŞ¼ÑP<0C‰i”™ÔBÂîğNÄÜ M
-¢¥/	=ûŞd–àr2VXKŸ?‘…NzÑŒ@ÄÜ´ERRÜÖ”¤RÁĞjjHaª¸““F2Êu#–)ck­rŞíkÿñÙR.(
-endstream
-endobj
-236 0 obj
-<</Filter/FlateDecode/Length 379>>stream
-xÚ]’Mnƒ0F÷œÂËt6`	!%$HQÕ5½ 1CŠZŒeÈ"·¯g&J¥.@±çó¸>îvXDüî's‚Eôƒí<ÌÓÕg¸6’JtƒYî_ô6cë¢84ŸnóãÑö“(K„Åyñ7±zê¶{ñ›ïÀö"V§ÅOßĞLv	åÓÕ¹Á."U%:èCŞKë^ÛDLİÜ€Eù·şys }K62S³køÖ^ *“¤eÓTØîßZšsË¹7_­[eØš$YVVÄZ"§ÄÕ3®çÈ9qºEÖÄ*A.8g‡¼æıä×Sä-×)sÇuÊ¬9ç€¼ç:9ø,â†Ï’	³Ffÿó%ûè&Ù?Å³$ûgè#Ù_5ÈìŸQûë™ısêeÿ\!³A9ì¯ÑY²¿¦Lö/È‡ısª³9ŠıuÌşÿ›ºÿìUì¯×t‰÷ÛÂëÄ±{L‰¹zˆf“f§b°ğ_79ì¢çkÀ6
-endstream
-endobj
-237 0 obj
-<</CharProcs 238 0 R /Encoding<</Differences[ 0/.notdef/g01/g02/g03/g04/g05]/Type/Encoding>>/FirstChar 0/FontBBox[ 0 0 1200 1402.38]/FontMatrix[ .001 0 0 .001 0 0]/LastChar 5/Name/KiCadStroke2/Resources<</ProcSet[/PDF/Text]>>/Subtype/Type3/ToUnicode 245 0 R /Type/Font/Widths[ 0 1000 857.143 761.905 476.19 761.905]>>
-endobj
-238 0 obj
-<</.notdef 239 0 R /g01 240 0 R /g02 241 0 R /g03 242 0 R /g04 243 0 R /g05 244 0 R >>
-endobj
-239 0 obj
-<</Filter/FlateDecode/Length 8>>stream
-xÚ    
-endstream
-endobj
-240 0 obj
-<</Filter/FlateDecode/Length 144>>stream
-xÚMM!F÷=' |ˆWè¶Wèª™®{ı:3Õ’ÇOîAı_YE¹:
-°AŞ É~zöøPJrU£2š¾T½1RÈ=¸:è •,Y·®I0ÑAd±ØQÀX£u™jìMOÔÀ)õôs†•¦ú»je»w®¹ğÂÙ–‡ŞÂË`©OÍı˜ÇqN=
-endstream
-endobj
-241 0 obj
-<</Filter/FlateDecode/Length 141>>stream
-xÚM¹CADsWA–£§nÁ‘µİ¾¿ô¯HŞ0Gdu°ˆ‰1JIåT¢Y¼è­›¸?ıHé¹İ‡RwcW¾.Â4É° Xz\®IÖÂAîƒµ²`mY\mÊn½$÷1q^í79Ş®Œàˆ\’O’îaK{`pªoäE?© ;~
-endstream
-endobj
-242 0 obj
-<</Filter/FlateDecode/Length 87>>stream
-xÚ5Ì»€0Ğ)4Ov~ö
-´¬Š5ë“»„BôN­ª
-IM’+b÷ÊÂìè:·e^(Î™–M¼´©zÅöÏ@ÓµıfàÂñj6c
-endstream
-endobj
-243 0 obj
-<</Filter/FlateDecode/Length 123>>stream
-xÚm91E{NñO`yIbû
-´s…©ĞPs}"%$"ËışR¼‘$£13”•,mŞ…U¨hâ”şÌ‚{ßÌ‚8+,š$°¨äR`u°×b¦óM¦âmÇLŸêøŞrVZiáF!¿N¡£ÿJûg>>;ÕÛïü8.
-endstream
-endobj
-244 0 obj
-<</Filter/FlateDecode/Length 49>>stream
-xÚ373Ô³40U0P0Ğ300P02…Ğ–Pq(?ÅPÁÈ Â,W0Tğâ,. oI½
-endstream
-endobj
-245 0 obj
-<</Filter/FlateDecode/Length 245>>stream
-xÚ]MkÄ †ïùsÜ4n³½¡l	„ÒšşW'©´Q™˜Cş}Õ,[èAyæã_‡û§ŞÙì¼0Âh!\üJá‚“uU-ÀX¯Q¹õ¬BÅ’xØ–ˆsïFmì#—HíY™;`od¬›à0DòßØySzXCøÁ]R‚Á1Í{QáUÍ¬¨wANŠ¿úçö¸Şiop	J#)7aÕr.¡í:Y¡3ÿjÍ®¸ŒúKQê¬S'ç‰EáS“ùXøá”ù¾ğñ1sSXğ2û:%¿’·q3¯W¢ô¯²²b9›µo[>dU9¿yÌ
-endstream
-endobj
-246 0 obj
-<</CharProcs 247 0 R /Encoding<</Differences[ 0/.notdef/g01/g02/g03/g04/g05/g06/g07]/Type/Encoding>>/FirstChar 0/FontBBox[ 0 0 1057.14 1402.38]/FontMatrix[ .001 0 0 .001 0 0]/LastChar 7/Name/KiCadStroke3/Resources<</ProcSet[/PDF/Text]>>/Subtype/Type3/ToUnicode 256 0 R /Type/Font/Widths[ 0 761.905 476.19 571.429 523.81 857.143 476.19 761.905]>>
-endobj
-247 0 obj
-<</.notdef 248 0 R /g01 249 0 R /g02 250 0 R /g03 251 0 R /g04 252 0 R /g05 253 0 R /g06 254 0 R /g07 255 0 R >>
-endobj
-248 0 obj
-<</Filter/FlateDecode/Length 8>>stream
-xÚ    
-endstream
-endobj
-249 0 obj
-<</Filter/FlateDecode/Length 88>>stream
-xÚUÊ±€0DÑ)nëì$N¼-+P!¨YŸHE×¼ûÕU‚…$Œ&©)b¸æ»öïmn(Ö¾E,5hÕ…ê.îuÒ‰¹Q¢föÉ/[´äÙ
-endstream
-endobj
-250 0 obj
-<</Filter/FlateDecode/Length 111>>stream
-xÚmÌ»Ã0EÑŞS¼	şDŠ+¸õ
-©‚¤Îú‘aEiÍå¡<ƒ¤ã3CYÉº fŸá!cw™û˜'Ì:q5ØDïU*ŠØ;^8V“?Óbòˆ6§n)å$q;So”â·ê÷×íáí"k*Ù
-endstream
-endobj
-251 0 obj
-<</Filter/FlateDecode/Length 113>>stream
-xÚE±1ûLÁ	Ê’ŞÒ
-i…T¿ÎúyÀS¨9’§è*Ş
-…$›X*úâê¼ôÎfçÅó¾7´Bš%ê(¡'.D?D‹›œ0KaÔ–ëÚÈ}
-,Cº:,æ“OJEÃo5¶üON<¾‚¯&R
-endstream
-endobj
-252 0 obj
-<</Filter/FlateDecode/Length 92>>stream
-xÚM‹±€@{¦ğQ'"¿-+P!¨YŸ—ş‘åæ|N§”)zDUáêÂ2¬“[LpXß†óÀ°õˆRiéà”n°RV0‡{,Ñ–ˆHqÖØw»°cy9Ûç
-endstream
-endobj
-253 0 obj
-<</Filter/FlateDecode/Length 141>>stream
-xÚM¹CADsWA–£§nÁ‘µİ¾¿ô¯HŞ0Gdu°ˆ‰1JIåT¢Y¼è­›¸?ıHé¹İ‡RwcW¾.Â4É° Xz\®IÖÂAîƒµ²`mY\mÊn½$÷1q^í79Ş®Œàˆ\’O’îaK{`pªoäE?© ;~
-endstream
-endobj
-254 0 obj
-<</Filter/FlateDecode/Length 123>>stream
-xÚm91E{NñO`yIbû
-´s…©ĞPs}"%$"ËışR¼‘$£13”•,mŞ…U¨hâ”şÌ‚{ßÌ‚8+,š$°¨äR`u°×b¦óM¦âmÇLŸêøŞrVZiáF!¿N¡£ÿJûg>>;ÕÛïü8.
-endstream
-endobj
-255 0 obj
-<</Filter/FlateDecode/Length 49>>stream
-xÚ373Ô³40U0P0Ğ300P02…Ğ–Pq(?ÅPÁÈ Â,W0Tğâ,. oI½
-endstream
-endobj
-256 0 obj
-<</Filter/FlateDecode/Length 256>>stream
-xÚ]Ïj„0Æï>Å·§du])ˆ°X)ıCíd“Ñ†Ö$Äxğí›ŒËzHøÍ7ùf2ÃÚş©7: {÷V`ÔFy\ìê%Â'm²cJËp‹è–³p‹æa[Î½-Ô5°˜\‚ßàğ¬[¡€½y…^›	Cğö;kB”‡Õ¹œÑàĞ4 pŒõ^„{3#÷nHbñ—ÿÜBNñqÿ‘´
-'$za&ÌjÎ¨»®ÉĞ¨¹jw\Gù%||yŒ/9/OMäœøü˜¸ ®H?íz›¸Ü¹L|&..‰+âœSÏ[õÔ=mé>”\½óÒ*i”4„6xß¶³.¹èüŸ~€
-endstream
-endobj
-257 0 obj
-<</CharProcs 258 0 R /Encoding<</Differences[ 0/.notdef/g01/g02/g03/g04/g05/g06/g07/g08/g09/g0A/g0B/g0C/g0D/g0E/g0F/g10/g11/g12/g13/g14/g15/g16/g17/g18/g19/g1A/g1B/g1C/g1D/g1E/g1F/g20/g21/g22/g23/g24/g25/g26/g27/g28/g29/g2A/g2B/g2C/g2D/g2E/g2F/g30/g31/g32/g33/g34/g35/g36/g37/g38/g39/g3A/g3B/g3C/g3D]/Type/Encoding>>/FirstChar 0/FontBBox[ 0 -90.9524 1493.33 1410]/FontMatrix[ .001 0 0 .001 0 0]/LastChar 61/Name/KiCadStroke4/Resources<</ProcSet[/PDF/Text]>>/Subtype/Type3/ToUnicode 321 0 R /Type/Font/Widths[ 0 1238.1 952.381 857.143 1000 1047.62 1000 1000 904.762 857.143 952.381 1238.1 952.381 857.143 952.381 952.381 1047.62 952.381 761.905 952.381 1000 1142.86 761.905 809.524 761.905 1000 904.762 619.048 857.143 523.81 857.143 809.524 1047.62 476.19 571.429 904.762 952.381 952.381 952.381 1000 904.762 904.762 809.524 904.762 809.524 761.905 1142.86 476.19 476.19 476.19 1047.62 1142.86 1333.33 1047.62 952.381 904.762 952.381 1000 952.381 1047.62 761.905 904.762]>>
-endobj
-258 0 obj
-<</.notdef 259 0 R /g01 260 0 R /g02 261 0 R /g03 262 0 R /g04 263 0 R /g05 264 0 R /g06 265 0 R /g07 266 0 R /g08 267 0 R /g09 268 0 R /g0A 269 0 R /g0B 270 0 R /g0C 271 0 R /g0D 272 0 R /g0E 273 0 R /g0F 274 0 R /g10 275 0 R /g11 276 0 R /g12 277 0 R /g13 278 0 R /g14 279 0 R /g15 280 0 R /g16 281 0 R /g17 282 0 R /g18 283 0 R /g19 284 0 R /g1A 285 0 R /g1B 286 0 R /g1C 287 0 R /g1D 288 0 R /g1E 289 0 R /g1F 290 0 R /g20 291 0 R /g21 292 0 R /g22 293 0 R /g23 294 0 R /g24 295 0 R /g25 296 0 R /g26 297 0 R /g27 298 0 R /g28 299 0 R /g29 300 0 R /g2A 301 0 R /g2B 302 0 R /g2C 303 0 R /g2D 304 0 R /g2E 305 0 R /g2F 306 0 R /g30 307 0 R /g31 308 0 R /g32 309 0 R /g33 310 0 R /g34 311 0 R /g35 312 0 R /g36 313 0 R /g37 314 0 R /g38 315 0 R /g39 316 0 R /g3A 317 0 R /g3B 318 0 R /g3C 319 0 R /g3D 320 0 R >>
-endobj
-259 0 obj
-<</Filter/FlateDecode/Length 8>>stream
-xÚ    
-endstream
-endobj
-260 0 obj
-<</Filter/FlateDecode/Length 96>>stream
-xÚ=Œ±Ã0ûL	x !+Ô
-n³BªœU{}+ÇÄšÇJãØ@4IDS:\£÷hÙñ^0J:áØW>ĞoßS&	sù,é¼ğôal	±ŞçMœ½î¿ÚãïC
-endstream
-endobj
-261 0 obj
-<</Filter/FlateDecode/Length 154>>stream
-xÚM»‚1„{¦ğ–_ñcZVø+5ë"§ˆtútwÎÕÔd 0B"±˜ù/Ô—¸¦–eú Ã}¾'$JútÑr½A5‘j4z¡…CŠ#M²MŠÉ?bª¨ªPÂhR“x,Õ$ÜÑ=Ô¾ßÍéŒEB	kÈA¬sÄ‘Ò
-t>›u¬…}½Wì6Ù+:µ—vón__PF÷
-endstream
-endobj
-262 0 obj
-<</Filter/FlateDecode/Length 88>>stream
-xÚEÊ±€0DÑ)nËçÄ‰³-+P¡P³>‘,DqÍ¿Ş…µ@QUTVMJTæÃÒ²œ+Z¢Ä¾vÃÅJ,¥©n¸…x'¾22Ô4q`{À÷
-endstream
-endobj
-263 0 obj
-<</Filter/FlateDecode/Length 165>>stream
-xÚM»‰CAEsW¡
-„şŸ6u–·±Û÷,Âè‚áˆ{çˆ‰Ï ÍCLP‹9°Æ×2ì?g~¡‚±ÉÏÆ3ş #0"O&xAˆb1İ‘a»lğ-Çd;_{£‹ı#-¤>õ†Rq4¡e@åt.IÊ¹Íf»ÍEë& >7­åJ&7’Õ|ïİTÓÈj'÷¬Ï·gÉ¦>KG
-endstream
-endobj
-264 0 obj
-<</Filter/FlateDecode/Length 86>>stream
-xÚeÊ»€0ƒá)<ÁÉ÷HàV e*5ëƒ(Ü|ş•1JÕ’°0ñI¡Æş¨×.kÃPÌ÷6¸OÂ,pöèxEÚ‘L)øË'Z0\±¸Æ
-endstream
-endobj
-265 0 obj
-<</Filter/FlateDecode/Length 145>>stream
-xÚ];BQD{WÁ
-ÿ[°uVæY»}1Dß	9À0ÃD„]@`Óˆ	j20Ç Öro(Ã^Àpíz€j"•ƒÒ,=„¿è _\´£Å…dÙŠn¸B%JFöBû `,j-Š™P4Ã\ŠÉ´‘¥„å²yg²›¶™£hnÔ'Òéò4ùî€\Ş3ò<¦
-endstream
-endobj
-266 0 obj
-<</Filter/FlateDecode/Length 145>>stream
-xÚMÉB1ïTá
-,¿ÄñÒWZà„>gÚ'`EI$KÑxCDx	i}š6î¬ ºyNØŠ}tŸñ¢”äÑ”ºTÑ›†#…Üƒ‡ƒ.zPïÁ’ã¨Z]äH”[ØÜ;”İÚ8eüTœ¡}¢å€ùş¹Òjæîïcx´Ş[}iÇÜ¾À=I
-endstream
-endobj
-267 0 obj
-<</Filter/FlateDecode/Length 102>>stream
-xÚMÌ½…@àşMá	"ç‡[áµ¬@… f}Ni>Ûi™Ó@…$,L¼Êì‰zvYo´^:¡øß·Á½„mBYŠ6â@Î*amÈ¥!V	guŒİ#û}é™}hÁïR?#G
-endstream
-endobj
-268 0 obj
-<</Filter/FlateDecode/Length 98>>stream
-xÚMÌ±„PĞ)<Ad'á“¿-+\u‚šõAú‚»ÂÍ³åšSˆ¤‘„§[” j4Š6äs£Ñ	a½óE[déåÍÔ‰eìó+;¶×‚ãê·ÒC;Ji^íŸ6Lï6¨
-endstream
-endobj
-269 0 obj
-<</Filter/FlateDecode/Length 116>>stream
-xÚMÁBAïVAä=XhÁ«-x2z¶}7®_=L&“G‡é(
-Ä¡ Ä|’¹áºØvôÊyİM*©=Äê3¿æ.‰™ÊÆ_uş2/h‡­ÏÑæK
-t!ÒÕ*—:æ	¦fÎ÷şé3@'<
-endstream
-endobj
-270 0 obj
-<</Filter/FlateDecode/Length 76>>stream
-xÚ5‹±€0{¦ğ‘ı¬@Ë
-©Ô¬ÒCaYòn…}QYH"z¶Ü“¬ÕÅ6† HvCØŞğw_ZJ$¦ôO'vL(/
-endstream
-endobj
-271 0 obj
-<</Filter/FlateDecode/Length 138>>stream
-xÚM»ƒ1„ûLq ^¼BÚ¬*úSgıØr"»@:}pô¦d%`83C}ù	‹%Cëú@põ‚v&Ï˜$qÃfEÜÛ@Í)CqÁÍÈÌF¯¬‘B®ıDAyKœ´øB¨s›.q –•°•F%<È|¬ZbïûÛ6yàö¯5ğ
-endstream
-endobj
-272 0 obj
-<</Filter/FlateDecode/Length 106>>stream
-xÚEÌ»1Ğ>Sp’¬WH{+\ÜÕY?Œ$›G‚%:Ä „o…Rw£[Î…¶Go(+/Ø¤ŒJD·pnT¦dÖO.ĞbŞpî«a-QëñK:U&9ğø ×–’
-endstream
-endobj
-273 0 obj
-<</Filter/FlateDecode/Length 147>>stream
-xÚM¹QDsªp–ï£RZ BÓ>_ëEK£§ñxÜ.¨Å@`„Db˜ù#KË˜¾Àp_ó:ìå¹\4®T06ùFop)ôdha4éE"Gm’‘P©XL‹J”räŒN%l—±{K;1øš¬>í÷õİPË1Ù.DšĞ2.[ÿ_wòn?åü?Ì
-endstream
-endobj
-274 0 obj
-<</Filter/FlateDecode/Length 105>>stream
-xÚMŒ»Ä@DsW1 `ù,-8uìØí{%¬Ó#==˜)WSÀ0&f†ZyÁ¤/ŸÅÚxC°¯|‘‘¨(b›¸~fp÷Opä¹úÃ{à‚“e †SŠ­·â"Wû3¶Î‚
-endstream
-endobj
-275 0 obj
-<</Filter/FlateDecode/Length 163>>stream
-xÚe»ƒ1„ûLÁˆ§+¤Í
-©"§Îú±~Ë1R
-KÖw0YÇÆ	FHD &¨ÁÀB«ÂÚy^ğjú Ã}¾¸zŸ¥Õõ†Î‰dqĞ€`C‰6õnØ›L””èbÀìë3‘wdSÈ¶iêØÙŠÌÌQ4Š·úÊ6~ÎüòSEU-*Õ@J/Î’„Ö[™¾ÉI¸Uem]–ı»Ò€Ü¾0‹Kœ
-endstream
-endobj
-276 0 obj
-<</Filter/FlateDecode/Length 190>>stream
-xÚMKNDAEç®‚şŸ-8uÌsìö­×h7•C].Ğ.¨Å@`„Db˜ù/Ñ˜äóä2Ÿ~€áıÄHZ¨OåLU”FvA$£I/’‘OÕÅ†R§O'÷M‚±ÉÁZ°<ñ*¤ö¥ŠÏWçTÂvYî™…·»ÕÔJ¹ow-ÇdƒJÅâÑñhõõÜ”‰Çb¡ó“½tçR‰lºš³¸a†¬	x„Éj£ÿ}—ğŞ~ŒVc
-endstream
-endobj
-277 0 obj
-<</Filter/FlateDecode/Length 90>>stream
-xÚUÊ±€0DÑ)nëì$N¼-+P!¨YŸHB×ü{İU‚D¥„U“2ayhñ»B-ÍÅ:w@£‰•1S]èîâŞ¿tbC”h†½åÇ–Ô^
-endstream
-endobj
-278 0 obj
-<</Filter/FlateDecode/Length 183>>stream
-xÚeP»mC1ì3' ø¹‚Û¬àÊx®³~ ("à‚ÀáÀûå‚šFHD ¶fş<o,ké÷¼À%ÑÇÜ¢µõ†Åd:ÔƒÉòÖ»á™TFŒi9Mo*ÙP2f4c‘O**a4©ÆD*ªv™•`úhŞZƒ«P_\ÿ-OÉ}ÊaLWÆQi:¶æ¬šHå-]ŠĞF´†›9WlU;u[·‡ìüö¶_ğ_¿ÚÊZ-
-endstream
-endobj
-279 0 obj
-<</Filter/FlateDecode/Length 136>>stream
-xÚMÎ;1ĞSø–Çqü¹-W BPs}YËna)zIÆá5$d}PS	¼Ã[µíK ûš‘,5iH?úü½)P,–WJkúJœÆáºÉÁ%s/	†E%ÅSm•AßTŞ™ç¿ŒÁ	¹„§:£äÒ "yÆ.pÔ<åA·$ß5˜
-endstream
-endobj
-280 0 obj
-<</Filter/FlateDecode/Length 101>>stream
-xÚMÌ±Ã0DÑŞSÜÄ%QÒ
-i½‚+Ã®½~„AR°yü8©ºÖATIø‚2æG%R…ÑáµîüäY1«uĞfs|åBtYõ	Qa}ÑÙdû‹$æ¸~¶c{ª«
-endstream
-endobj
-281 0 obj
-<</Filter/FlateDecode/Length 74>>stream
-xÚ5Œ±€PB{§`‚œ§ß¿‚­+X­]_´ !ïÚ¬èœ@ƒ$T-T#zZ”ÌwAézCXßM’]X¾¿ŸœØ0<Øş{
-endstream
-endobj
-282 0 obj
-<</Filter/FlateDecode/Length 83>>stream
-xÚEÊ»€0ƒá)<ÁÉ÷HtY–¨"¨Y¤“BáæóŸÒ,@…$,L<£×¡ŞN…Z5û·‰ÔËgE7ÜS8Ú’k‰şt`{˜@¨
-endstream
-endobj
-283 0 obj
-<</Filter/FlateDecode/Length 109>>stream
-xÚM±0{¦ø	¬·'ö
-´¬@…BÍúDX 
-7÷§¯©RƒB6L<e¨Ïw…Z;/(®ç˜æ’Êc±­çE¦°±¦h…b‡Œ¤T<ºpÃ½íoÏş<’±şÈ—7¼b"_
-endstream
-endobj
-284 0 obj
-<</Filter/FlateDecode/Length 183>>stream
-xÚmKnC1EçY+@\À|¶i¶ĞQõ:îöãÔìA,!¡#q9"Â³HÈW£®lbX,ò5¡.öK û¬oŠ»6•£…~¨à¬”Y<tQ¸ePšp¤¥y¨SØà„Ä[¹FSÖÉ~‘ÿdËâ¢D³x‘ÉR¼È¬Xz| Øè-} Œàˆœç=ÖÍ£“áv8a¾¿æ@‚•°[×š^i\CáıoÛs“İøÏR¸
-endstream
-endobj
-285 0 obj
-<</Filter/FlateDecode/Length 160>>stream
-xÚM»Ã0DûLqü‰WH›Rrõc„åB ğN÷Ivê¡`83C]É†@8JÖ$ö÷	µ>}!xïƒAÆe;.24H’1Ñ¥R…\ó$¡FC¥L¸™Ù˜âl7×k·µÚq z©«'m²’–kB“É{À½‘Ú¸‘æu·+¬Q¿%Ç¨;¯öMÖÂnLÙô¿úñ{©G
-endstream
-endobj
-286 0 obj
-<</Filter/FlateDecode/Length 113>>stream
-xÚMŒ±AsªØ
-,Ûë;ûZ ¥"ñ·ÿ',=–¬ÙÙ¶D£ U…‡ËÙ©÷ó4˜·sÀpß÷Y¢k€Ú­ÏEÖìÚ‹e–ŒüZ5$-PI)Óm)$±Ü$|m2¼íßÒô¶ÿ·o'ñ&Œ
-endstream
-endobj
-287 0 obj
-<</Filter/FlateDecode/Length 143>>stream
-xÚM»ADsWA–ONİ‚#k»}Ÿ´º»HŞ0ŸÉê !27F)©èRT¬Y¼è}@[O?Rz÷¡Ô%b,åKaàR!È
-šä ØP,=.×$kaÏ ÷Á†ÚHY°¶l®6e·Ş’;ÖŠyµßä\x»2‚#rK>IB¸‡míÁ©~=şã;¯
-endstream
-endobj
-288 0 obj
-<</Filter/FlateDecode/Length 94>>stream
-xÚM‹±ƒ {¦ø	¬·ß&fZVH‘:ëƒdE¢øæş®BÖNI#‰È0µcí9\ë€·Ãcœû½²i[Ä‘¾P—½<¡÷„ÔÆ­YêñvâÀr\\*
-endstream
-endobj
-289 0 obj
-<</Filter/FlateDecode/Length 142>>stream
-xÚM»1CûLÁ	ı¬Ï
-i³ÂUÁ¥Îú1`äÎ…š'‘"k$‰ÎÄÌPW²ËÚk{á˜P×Ñ‚çœ72‚"6ÖæƒH!×†ñ2:áÅÔC7b5(Å/Õ$VÄ=`Ò“h3y¼•jäF2‹FÊ¦ª4*áÍ¹u¥¸¿w¬ç•ğ&ÿ·ê…ÇğU8O
-endstream
-endobj
-290 0 obj
-<</Filter/FlateDecode/Length 104>>stream
-xÚM±Ã0ûLñO=¥P+¤Í
-®‚¸öú@8IAp<Éi½ˆ ‘D‹fJÇµp›Ã[5Ï¼ ¥qvˆí_ã—zã‰LFwÜ}#ñ_]n½^üëY\ÕíW#u
-endstream
-endobj
-291 0 obj
-<</Filter/FlateDecode/Length 105>>stream
-xÚMŒ¹Ã@sU±ËG$¯¥jÁ‘!Çnßö`(Ødv0Ê(I ‚B&Ş
-5®GiCÇ„SzCq|÷œzï…‘Kz!ÜÅİá\¡i.­DUË^?Òb7GÉJû‡.œØ>¯šG
-endstream
-endobj
-292 0 obj
-<</Filter/FlateDecode/Length 113>>stream
-xÚmÌ»1EÑœ*^š§e«Òma#bÚÇŒ“l äêHÑS´"($aaâC‘¾ê¹Â©P[æÅ}ÎîCXÎ…^»T–08vÓ?³¢DÏù²…ô´é¶2vÑğoMºÆ¥úıº<<pû Râ+
-endstream
-endobj
-293 0 obj
-<</Filter/FlateDecode/Length 114>>stream
-xÚE»Ã0DûLqüJä
-i½Bª@®½¾Q
-6ïîc
-¹ÎÄÌPW²Lë@l4øD»sAğ~î© µD"öÄ‰˜ƒ¤x“…fI\ñ¸¸]çFî-X°šâ°è'LŠßjmùŸxİ­ñ&Œ
-endstream
-endobj
-294 0 obj
-<</Filter/FlateDecode/Length 126>>stream
-xÚM»ADsª˜
-¬ñg½v¤´@„˜öY´:t“7o4n†Ì4A!	/…2w¢›<´-} ¸¯{Á½„=àÜÒûOôD˜™’9/ÚIÊR´¹¬©-ŒB›JX/’æRJtîä@¥‡]ˆ×©qiÔÜíßşíÍ¾.
-endstream
-endobj
-295 0 obj
-<</Filter/FlateDecode/Length 189>>stream
-xÚM¹C1DsWÁ
-ŞG›ºGÆnìö­­À"8œ!ÛµŒˆ@lfş/4vñZµì¦0ü¬÷†ŒÀˆ\]´»şÀ3›ı‚a»,½fÈ…TQU¯‘‰lºj!µSJÅBÒ„–•ŠÅt#Ö‚åy“i'÷EÊ1Ù@}Ç )’Ñ¤oä¬2ªâc&W06ùÍıÔí0ª’}‡™<[÷–ıOÂ!g‹QMgò¹Æ¸?áñœ]Q
-endstream
-endobj
-296 0 obj
-<</Filter/FlateDecode/Length 82>>stream
-xÚEŠ±€@Äz¦¸	¢KHà³-+P!¨YŸAúÂ’e9Ãdn
-Â)$a^AU™—’£»Õô@±uÎoo±ö‹uİH¦„ùH¼Q2£ì˜^¿è÷
-endstream
-endobj
-297 0 obj
-<</Filter/FlateDecode/Length 225>>stream
-xÚeQÉiÅ@½§
-U ´–rM9çœöã0"ñğ[]KP“À‰Ä6ÀÌ¯C}Ÿ÷-û£`x¿ß/°$¬%¡˜LğšƒJM
-.PM¤ZP^H–7"EháÀä†’>¡ûÁ¢5x·k ›şA/q–e.7t°ÒÎyÇ¶P¸£{LbòöòéÛ{„ø‡:ê!vŸ£ŞO„³ËõXªË¤8rÑh‘¸‚Ç,Šª:+Á\1XZÎ5”uíÿÕîÏ‘5ë4må3G»¤V·8Êİô¹Ï¼ı‚—
-endstream
-endobj
-298 0 obj
-<</Filter/FlateDecode/Length 167>>stream
-xÚM½CA„sWAˆáo¡§nÁÑÉ_û·zz >10 á]$ä#Ô•­@@€å÷†:ì@Ï]?ÔÒêd½8ÑôK•à– ‹éıĞB³x‘ÉúPªqAâ%Ü¡‡Ë*xÁÉ=X­¾ÄŠ¥ƒbGõ•›hZ6î›Ôš·’ÎZyŒbÒßû¡á¼R¸S^—è:÷0^?ÙßZ·^ôø´|GÇ
-endstream
-endobj
-299 0 obj
-<</Filter/FlateDecode/Length 166>>stream
-xÚePKB1Ü{Š9Jù\Á­WpeêÚëû´6}‰2Ì(6
-W0Œ‰™¡¦ÔR ìs"¬El‰ûê$½ ¸õ€%SuEã){¢e§Cë“;ĞZWG« —:-&‡•Rö8!I=ä¤Êh”òõù9—
-™~|Vzù\qÀu²72»­
-wr“sŠ‘æ9}!{Ã¥ÚW,ç}éJ_ßÿ¸áòêJs
-endstream
-endobj
-300 0 obj
-<</Filter/FlateDecode/Length 124>>stream
-xÚM11û¼b_€Œ1|!m¾pUt©óı8²ä»	ÍKÑe„p
-I˜›´T(c%J+¡'	mI_(sŞh-…ÕQ±¤Ï&«èÄk³MRù·²ËPG™Š[MË“RİvÓ‰°e_dèÚ®«!i!Z¼‘ûÿÇ«C-ü
-endstream
-endobj
-301 0 obj
-<</Filter/FlateDecode/Length 90>>stream
-xÚEË1€ DÑŞSì	2› ®`ë¬­½¾ƒi6ïVIAD
-IX4	EQ}<”V…±`W¨sC±¾wt]RFà¨.dwqÏ½oÙ‰íSsûÕìšZŒ¹
-endstream
-endobj
-302 0 obj
-<</Filter/FlateDecode/Length 125>>stream
-xÚM»Â@DsªØ
-4«Ïé¤HiÁcbÚÇÃÆ’§·»Í™"($aaâ¥Pæú(­…QØhKzCq?î‰™)™KzÄ¹Šv<à^ÂëG"†˜×ay™ğ±6vDQzØ¥)Í¥”2u5şSç~OIíïşí©T-Õ
-endstream
-endobj
-303 0 obj
-<</Filter/FlateDecode/Length 157>>stream
-xÚM¹C1DsW1<E²…Mİ‚#ão¼íÛ±–%o8TÜê`83C]ÉJĞkamb/<¢sóÁÏû=¡Íä¹`1Ê/¬‚RÆ“s!r‘4d¥k]R¦Ä=H­NÒJy¸¢Š¸ãH^6ÜŒÌì fs½j”ë»9³(RR:yÛÕ:;ùó/Ÿ]»}“ÿ…ÛuÇí“ÍF…
-endstream
-endobj
-304 0 obj
-<</Filter/FlateDecode/Length 52>>stream
-xÚ373Ô³40U0P01Ğ300P0²„Ğ–F	C?ÅPÁĞÂ,W0Tğâ,. {¥î
-endstream
-endobj
-305 0 obj
-<</Filter/FlateDecode/Length 180>>stream
-xÚM½­1ƒû7…&DëÏ^!í[!Up©³~î œíÂ€ñ™¤)Ö¸{’	‹µhA¥^ QäyÂV¢çyQÂ–A—ú½É[gOLrLb£2UVUr+÷Aªe8…:'ì$wrf¹ 8"7àƒ½Ù–æÆí*ÁR3U§ŒŠØĞŠØŒ©ë–ñß†VÉVÙi]İ¬©;Œ[m37YµföBÿô÷h­W 
-endstream
-endobj
-306 0 obj
-<</Filter/FlateDecode/Length 96>>stream
-xÚEÍ»Ä0Ğ>SpúÙÖ
-×f…T_õ@ÅˆÇ‚1‡hDPH¢JÒÃÛC›/…Z×ŠÏ›/|¥LxöòûM|)6Ü—°Æ)şŠ%æ€f_mœ8–
-endstream
-endobj
-307 0 obj
-<</Filter/FlateDecode/Length 97>>stream
-xÚmÌ»€@Ğ)<Aä\rŸ¬@Ë
-Tè¨Y¤ ÑP¸ò³½7Ñ §Dñ"6Í²ğÚ¥i`WhIrA±>9`6„Qa‘è„*]VÓÎÏ0'JP¼·?óşü­6,7e"
-endstream
-endobj
-308 0 obj
-<</Filter/FlateDecode/Length 77>>stream
-xÚ=Ê±€@CÑ)<Ad'G¸[–¨Ô¬R…›çß–4‚h4’ğæ]È¨C‘» ¯æ†°¾;ÑcF°¢ë}tbÃô Ç
-endstream
-endobj
-309 0 obj
-<</Filter/FlateDecode/Length 130>>stream
-xÚM»1sªxhôµ¤Hiˆ11íssJV«•°'i0œ‰™¡®d%åµ‹<OxJîÇ¼`VÄ‡ÅËzÿ·REbÂ*(Åa½’nFf‹œ-Š\‰”&öÚH‰“ÖØ®j5ÇVnn
-õíûEäzàö1t
-endstream
-endobj
-310 0 obj
-<</Filter/FlateDecode/Length 97>>stream
-xÚMÊ»ƒ@ƒáœ*TÁ´{/Z ¥"æˆİ¾¹1&Pòé—’[ËD¢‘„ˆ&(8E™rô} lc'"šqÍ¸ë;ºÑ:J•%_‘Û¼:D&«ÅßÕcÚ±|	\¼
-endstream
-endobj
-311 0 obj
-<</Filter/FlateDecode/Length 159>>stream
-xÚ]1Ã@û¼‚ 8¾6_HÅu¾[§Ø(ÒinfÆû‹©+[‚àµ~ Z,ôÜ¡.éC û>/2K–d²bÛI*VìM“å4NÈaåà	§R°kí–§pm¹Ğe_db½®ÔŒàˆI©Á(iä×è¸ÿom”pÖŒ¶©¤x¨·k±V4Ÿ¨–j°Z¶
-'ên_–ÛH½
-endstream
-endobj
-312 0 obj
-<</Filter/FlateDecode/Length 143>>stream
-xÚ]½ÂPƒ{¦ĞøüÿìhYŠ5ëCò.$GáFÖ'ÙÂ>(¥Áp&fÆµ™:¢<7ÂÚÄ^xÈ*n¦7·ï<aVÄèœ¦×O¹ÚZpG‰“VÂ=HmuU
-5,fâ‚Aâc%+Ù¸=ëà¬‚†ø‰óš=—CÈµOÊÈ¤Ìq¢ş/:”ı“µÿòt9)
-endstream
-endobj
-313 0 obj
-<</Filter/FlateDecode/Length 189>>stream
-xÚMÍ0FïNÁÊÿ
-^]Á“Ñ³ë[Sk94!/ğõAÙ@I%$"º 3ÿ
-ñUÜg=VÓ®ó=@Ò0XAh5½ÀÂ‘‹şä	Œ:
-ÄÖô‚I¤k’dÅ‘654üKœ±È „°l42ÕVqÆ¦X «|³İÑ=&2ÅğÑø8i®Ô†ö*mP$‘Êzü¨%Ø$6ÊL¦6‘hÑÃÏ6ÛÀSPDšæ!{—vƒßÂ'y_åü~ƒË ¥]Ò
-endstream
-endobj
-314 0 obj
-<</Filter/FlateDecode/Length 154>>stream
-xÚM»Ã0DûLq˜àGâg…´^!UàÔY?[*Oïbq£p£113¶bª®öñ"¬EÜ/è¾<Ïó†YWGù>7ÙlØ§¥BMë´š™Ù;àj”Â	·+uwrd÷@J#MGDRYH+¥ì±¤¬‚\ji¶>ö™Ó•,ÿ=×'¹¶˜©?ê
-endstream
-endobj
-315 0 obj
-<</Filter/FlateDecode/Length 83>>stream
-xÚ³45Ò3¶0T0P01Ğ300P02BÆfF
-mQT®`¨àÄY`å¦æ@UU¹
-––z¦F&¡¸*„LB$X ’Ü
-endstream
-endobj
-316 0 obj
-<</Filter/FlateDecode/Length 102>>stream
-xÚeÌ1
-Ã@DÑ>§˜ˆi×Ö^!m®à*Äµ¯ï5"!!Å€x|$’6¢ÕáÍ-R–ÅR²Mô²Â}î‰ˆ4`EûGô¦Ö½}e-i£;rKñ§Òÿ·5*¿²Û	›h#¾
-endstream
-endobj
-317 0 obj
-<</Filter/FlateDecode/Length 84>>stream
-xÚ³45Ò3¶0T0P01Ğ300P02BÆfF
-mQT®`¨àÄY`å¦æ@UU¹
-––z¦F&
-0‘…`¸’2˜Nde\ ÍO
-endstream
-endobj
-318 0 obj
-<</Filter/FlateDecode/Length 205>>stream
-xÚe;R 1C{N¡x,’ø
-´\ŠYj®O–LØi^,Y5º4¡¢ªàM×½™ø ŞyÃŸ¡/¯ó}€ª!½îñ[÷‰Ò’´€åú¹0b£ÁsÉ/´N	+D™Œì“doÂRäÌ½MC¥Òò†´!Ù	×•éá.î~x»ÑJD¤˜I¬–Có”Î8Hµq¨È\ñ¯_k>—ìıÜ.t.‹í{á.å°¯\=6yrnÙsËÿ.w€gÿß–îæ^¾‡Ûa¬
-endstream
-endobj
-319 0 obj
-<</Filter/FlateDecode/Length 114>>stream
-xÚ}1BAC{O‘|&°,W°ıW°r´öúîÆÖ"MòBX¡Rœ œBGQjÊ:PZ	=ñP¨5óâ¾õ„¹IÎ…Š†Şğìş ÉHÅ'–vú9e©#\,ã2F
-k?±¶ñÛ:Fw¯Ë·/=Ô&
-endstream
-endobj
-320 0 obj
-<</Filter/FlateDecode/Length 150>>stream
-xÚMÏ»Ã0Ğ>Sp‚IQü¬Ö+¸
-â:ëG€`K…š§;Š*6„+1ƒ™IMÑRHØç4ŸrÔú‘Ğ{œ…;ÜƒÏĞõˆÜô¥cÅúp‘‡À´h¥,Õu“–!ö´†´W§V—¢Å°p²RdM"=dke4¤ğ6¹tn±^//°å{Ã%÷/Vë ×8@;
-endstream
-endobj
-321 0 obj
-<</Filter/FlateDecode/Length 488>>stream
-xÚ]“ËnÛ0E÷ş
-.Ó•DR¤ÀàGE¨ûŠD;BjJ å…ÿ¾ºs‰èÂÆ93<iŠİqŒÃ¬ŠŸiìNaVç!ö)ÜÆ{ê‚z—!®´QıĞÍùIş»k;­Š%ùô¸ÍázŒçQ­×ªøµlŞæôPO_‡]ÛQÅÔ‡4Ä‹z:Íiü‡1ÎËòé>MÂ5ÄY•ªiTÎK½oíô½½UH6°XıÛÿı˜‚2ò¬iÔ}¸MmR/aµ.ËF­‡fbÿßÏ)oçî½MK¨^BËÒl›…°u`+ì<¸®j°#¿‚=¹×Œ7àg®K²ÔÙ°¾oyî¼ãºäî/1¯\·àgé’10ıb4ıÄĞß–`ú;aú;ÜEÓßIúW;pöß€³?Ü4ı=Ü4ıkY§¿Ç}5ı½Ô¡¿7ú{ôÙĞ¿†ƒ¡¿Ó¿†¿¡¿Óß¢‡†şVréo%&ûã,C{ú{¼/CÿZâ³?œıkÉ¥¿A¯ŒøÛ¸Ñßà^–ş5-ı+ÄØÜÔ´ô¯ğ~-ı½0ı·“ı%—ş5Îµôwè¿ÍıGß,ıü-ıŞ…ÍşR'÷¿’?åŒëçtu÷”–Á“™–™Â41|ı4NÈ’ß_[ùıP
-endstream
-endobj
-322 0 obj
-<<>>
-endobj
-323 0 obj
-<</Filter/FlateDecode/Length 8>>stream
-xœ    
-endstream
-endobj
-324 0 obj
-[ 182 0 R ]
-endobj
-xref
-0 325
-0000000000 65535 f
-0000000017 00000 n
-0000000066 00000 n
-0000000122 00000 n
-0000000216 00000 n
-0000000420 00000 n
-0000001927 00000 n
-0000002288 00000 n
-0000002629 00000 n
-0000002917 00000 n
-0000003214 00000 n
-0000003601 00000 n
-0000004131 00000 n
-0000004490 00000 n
-0000004830 00000 n
-0000005343 00000 n
-0000005654 00000 n
-0000005973 00000 n
-0000006306 00000 n
-0000006781 00000 n
-0000007121 00000 n
-0000007595 00000 n
-0000007917 00000 n
-0000008258 00000 n
-0000008606 00000 n
-0000008955 00000 n
-0000009295 00000 n
-0000009636 00000 n
-0000009976 00000 n
-0000010298 00000 n
-0000010645 00000 n
-0000011009 00000 n
-0000011360 00000 n
-0000011721 00000 n
-0000012060 00000 n
-0000012408 00000 n
-0000012882 00000 n
-0000013201 00000 n
-0000013542 00000 n
-0000013893 00000 n
-0000014234 00000 n
-0000014574 00000 n
-0000014857 00000 n
-0000015218 00000 n
-0000015559 00000 n
-0000015897 00000 n
-0000016238 00000 n
-0000016579 00000 n
-0000016920 00000 n
-0000017256 00000 n
-0000017577 00000 n
-0000017917 00000 n
-0000018281 00000 n
-0000018622 00000 n
-0000018982 00000 n
-0000019323 00000 n
-0000019684 00000 n
-0000020045 00000 n
-0000020384 00000 n
-0000020669 00000 n
-0000021010 00000 n
-0000021361 00000 n
-0000021663 00000 n
-0000022003 00000 n
-0000022343 00000 n
-0000022817 00000 n
-0000023164 00000 n
-0000023506 00000 n
-0000023847 00000 n
-0000024189 00000 n
-0000024664 00000 n
-0000025004 00000 n
-0000025219 00000 n
-0000025434 00000 n
-0000025655 00000 n
-0000025870 00000 n
-0000026085 00000 n
-0000026306 00000 n
-0000026527 00000 n
-0000026756 00000 n
-0000026977 00000 n
-0000027192 00000 n
-0000027407 00000 n
-0000027622 00000 n
-0000027843 00000 n
-0000028072 00000 n
-0000028293 00000 n
-0000028508 00000 n
-0000028729 00000 n
-0000028950 00000 n
-0000029173 00000 n
-0000029378 00000 n
-0000029608 00000 n
-0000029838 00000 n
-0000030054 00000 n
-0000030270 00000 n
-0000030486 00000 n
-0000030716 00000 n
-0000030938 00000 n
-0000031160 00000 n
-0000031382 00000 n
-0000031605 00000 n
-0000031822 00000 n
-0000032028 00000 n
-0000032245 00000 n
-0000032451 00000 n
-0000032657 00000 n
-0000032870 00000 n
-0000033083 00000 n
-0000033296 00000 n
-0000033519 00000 n
-0000033742 00000 n
-0000033965 00000 n
-0000034188 00000 n
-0000034411 00000 n
-0000034634 00000 n
-0000034856 00000 n
-0000035079 00000 n
-0000035292 00000 n
-0000035515 00000 n
-0000035738 00000 n
-0000035961 00000 n
-0000036184 00000 n
-0000036407 00000 n
-0000036620 00000 n
-0000036833 00000 n
-0000037039 00000 n
-0000037245 00000 n
-0000037469 00000 n
-0000037693 00000 n
-0000037917 00000 n
-0000038141 00000 n
-0000038365 00000 n
-0000038594 00000 n
-0000038818 00000 n
-0000039024 00000 n
-0000039248 00000 n
-0000039472 00000 n
-0000039696 00000 n
-0000039919 00000 n
-0000040131 00000 n
-0000040343 00000 n
-0000040565 00000 n
-0000040788 00000 n
-0000041011 00000 n
-0000041234 00000 n
-0000041457 00000 n
-0000041680 00000 n
-0000041903 00000 n
-0000042126 00000 n
-0000042349 00000 n
-0000042572 00000 n
-0000042795 00000 n
-0000043001 00000 n
-0000043207 00000 n
-0000043430 00000 n
-0000043652 00000 n
-0000043875 00000 n
-0000044097 00000 n
-0000044320 00000 n
-0000044533 00000 n
-0000044756 00000 n
-0000044969 00000 n
-0000045174 00000 n
-0000045397 00000 n
-0000045620 00000 n
-0000045833 00000 n
-0000046039 00000 n
-0000046262 00000 n
-0000046486 00000 n
-0000046710 00000 n
-0000046941 00000 n
-0000047172 00000 n
-0000047403 00000 n
-0000047634 00000 n
-0000047865 00000 n
-0000048078 00000 n
-0000048284 00000 n
-0000048501 00000 n
-0000048707 00000 n
-0000048938 00000 n
-0000049169 00000 n
-0000049393 00000 n
-0000065467 00000 n
-0000065602 00000 n
-0000065999 00000 n
-0000066171 00000 n
-0000066251 00000 n
-0000066446 00000 n
-0000066662 00000 n
-0000066890 00000 n
-0000067072 00000 n
-0000067306 00000 n
-0000067574 00000 n
-0000067757 00000 n
-0000068022 00000 n
-0000068271 00000 n
-0000068501 00000 n
-0000068841 00000 n
-0000069536 00000 n
-0000070033 00000 n
-0000070113 00000 n
-0000070343 00000 n
-0000070584 00000 n
-0000070779 00000 n
-0000071001 00000 n
-0000071206 00000 n
-0000071340 00000 n
-0000071520 00000 n
-0000071710 00000 n
-0000071958 00000 n
-0000072188 00000 n
-0000072370 00000 n
-0000072548 00000 n
-0000072731 00000 n
-0000072927 00000 n
-0000073191 00000 n
-0000073459 00000 n
-0000073729 00000 n
-0000073897 00000 n
-0000074083 00000 n
-0000074238 00000 n
-0000074397 00000 n
-0000074575 00000 n
-0000074750 00000 n
-0000074919 00000 n
-0000075146 00000 n
-0000075340 00000 n
-0000075544 00000 n
-0000075791 00000 n
-0000076028 00000 n
-0000076183 00000 n
-0000076373 00000 n
-0000076637 00000 n
-0000076820 00000 n
-0000077042 00000 n
-0000077248 00000 n
-0000077701 00000 n
-0000078039 00000 n
-0000078146 00000 n
-0000078226 00000 n
-0000078444 00000 n
-0000078659 00000 n
-0000078819 00000 n
-0000079016 00000 n
-0000079138 00000 n
-0000079457 00000 n
-0000079823 00000 n
-0000079956 00000 n
-0000080036 00000 n
-0000080197 00000 n
-0000080382 00000 n
-0000080569 00000 n
-0000080734 00000 n
-0000080949 00000 n
-0000081146 00000 n
-0000081268 00000 n
-0000081598 00000 n
-0000082592 00000 n
-0000083427 00000 n
-0000083507 00000 n
-0000083676 00000 n
-0000083904 00000 n
-0000084065 00000 n
-0000084304 00000 n
-0000084463 00000 n
-0000084682 00000 n
-0000084901 00000 n
-0000085077 00000 n
-0000085248 00000 n
-0000085438 00000 n
-0000085587 00000 n
-0000085799 00000 n
-0000085979 00000 n
-0000086200 00000 n
-0000086379 00000 n
-0000086616 00000 n
-0000086880 00000 n
-0000087043 00000 n
-0000087300 00000 n
-0000087510 00000 n
-0000087685 00000 n
-0000087832 00000 n
-0000087988 00000 n
-0000088171 00000 n
-0000088428 00000 n
-0000088662 00000 n
-0000088849 00000 n
-0000089066 00000 n
-0000089233 00000 n
-0000089449 00000 n
-0000089627 00000 n
-0000089806 00000 n
-0000089993 00000 n
-0000090181 00000 n
-0000090381 00000 n
-0000090644 00000 n
-0000090799 00000 n
-0000091098 00000 n
-0000091339 00000 n
-0000091579 00000 n
-0000091777 00000 n
-0000091940 00000 n
-0000092139 00000 n
-0000092370 00000 n
-0000092495 00000 n
-0000092749 00000 n
-0000092918 00000 n
-0000093088 00000 n
-0000093238 00000 n
-0000093442 00000 n
-0000093612 00000 n
-0000093845 00000 n
-0000094062 00000 n
-0000094325 00000 n
-0000094553 00000 n
-0000094709 00000 n
-0000094885 00000 n
-0000095042 00000 n
-0000095321 00000 n
-0000095509 00000 n
-0000095733 00000 n
-0000096295 00000 n
-0000096320 00000 n
-0000096400 00000 n
-trailer
-<<
-/Root 1 0 R
-/Info 3 0 R
-/Size 325/ID[<E11DEE759E054378A957E3E1303DB0F1><E11DEE759E054378A957E3E1303DB0F1>]>>
-startxref
-96432
-%%EOF
