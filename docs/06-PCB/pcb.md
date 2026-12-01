@@ -10,13 +10,37 @@ The Liquid Amount Sensing subsystem was implemented as a two-layer printed circu
 
 The final PCB contains the PIC18F57Q43 Curiosity Nano, MCP6004 load-cell amplifier circuitry, 5 V power regulation, load-cell interface, team communication connector, tare/zero pushbutton, status LED, GPIO expansion header, and multiple test points.
 
-![Final Liquid Amount Sensing PCB](TReynolds_Liquid_Amount_Sensing_PCB.png)
+![Final Liquid Amount Sensing PCB](Reynolds_EGR304_Subsystem_PCB.png)
 
 **Figure 1:** Final routed PCB layout for the Fill-A-Bot Liquid Amount Sensing subsystem.
 
 A PDF version of the final PCB layout is also available:
 
-[Download the Final PCB Layout PDF](TReynolds_Liquid_Amount_Sensing_PCB.pdf)
+[Download the Final PCB Layout PDF](Reynolds_EGR304_Subsystem_PCB.pdf)
+
+## 3D PCB Views
+
+The following 3D views show the physical component placement and board layout of the Liquid Amount Sensing subsystem.
+
+### Front 3D View
+
+![Liquid Amount Sensing PCB Front 3D View](Reynolds_EGR304_Subsystem_PCB_3D_Front.png)
+
+**Figure 2:** Front 3D view of the Liquid Amount Sensing PCB.
+
+A PDF version of the front 3D view is also available:
+
+[Download the Front 3D View PDF](Reynolds_EGR304_Subsystem_PCB_3D_Front.pdf)
+
+### Back 3D View
+
+![Liquid Amount Sensing PCB Back 3D View](Reynolds_EGR304_Subsystem_PCB_3D_Back.png)
+
+**Figure 3:** Back 3D view of the Liquid Amount Sensing PCB.
+
+A PDF version of the back 3D view is also available:
+
+[Download the Back 3D View PDF](Reynolds_EGR304_Subsystem_PCB_3D_Back.pdf)
 
 ## Design Rule Check
 
