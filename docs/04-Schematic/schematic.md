@@ -16,13 +16,13 @@ The subsystem also contains 5 V power regulation, input protection, load-cell in
 
 ## Final Schematic
 
-![Fill-A-Bot Liquid Amount Sensing Schematic](TReynolds_Liquid_Amount_Sensing_Schematic.png)
+![Fill-A-Bot Liquid Amount Sensing Schematic](Reynolds_EGR304_Subsystem_Schematic.png)
 
 **Figure 1:** Final schematic for the Fill-A-Bot Liquid Amount Sensing subsystem.
 
 A PDF version of the final schematic is also available:
 
-[Download the Liquid Amount Sensing Schematic PDF](TReynolds_Liquid_Amount_Sensing_Schematic.pdf)
+[Download the Liquid Amount Sensing Schematic PDF](Reynolds_EGR304_Subsystem_Schematic.pdf)
 
 The complete final KiCad ECAD project is also available as a ZIP archive. The archive contains the KiCad project files, schematic, PCB layout, project-specific symbol library, footprint library, and associated library tables required to open and edit the design.
 
