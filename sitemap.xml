@@ -36,6 +36,11 @@
          <changefreq>daily</changefreq>
     </url>
     <url>
+         <loc>https://embedded-systems-design.github.io/EGR304TroyReynoldsDataSheet/07-Microcontroller-Code/microcontroller-code/</loc>
+         <lastmod>2026-12-01</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
          <loc>https://embedded-systems-design.github.io/EGR304TroyReynoldsDataSheet/Appendix/</loc>
          <lastmod>2026-12-01</lastmod>
          <changefreq>daily</changefreq>
