@@ -32,4 +32,4 @@ The complete MPLAB X project used for subsystem hardware verification is availab
 
 The project was packaged directly from MPLAB X using the Package function.
 
-[Download the Liquid Amount Sensing Microcontroller Code](Reynolds_EGR304_Subsystem_Microcontroller_Code.zip)
+[Download the Liquid Amount Sensing Microcontroller Code](TReynolds_Liquid_Amount_Sensing.zip)
