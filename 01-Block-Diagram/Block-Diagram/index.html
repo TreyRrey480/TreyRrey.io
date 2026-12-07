@@ -582,9 +582,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#nau7802-adc-interface" class="md-nav__link">
+  <a href="#mcp6004-analog-amplifier" class="md-nav__link">
     <span class="md-ellipsis">
-      NAU7802 ADC Interface
+      MCP6004 Analog Amplifier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pic18f57q43-measurement" class="md-nav__link">
+    <span class="md-ellipsis">
+      PIC18F57Q43 Measurement
     </span>
   </a>
   
@@ -654,6 +663,15 @@
   <a href="#debugging-and-test-points" class="md-nav__link">
     <span class="md-ellipsis">
       Debugging and Test Points
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-the-subsystem-supports-fill-a-bot" class="md-nav__link">
+    <span class="md-ellipsis">
+      How the Subsystem Supports Fill-A-Bot
     </span>
   </a>
   
@@ -1088,9 +1106,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#nau7802-adc-interface" class="md-nav__link">
+  <a href="#mcp6004-analog-amplifier" class="md-nav__link">
     <span class="md-ellipsis">
-      NAU7802 ADC Interface
+      MCP6004 Analog Amplifier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pic18f57q43-measurement" class="md-nav__link">
+    <span class="md-ellipsis">
+      PIC18F57Q43 Measurement
     </span>
   </a>
   
@@ -1166,6 +1193,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#how-the-subsystem-supports-fill-a-bot" class="md-nav__link">
+    <span class="md-ellipsis">
+      How the Subsystem Supports Fill-A-Bot
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#design-summary" class="md-nav__link">
     <span class="md-ellipsis">
       Design Summary
@@ -1208,73 +1244,65 @@
 
 <h1 id="individual-block-diagram">Individual Block Diagram</h1>
 <h2 id="overview">Overview</h2>
-<p>The individual block diagram documents the electrical design of the Liquid Amount Sensing subsystem for Fill-A-Bot. The subsystem uses an external 1 kg load cell to measure the combined weight of the container and liquid. The small differential signal produced by the load cell is measured by a Nuvoton NAU7802KGI 24-bit sigma-delta ADC with a programmable gain amplifier.</p>
-<p>A Microchip PIC18F57Q43 Curiosity Nano processes the weight measurement and interfaces with the Fill-A-Bot main controller using a four-wire direct digital interface. Two command inputs, C1 and C0, select one of four weight presets, while two status outputs, S1 and S0, report the current state of the Liquid Amount Sensing subsystem.</p>
-<p>The subsystem also includes local 5 V power regulation, a load-cell connector, ADC interface circuitry, a tare/zero pushbutton, status LED, GPIO expansion, and test points.</p>
+<p>The individual block diagram documents the final design of the Liquid Amount Sensing subsystem for Fill-A-Bot. The subsystem uses an external 1 kg load cell to measure the combined weight of the container and liquid.</p>
+<p>The load cell produces a small differential analog voltage through its A+ and A− signal connections. Because this signal is only in the millivolt range, an MCP6004 analog amplifier increases the signal before it is measured by the PIC18F57Q43 Curiosity Nano.</p>
+<p>The final analog signal path is:</p>
+<p><strong>1 kg Load Cell → Load-Cell Connector → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43</strong></p>
+<p>The PIC18F57Q43 processes the measurement and communicates with the Fill-A-Bot main controller using four direct digital signals. C1 and C0 are command inputs from the main controller, while S1 and S0 are status outputs from the Liquid Amount Sensing subsystem.</p>
+<p>The subsystem also includes 5 V power regulation, a tare/zero pushbutton, status LED, team connector, GPIO expansion, and test points.</p>
 <h2 id="individual-block-diagram_1">Individual Block Diagram</h2>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../individual-block-diagram.png" data-desc-position="bottom"><img alt="Fill-A-Bot Liquid Amount Sensing Individual Block Diagram" src="../individual-block-diagram.png"></a></p>
-<p><strong>Figure 1:</strong> Individual block diagram for the Fill-A-Bot Liquid Amount Sensing subsystem.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Subsystem_Block_Diagram.png" data-desc-position="bottom"><img alt="Fill-A-Bot Liquid Amount Sensing Individual Block Diagram" src="../Reynolds_EGR304_Subsystem_Block_Diagram.png"></a></p>
+<p><strong>Figure 1:</strong> Final individual block diagram for the Fill-A-Bot Liquid Amount Sensing subsystem.</p>
+<p>A PDF version of the final block diagram is available below:</p>
+<p><a href="../Reynolds_EGR304_Subsystem_Block_Diagram.pdf">Download the Individual Block Diagram PDF</a></p>
 <h2 id="power">Power</h2>
-<p>The subsystem accepts a 9–12 V DC input through a 2-position screw-terminal connector. The input passes through a 500 mA fuse and fuse holder before reaching an LM7805CT linear voltage regulator.</p>
-<p>The LM7805CT converts the input voltage to a regulated 5 V supply for the subsystem. A 0.33 µF capacitor is connected at the regulator input and a 0.1 µF capacitor is connected at the regulator output to help stabilize the regulator.</p>
-<p>A local 5 V selection jumper connects the locally regulated supply to the +5V_BOARD rail used by the subsystem electronics.</p>
-<p>The simplified power path shown in the block diagram is:</p>
-<p><strong>9–12 V Input → 500 mA Fuse/Holder → LM7805CT → +5 V Regulated</strong></p>
+<p>The subsystem accepts a 9–12 V DC input. The input passes through a 500 mA fuse and fuse holder before reaching the 5 V linear voltage regulator.</p>
+<p>The regulator converts the input voltage to a regulated +5 V supply used by the subsystem.</p>
+<p>The simplified power path is:</p>
+<p><strong>9–12 V Input → 500 mA Fuse → 5 V Regulator → Regulated +5 V</strong></p>
+<p>The regulated 5 V supply is used to power the load cell, MCP6004 analog amplifier circuitry, PIC18F57Q43 Curiosity Nano, and supporting circuitry.</p>
+<p>This power section allows the Liquid Amount Sensing subsystem to operate from the Fill-A-Bot power source while providing the regulated voltage required by the sensing and processing electronics.</p>
 <h2 id="liquid-amount-sensing">Liquid Amount Sensing</h2>
-<p>The subsystem uses an external Adafruit Industries 4540 1 kg load cell to measure the combined weight of the container and liquid.</p>
-<p>The Adafruit 4540 is external to the subsystem PCB and connects to the PCB through the 4-position load-cell interface.</p>
-<p>The load-cell interface uses four electrical connections:</p>
+<p>The subsystem uses an external 1 kg load cell manufactured by Soldered Electronics.</p>
+<p>The load cell uses four electrical connections:</p>
 <ul>
 <li><strong>E+</strong> — Positive bridge excitation</li>
 <li><strong>E−</strong> — Negative bridge excitation</li>
 <li><strong>A+</strong> — Positive differential measurement signal</li>
 <li><strong>A−</strong> — Negative differential measurement signal</li>
 </ul>
-<p>The external load cell connects to the sensor PCB through an On Shore Technology OSTVN04A150 4-position load-cell connector.</p>
-<p>The E+ and E− connections provide excitation for the load-cell bridge. The A+ and A− connections form the differential analog measurement pair.</p>
-<p>The A+ and A− signals are routed through the analog input circuitry to the NAU7802KGI. Two 47 Ω series resistors and a 0.1 µF capacitor provide filtering for the low-level differential signal before analog-to-digital conversion.</p>
-<p>The block diagram simplifies the external load-cell connection as a single functional connection labeled:</p>
-<p><strong>E+, E−, A+, A−</strong></p>
-<p>The load cell remains external to the PCB, while the NAU7802 ADC interface, PIC18F57Q43 connections, team communication interface, and subsystem PCB architecture are contained within the Liquid Amount Sensing subsystem.</p>
-<h2 id="nau7802-adc-interface">NAU7802 ADC Interface</h2>
-<p>The Nuvoton NAU7802KGI is a 24-bit sigma-delta ADC with a programmable gain amplifier. It amplifies and converts the small differential voltage produced by the load cell into digital measurement data that can be processed by the PIC18F57Q43.</p>
-<p>The load-cell differential measurement signals connect to the NAU7802 through:</p>
+<p>E+ is supplied with +5 V and E− is connected to ground.</p>
+<p>A+ and A− provide the differential analog signal produced by the load cell. This signal changes as force is applied to the load cell.</p>
+<p>The load cell connects to the subsystem through an On Shore Technology OSTVN04A150 4-position connector.</p>
+<p>The load cell provides the physical measurement required by the subsystem. This allows the Fill-A-Bot to determine when the desired amount of liquid has been dispensed.</p>
+<h2 id="mcp6004-analog-amplifier">MCP6004 Analog Amplifier</h2>
+<p>The A+ and A− signals from the load cell are connected to an MCP6004 analog amplifier circuit.</p>
+<p>Because the raw load-cell signal is only in the millivolt range, it must be amplified before being measured by the PIC18F57Q43 ADC.</p>
+<p>The amplifier uses two stages.</p>
+<p>The first-stage gain is approximately:</p>
+<p><strong>Stage 1 Gain = 20.1 V/V</strong></p>
+<p>The second-stage gain is approximately:</p>
+<p><strong>Stage 2 Gain = 19 V/V</strong></p>
+<p>The total gain is:</p>
+<p><strong>Total Gain ≈ 20.1 × 19</strong></p>
+<p><strong>Total Gain ≈ 382 V/V</strong></p>
+<p>The final second-stage gain uses:</p>
 <ul>
-<li><strong>VIN1P</strong> — Positive differential ADC input</li>
-<li><strong>VIN1N</strong> — Negative differential ADC input</li>
+<li><strong>R9 = 1 kΩ</strong></li>
+<li><strong>R10 = 18 kΩ</strong></li>
 </ul>
-<p>The NAU7802 connects locally to the Curiosity Nano using three digital signals:</p>
-<table>
-<thead>
-<tr>
-<th><strong>NAU7802 Signal</strong></th>
-<th><strong>PIC18F57Q43 Pin</strong></th>
-<th><strong>Purpose</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>SDIO</td>
-<td>RB2</td>
-<td>Digital data and ADC configuration</td>
-</tr>
-<tr>
-<td>SCLK</td>
-<td>RB1</td>
-<td>Digital clock</td>
-</tr>
-<tr>
-<td>DRDY</td>
-<td>RC0</td>
-<td>Indicates when a new ADC conversion is ready</td>
-</tr>
-</tbody>
-</table>
-<p>The SDIO and SCLK lines use 4.7 kΩ pull-up resistors.</p>
-<p>This ADC interface is local to the Liquid Amount Sensing subsystem and is separate from the direct digital communication used between the Fill-A-Bot subsystem boards.</p>
+<p>The amplified output is labeled <strong>Load_Cell</strong>.</p>
+<p>The analog measurement path is:</p>
+<p><strong>A+ / A− → MCP6004 → Load_Cell → RB0 / ANB0</strong></p>
+<p>The MCP6004 allows the very small load-cell signal to be increased to a voltage range that can be measured more reliably by the microcontroller.</p>
+<h2 id="pic18f57q43-measurement">PIC18F57Q43 Measurement</h2>
+<p>The amplified Load_Cell signal is connected to <strong>RB0 / ANB0</strong> on the PIC18F57Q43 Curiosity Nano.</p>
+<p>RB0 is configured as an analog input and is read using the PIC18F57Q43 ADC.</p>
+<p>The microcontroller can establish a zero reference and compare later ADC measurements against that reference to detect changes in load.</p>
+<p>This allows the subsystem software to determine when weight has been added and ultimately determine when the requested liquid amount has been reached.</p>
 <h2 id="team-communication">Team Communication</h2>
-<p>The Liquid Amount Sensing subsystem communicates with the Fill-A-Bot main controller using four direct digital HIGH/LOW signals rather than UART or I2C.</p>
-<p>Two signals, C1 and C0, are inputs from the main controller and form a two-bit weight command. Two signals, S1 and S0, are outputs from the Liquid Amount Sensing subsystem and form a two-bit weight status.</p>
+<p>The Liquid Amount Sensing subsystem communicates with the Fill-A-Bot main controller using four direct digital HIGH/LOW signals.</p>
+<p>Two signals, C1 and C0, are inputs from the main controller. Two signals, S1 and S0, are outputs from the Liquid Amount Sensing subsystem.</p>
 <p>The 8-position team connector uses the following connections:</p>
 <table>
 <thead>
@@ -1341,43 +1369,44 @@
 <td>GND</td>
 <td>GND</td>
 <td>—</td>
-<td>Common ground between subsystem boards</td>
+<td>Common ground</td>
 </tr>
 </tbody>
 </table>
+<p>The common ground allows the connected subsystem boards to use the same digital voltage reference.</p>
 <h3 id="weight-command">Weight Command</h3>
-<p>C1 and C0 allow the main controller to select one of four weight presets.</p>
+<p>C1 and C0 allow the main controller to select one of four weight targets.</p>
 <table>
 <thead>
 <tr>
 <th><strong>C1 C0</strong></th>
-<th><strong>Command</strong></th>
+<th><strong>Target</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>00</td>
-<td>Preset 1</td>
+<td>100 g</td>
 </tr>
 <tr>
 <td>01</td>
-<td>Preset 2</td>
+<td>200 g</td>
 </tr>
 <tr>
 <td>10</td>
-<td>Preset 3</td>
+<td>300 g</td>
 </tr>
 <tr>
 <td>11</td>
-<td>Preset 4</td>
+<td>400 g</td>
 </tr>
 </tbody>
 </table>
-<p>C1 and C0 connect directly to PIC pins RA3 and RA4.</p>
+<p>C1 and C0 connect to PIC pins RA3 and RA4.</p>
 <p>The command path is:</p>
 <p><strong>Main Controller → C1/C0 → RA3/RA4 → PIC18F57Q43</strong></p>
 <h3 id="weight-status">Weight Status</h3>
-<p>S1 and S0 allow the Liquid Amount Sensing subsystem to report its current state to the main controller.</p>
+<p>S1 and S0 allow the Liquid Amount Sensing subsystem to report its current measurement status to the main controller.</p>
 <table>
 <thead>
 <tr>
@@ -1405,40 +1434,55 @@
 </tbody>
 </table>
 <p>S1 and S0 are generated by PIC pins RE2 and RC7.</p>
-<p>The S1 and S0 outputs will be initialized LOW by the subsystem software.</p>
 <p>The status path is:</p>
 <p><strong>PIC18F57Q43 → RE2/RC7 → S1/S0 → Main Controller</strong></p>
-<p>The team connector does not carry subsystem power. Pins 1 through 4 are used for direct digital communication, Pins 5 through 7 are unused, and Pin 8 provides the common ground connection between the subsystem and main controller.</p>
+<p>During hardware testing, the status outputs were used to verify communication behavior. A below-target condition produces <strong>01</strong>, while a detected target condition produces <strong>10</strong>.</p>
+<p>These status signals allow the main controller to respond to the load measurement and change the state of the Fill-A-Bot system when the requested amount has been reached.</p>
 <h2 id="tare-zero-input">Tare / Zero Input</h2>
-<p>A momentary pushbutton is connected to PIC pin RA0 and is used as the TARE/ZERO input.</p>
-<p>The input uses a 10 kΩ pull-up resistor. When the button is not pressed, the input is held HIGH. When the button is pressed, RA0 is connected to ground and becomes LOW.</p>
-<p>The PIC can detect the button press and establish the current load-cell measurement as the zero or tare reference. This allows the weight of the empty container to be removed from subsequent liquid measurements.</p>
-<p>A 1 µF capacitor is included to help filter and debounce the pushbutton signal.</p>
+<p>A momentary pushbutton is connected to PIC pin <strong>RA0</strong> and is used as the TARE/ZERO input.</p>
+<p>The circuit uses a 10 kΩ pull-up resistor. When the button is not pressed, the input is held HIGH. When the button is pressed, RA0 is pulled to ground and becomes LOW.</p>
+<p>The software can use the current ADC measurement as the new zero reference when the button is pressed.</p>
+<p>This allows the weight of an empty container to be removed from subsequent liquid measurements.</p>
 <h2 id="status-led">Status LED</h2>
-<p>A green status LED is controlled by PIC pin RC1 through a 1.2 kΩ current-limiting resistor.</p>
-<p>The LED provides a visual indication that can be controlled by software to show subsystem status, measurement activity, tare completion, or debugging information.</p>
+<p>A green status LED is controlled by PIC pin <strong>RC1</strong> through a 1.2 kΩ current-limiting resistor.</p>
+<p>The LED provides a visual indication of subsystem operation and is useful during hardware and software verification.</p>
+<p>During load-cell testing, the LED was used to indicate when the measured ADC value crossed the programmed threshold.</p>
 <h2 id="gpio-expansion">GPIO Expansion</h2>
 <p>A 6-pin expansion header provides four additional general-purpose I/O connections labeled GPIO1 through GPIO4.</p>
-<p>The expansion header also provides +5V_BOARD and GND for connection to additional external hardware if required.</p>
+<p>The header also provides +5 V and GND for testing, debugging, or future expansion.</p>
 <h2 id="debugging-and-test-points">Debugging and Test Points</h2>
-<p>Five test points are included on the subsystem PCB to provide convenient access to important power and ADC-related signals during subsystem testing and verification.</p>
-<p>The status LED, tare/zero pushbutton, GPIO expansion header, and test points provide additional hardware access for testing and debugging without changing the normal operation of the Liquid Amount Sensing subsystem.</p>
+<p>Five test points are included on the subsystem PCB.</p>
+<p>These test points provide convenient measurement locations for power, ground, analog signals, and other important subsystem signals.</p>
+<p>The test points were used during hardware verification to check the regulated power supply and verify that the analog load-cell signal changed when force was applied.</p>
+<p>The tare/zero pushbutton, status LED, GPIO expansion header, and test points provide additional methods for verifying subsystem operation without changing the normal signal path.</p>
+<h2 id="how-the-subsystem-supports-fill-a-bot">How the Subsystem Supports Fill-A-Bot</h2>
+<p>Each major block contributes directly to the operation of the Fill-A-Bot system.</p>
+<p>The <strong>load cell</strong> converts the weight of the container and liquid into an electrical signal.</p>
+<p>The <strong>MCP6004 amplifier</strong> increases the small load-cell signal to a level that can be measured by the microcontroller.</p>
+<p>The <strong>PIC18F57Q43</strong> reads the amplified signal, performs the measurement logic, monitors the tare/zero input, and controls the status outputs.</p>
+<p>The <strong>C1/C0 command inputs</strong> allow the main controller to tell the Liquid Amount Sensing subsystem which target amount is requested.</p>
+<p>The <strong>S1/S0 status outputs</strong> allow the Liquid Amount Sensing subsystem to tell the main controller whether the requested amount has been reached.</p>
+<p>The <strong>tare/zero button</strong> allows the empty container weight to be removed from the measurement.</p>
+<p>The <strong>status LED and test points</strong> provide visual and electrical verification of subsystem operation.</p>
+<p>Together, these blocks allow the Liquid Amount Sensing subsystem to provide the measurement feedback needed for Fill-A-Bot to determine when the desired amount of liquid has been dispensed.</p>
 <h2 id="design-summary">Design Summary</h2>
-<p>The Liquid Amount Sensing subsystem measures liquid weight using an external 1 kg load cell and the NAU7802 ADC and processes the measurement with the PIC18F57Q43.</p>
-<p>The measurement path is:</p>
-<p><strong>External Load Cell → Load-Cell Connector → Analog Input Circuitry → NAU7802 → PIC18F57Q43</strong></p>
+<p>The final Liquid Amount Sensing subsystem uses a 1 kg load cell, MCP6004 analog amplifier, and PIC18F57Q43 Curiosity Nano.</p>
+<p>The final measurement path is:</p>
+<p><strong>External 1 kg Load Cell → Load-Cell Connector → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43</strong></p>
 <p>The command path is:</p>
 <p><strong>Main Controller → C1/C0 → RA3/RA4 → PIC18F57Q43</strong></p>
 <p>The status path is:</p>
 <p><strong>PIC18F57Q43 → RE2/RC7 → S1/S0 → Main Controller</strong></p>
 <p>The power path is:</p>
-<p><strong>9–12 V Input → 500 mA Fuse → LM7805CT → +5V_LOCAL → JP2 → +5V_BOARD</strong></p>
-<p>The four-wire digital interface allows the main controller to select one of four weight presets and allows the Liquid Amount Sensing subsystem to report whether it is not ready, below the target, at the target, or in an error state.</p>
+<p><strong>9–12 V Input → 500 mA Fuse → 5 V Regulator → Regulated +5 V</strong></p>
+<p>The MCP6004 provides approximately <strong>382 V/V total analog gain</strong> using a first-stage gain of approximately 20.1 V/V and a second-stage gain of 19 V/V.</p>
+<p>This architecture allows the subsystem to measure changes in liquid weight and communicate the resulting status to the Fill-A-Bot main controller.</p>
 <h2 id="source-files">Source Files</h2>
-<p>The editable source file used to create the individual block diagram is available below:</p>
+<p>The final block diagram files are available below:</p>
 <ul>
-<li><a href="../individual-block-diagram.drawio.xml">Download the Individual Block Diagram Draw.io Source</a></li>
-<li><a href="../individual-block-diagram.png">Download the Individual Block Diagram PNG</a></li>
+<li><a href="../Reynolds_EGR304_Subsystem_Block_Diagram.pdf">Download the Individual Block Diagram PDF</a></li>
+<li><a href="../Reynolds_EGR304_Subsystem_Block_Diagram.png">Download the Individual Block Diagram PNG</a></li>
+<li><a href="../Reynolds_EGR304_Subsystem_Block_Diagram_Source.zip">Download the Editable Block Diagram Source</a></li>
 </ul>
 
 
