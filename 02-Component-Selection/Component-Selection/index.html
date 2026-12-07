@@ -601,11 +601,50 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#load-cell-adc-amplifier-selection" class="md-nav__link">
+  <a href="#analog-amplifier-selection" class="md-nav__link">
     <span class="md-ellipsis">
-      Load Cell ADC / Amplifier Selection
+      Analog Amplifier Selection
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Analog Amplifier Selection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#alternatives-considered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Alternatives Considered
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-amplifier-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Amplifier Selection
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final Amplifier Selection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#amplifier-gain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Amplifier Gain
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -631,6 +670,39 @@
   <a href="#team-interface" class="md-nav__link">
     <span class="md-ellipsis">
       Team Interface
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Team Interface">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#weight-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Commands
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weight-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Status
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-component-selection-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Component Selection Summary
     </span>
   </a>
   
@@ -974,11 +1046,50 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#load-cell-adc-amplifier-selection" class="md-nav__link">
+  <a href="#analog-amplifier-selection" class="md-nav__link">
     <span class="md-ellipsis">
-      Load Cell ADC / Amplifier Selection
+      Analog Amplifier Selection
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Analog Amplifier Selection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#alternatives-considered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Alternatives Considered
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-amplifier-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Amplifier Selection
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Final Amplifier Selection">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#amplifier-gain" class="md-nav__link">
+    <span class="md-ellipsis">
+      Amplifier Gain
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1004,6 +1115,39 @@
   <a href="#team-interface" class="md-nav__link">
     <span class="md-ellipsis">
       Team Interface
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Team Interface">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#weight-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Commands
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weight-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Status
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-component-selection-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Component Selection Summary
     </span>
   </a>
   
@@ -1034,7 +1178,11 @@
 
 <h1 id="component-selection">Component Selection</h1>
 <p><strong>Individual Subsystem: Liquid Amount Sensing</strong></p>
-<p>The Liquid Amount Sensing subsystem measures the amount of liquid in the Fill-A-Bot using an external load cell. The small differential signal from the load cell must be amplified and converted into digital data before it can be processed by the PIC18F57Q43 microcontroller. The following sections compare potential load cells and load-cell ADC/amplifier solutions for this subsystem.</p>
+<p>The Liquid Amount Sensing subsystem measures the amount of liquid in the Fill-A-Bot using an external load cell.</p>
+<p>A load cell produces a very small differential analog voltage. The final subsystem uses an MCP6004 analog amplifier to increase this signal before it is measured by the internal ADC of the PIC18F57Q43 Curiosity Nano.</p>
+<p>The final measurement path is:</p>
+<p><strong>1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
+<p>The following sections document the components considered during development and the components used in the final subsystem.</p>
 <h2 id="load-cell-selection">Load Cell Selection</h2>
 <p><em>Table 1: Load cell component selection</em></p>
 <p><strong>Load Cell / Weight Sensor</strong></p>
@@ -1049,27 +1197,34 @@
 <tbody>
 <tr>
 <td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../loadcell_soldered_555026.png" data-desc-position="bottom"><img alt="" src="../loadcell_soldered_555026.png"></a><br><strong>Option 1</strong><br>Soldered Electronics 555026 / 100382<br>1 kg Load Cell<br>$15.96/each<br><a href="https://www.digikey.com/en/products/detail/soldered-electronics/555026/29271488">Link to product</a></td>
-<td>* 1 kg maximum load is appropriate for the liquid container<br>* Operates from 5 V to 10 V<br>* 2 ±0.1 mV/V output sensitivity<br>* Wheatstone bridge design works with a high-resolution load-cell ADC<br>* Detailed electrical characteristics are available</td>
-<td>* More expensive than the Adafruit option<br>* Requires an ADC/amplifier to measure the small output signal<br>* Requires calibration</td>
+<td>* 1 kg maximum load is appropriate for the liquid container<br><em> Operates from 5 V to 10 V<br></em> 2 ±0.1 mV/V output sensitivity<br><em> Wheatstone bridge design works with analog amplification<br></em> Detailed electrical characteristics are available</td>
+<td>* More expensive than the Adafruit option<br><em> Requires amplification of the small differential output<br></em> Requires calibration</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../loadcell_adafruit_4540.png" data-desc-position="bottom"><img alt="" src="../loadcell_adafruit_4540.png"></a><br><strong>Option 2</strong><br>Adafruit Industries 4540<br>1 kgf Load Cell<br>$3.95/each<br><a href="https://www.digikey.com/en/products/detail/adafruit-industries-llc/4540/12323569">Link to product</a></td>
-<td>* 1 kg measurement range is appropriate for the project<br>* Lowest-cost load cell of the three options<br>* Compact load-cell design</td>
-<td>* Requires an external ADC/amplifier<br>* Requires calibration before accurate measurements can be made<br>* Less detailed electrical documentation</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../loadcell_adafruit_4540.png" data-desc-position="bottom"><img alt="" src="../loadcell_adafruit_4540.png"></a><br><strong>Option 2</strong><br>Adafruit Industries 4540<br>1 kg Load Cell<br>$3.95/each<br><a href="https://www.digikey.com/en/products/detail/adafruit-industries-llc/4540/12323569">Link to product</a></td>
+<td>* 1 kg measurement range is appropriate for the project<br><em> Lowest-cost load cell of the three options<br></em> Compact load-cell design</td>
+<td>* Requires an external amplifier/ADC<br><em> Requires calibration before accurate measurements can be made<br></em> Less detailed electrical documentation</td>
 </tr>
 <tr>
 <td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../loadcell_seeed_314990000.png" data-desc-position="bottom"><img alt="" src="../loadcell_seeed_314990000.png"></a><br><strong>Option 3</strong><br>Seeed Technology 314990000<br>0-500 g Load Cell<br>$17.00/each<br><a href="https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/314990000/5488115">Link to product</a></td>
-<td>* Designed for electronic weighing applications<br>* Recommended 5 V excitation matches the subsystem supply<br>* 0.5 ±0.1 mV/V output sensitivity<br>* ±0.05% full-scale nonlinearity</td>
-<td>* Maximum capacity is only 500 g<br>* Container plus liquid could exceed the 500 g limit<br>* Most expensive load-cell option<br>* Requires an external ADC/amplifier</td>
+<td>* Designed for electronic weighing applications<br><em> Recommended 5 V excitation matches the subsystem supply<br></em> 0.5 ±0.1 mV/V output sensitivity<br>* ±0.05% full-scale nonlinearity</td>
+<td>* Maximum capacity is only 500 g<br><em> Container plus liquid could exceed the 500 g limit<br></em> Most expensive load-cell option<br>* Requires an external amplifier/ADC</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Choice:</strong> Option 2: Adafruit Industries 4540 1 kg Load Cell</p>
-<p><strong>Rationale:</strong> The Adafruit Industries 4540 was selected because its 1 kg measurement range is appropriate for the Fill-A-Bot liquid container, it is readily available, and it is significantly less expensive than the originally considered Soldered Electronics load cell. The load cell is external to the subsystem PCB and interfaces with the selected NAU7802 load-cell ADC through the existing load-cell connector.</p>
-<p>The load cell is external to the Liquid Amount Sensing PCB and connects to the board through the 4-position load-cell connector using E+, E−, A+, and A−.</p>
-<h2 id="load-cell-adc-amplifier-selection">Load Cell ADC / Amplifier Selection</h2>
-<p><em>Table 2: Load cell ADC/amplifier component selection</em></p>
-<p><strong>Load Cell ADC / Amplifier</strong></p>
+<p><strong>Final Choice: Option 1 — Soldered Electronics 555026 / 100382 1 kg Load Cell</strong></p>
+<p><strong>Rationale:</strong> The Soldered Electronics 1 kg load cell was used in the final subsystem because its 1 kg measurement range is appropriate for the Fill-A-Bot liquid container and its electrical characteristics are well documented. The load cell operates from the subsystem's regulated 5 V supply and produces a differential analog output that can be amplified by the MCP6004 circuitry.</p>
+<p>The load cell is external to the Liquid Amount Sensing PCB and connects to the board through the 4-position load-cell connector using:</p>
+<ul>
+<li><strong>E+</strong> — Positive excitation</li>
+<li><strong>E−</strong> — Negative excitation</li>
+<li><strong>A+</strong> — Positive differential output</li>
+<li><strong>A−</strong> — Negative differential output</li>
+</ul>
+<h2 id="analog-amplifier-selection">Analog Amplifier Selection</h2>
+<p>Several approaches were considered for amplifying and measuring the small differential output of the load cell.</p>
+<h3 id="alternatives-considered">Alternatives Considered</h3>
+<p>The HX711, NAU7802, and ADS1232 were originally considered because they combine analog amplification with high-resolution analog-to-digital conversion.</p>
 <table>
 <thead>
 <tr>
@@ -1080,27 +1235,60 @@
 </thead>
 <tbody>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../adc_hx711_13879.png" data-desc-position="bottom"><img alt="" src="../adc_hx711_13879.png"></a><br><strong>Option 1</strong><br>SparkFun Electronics SEN-13879<br>HX711 Load Cell Amplifier<br>$11.50/each<br><a href="https://www.digikey.com/en/products/detail/sparkfun-electronics/13879/6202732">Link to product</a></td>
-<td>* 24-bit ADC designed for weigh scales and bridge sensors<br>* Built-in low-noise programmable gain amplifier<br>* Selectable gain of 32, 64, or 128<br>* Operates from 2.6 V to 5.5 V<br>* Complete breakout board simplifies prototyping</td>
-<td>* More expensive than a bare ADC IC<br>* Maximum standard sample rate is 80 SPS<br>* Breakout-board implementation is not appropriate for direct integration into the final subsystem PCB<br>* Requires software calibration</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../adc_hx711_13879.png" data-desc-position="bottom"><img alt="" src="../adc_hx711_13879.png"></a><br><strong>HX711 Load Cell Amplifier</strong></td>
+<td>* 24-bit ADC designed for weigh scales<br><em> Built-in programmable gain amplifier<br></em> Commonly used with load cells<br>* Complete breakout board simplifies prototyping</td>
+<td>* Breakout board is not ideal for direct integration into the final PCB<br><em> Requires separate digital communication with the PIC<br></em> Additional software interface required</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../adc_nau7802.png" data-desc-position="bottom"><img alt="" src="../adc_nau7802.png"></a><br><strong>Option 2</strong><br>Nuvoton Technology NAU7802KGI<br>24-bit Load Cell ADC<br>$2.26/each<br><a href="https://www.digikey.com/en/products/detail/nuvoton-technology-corporation/NAU7802KGI/2769783">Link to product</a></td>
-<td>* 24-bit sigma-delta ADC designed for bridge and strain-gauge sensors<br>* Programmable gain from 1 to 128<br>* Digital SDIO/SCLK interface to the microcontroller<br>* Operates from 2.7 V to 5.5 V<br>* Through-hole 16-PDIP package<br>* Integrates directly onto the PCB<br>* Significantly less expensive than the HX711 module</td>
-<td>* Bare IC requires additional support circuitry<br>* More software configuration is required<br>* Requires configuration before measurements can be taken</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../adc_nau7802.png" data-desc-position="bottom"><img alt="" src="../adc_nau7802.png"></a><br><strong>NAU7802KGI</strong></td>
+<td>* 24-bit sigma-delta ADC<br><em> Programmable gain amplifier<br></em> Designed for bridge sensors<br>* Digital interface to the microcontroller</td>
+<td>* Requires additional digital interface and configuration<br><em> Adds software complexity<br></em> Was not used in the final hardware</td>
 </tr>
 <tr>
-<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../adc_ads1232.png" data-desc-position="bottom"><img alt="" src="../adc_ads1232.png"></a><br><strong>Option 3</strong><br>Texas Instruments ADS1232IPWR<br>24-bit Bridge Sensor ADC<br>$8.50/each<br><a href="https://www.digikey.com/en/products/detail/texas-instruments/ADS1232IPWR/1689138">Link to product</a></td>
-<td>* 24-bit ADC specifically designed for bridge sensors and weigh scales<br>* Low-noise programmable gain amplifier<br>* Selectable gains of 1, 2, 64, and 128<br>* Two differential input channels<br>* Operates from 2.7 V to 5.3 V</td>
-<td>* Surface-mount 24-TSSOP package is more difficult to prototype<br>* Requires additional external support components<br>* More complex PCB layout<br>* More expensive than the NAU7802</td>
+<td><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../adc_ads1232.png" data-desc-position="bottom"><img alt="" src="../adc_ads1232.png"></a><br><strong>ADS1232</strong></td>
+<td>* 24-bit ADC designed for bridge sensors<br><em> Low-noise programmable gain amplifier<br></em> High measurement resolution</td>
+<td>* Surface-mount package is more difficult to prototype<br><em> Additional support circuitry required<br></em> More complex than required for the final implementation</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Choice:</strong> Option 2: Nuvoton Technology NAU7802KGI</p>
-<p><strong>Rationale:</strong> The Nuvoton Technology NAU7802KGI was selected because it combines a 24-bit sigma-delta ADC with a programmable gain amplifier designed for precision bridge and strain-gauge measurements. Its programmable gain allows the very small differential output of the load cell to be amplified before analog-to-digital conversion. The device operates from 2.7 V to 5.5 V, making it compatible with the subsystem's regulated 5 V supply.</p>
-<p>The NAU7802KGI is available in a 16-PDIP through-hole package, allowing the ADC to be integrated directly onto the subsystem PCB without using a daughter board. At approximately $2.26 per device, it is also significantly less expensive than the HX711 breakout board and ADS1232 option. These characteristics make the NAU7802KGI the best fit for the final Liquid Amount Sensing subsystem.</p>
+<p>These devices were considered during the initial design process but were not used in the completed subsystem.</p>
+<h2 id="final-amplifier-selection">Final Amplifier Selection</h2>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../amplifier_mcp6004.png" data-desc-position="bottom"><img alt="MCP6004 Analog Amplifier" src="../amplifier_mcp6004.png"></a></p>
+<p><strong>Figure 1:</strong> MCP6004-I/P quad operational amplifier used in the final Liquid Amount Sensing subsystem.</p>
+<p><strong>Final Choice: Microchip Technology MCP6004-I/P</strong></p>
+<p>The final subsystem uses an <strong>MCP6004-I/P quad operational amplifier</strong> instead of a dedicated load-cell ADC.</p>
+<p>The MCP6004 was selected because:</p>
+<ul>
+<li>It can operate from the subsystem's 5 V supply.</li>
+<li>It contains four operational amplifiers in one IC.</li>
+<li>It is available in a through-hole 14-PDIP package.</li>
+<li>It provides rail-to-rail output operation.</li>
+<li>It allows the load-cell signal to be amplified before using the PIC18F57Q43 internal ADC.</li>
+<li>The through-hole package is convenient for PCB assembly and testing.</li>
+<li>The amplifier circuit can be adjusted using external resistor values.</li>
+</ul>
+<p>The final implementation uses two MCP6004 amplifier stages.</p>
+<h3 id="amplifier-gain">Amplifier Gain</h3>
+<p>The first amplifier stage provides approximately:</p>
+<p><strong>Stage 1 Gain = 20.1 V/V</strong></p>
+<p>The second amplifier stage uses:</p>
+<ul>
+<li><strong>R9 = 1 kΩ</strong></li>
+<li><strong>R10 = 18 kΩ</strong></li>
+</ul>
+<p>The second-stage non-inverting gain is:</p>
+<p><strong>G2 = 1 + (R10 / R9)</strong></p>
+<p><strong>G2 = 1 + (18 kΩ / 1 kΩ)</strong></p>
+<p><strong>G2 = 19 V/V</strong></p>
+<p>The approximate total gain is:</p>
+<p><strong>G_TOTAL = G1 × G2</strong></p>
+<p><strong>G_TOTAL = 20.1 × 19</strong></p>
+<p><strong>G_TOTAL ≈ 382 V/V</strong></p>
+<p>The amplified output from the MCP6004 is labeled <strong>Load_Cell</strong> and connects directly to the PIC18F57Q43 analog input.</p>
+<p>The final analog path is:</p>
+<p><strong>Load Cell A+/A− → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
 <h2 id="pin-table">Pin Table</h2>
-<p><em>Table 3: Liquid Amount Sensing subsystem pin connections</em></p>
+<p><em>Table 2: Final Liquid Amount Sensing subsystem pin connections</em></p>
 <table>
 <thead>
 <tr>
@@ -1112,81 +1300,69 @@
 </thead>
 <tbody>
 <tr>
-<td>External Adafruit 4540 Load Cell</td>
-<td>E+ / Input+</td>
-<td>+5V_BOARD through load-cell connector</td>
-<td>Positive load-cell bridge excitation</td>
+<td>Soldered Electronics Load Cell</td>
+<td>E+</td>
+<td>+5 V</td>
+<td>Positive bridge excitation</td>
 </tr>
 <tr>
-<td>External Adafruit 4540 Load Cell</td>
-<td>E− / Input−</td>
-<td>GND through load-cell connector</td>
-<td>Negative load-cell bridge excitation</td>
+<td>Soldered Electronics Load Cell</td>
+<td>E−</td>
+<td>GND</td>
+<td>Negative bridge excitation</td>
 </tr>
 <tr>
-<td>External Adafruit 4540 Load Cell</td>
-<td>A+ / Output+</td>
-<td>R2 → NAU7802 VIN1P</td>
+<td>Soldered Electronics Load Cell</td>
+<td>A+</td>
+<td>MCP6004 amplifier input</td>
 <td>Positive differential load-cell signal</td>
 </tr>
 <tr>
-<td>External Adafruit 4540 Load Cell</td>
-<td>A− / Output−</td>
-<td>R1 → NAU7802 VIN1N</td>
+<td>Soldered Electronics Load Cell</td>
+<td>A−</td>
+<td>MCP6004 amplifier input</td>
 <td>Negative differential load-cell signal</td>
 </tr>
 <tr>
-<td>NAU7802KGI</td>
-<td>VIN1P</td>
-<td>Load-cell A+ through 47 Ω R2</td>
-<td>Positive differential ADC input</td>
+<td>MCP6004</td>
+<td>A+ / A− inputs</td>
+<td>Load-cell connector</td>
+<td>Receives differential load-cell signal</td>
 </tr>
 <tr>
-<td>NAU7802KGI</td>
-<td>VIN1N</td>
-<td>Load-cell A− through 47 Ω R1</td>
-<td>Negative differential ADC input</td>
+<td>MCP6004</td>
+<td>Load_Cell output</td>
+<td>PIC RB0 / ANB0</td>
+<td>Amplified analog measurement</td>
 </tr>
 <tr>
-<td>NAU7802KGI</td>
-<td>SDIO</td>
-<td>PIC18F57Q43 RB2</td>
-<td>Bidirectional digital ADC data and configuration</td>
-</tr>
-<tr>
-<td>NAU7802KGI</td>
-<td>SCLK</td>
-<td>PIC18F57Q43 RB1</td>
-<td>Digital clock</td>
-</tr>
-<tr>
-<td>NAU7802KGI</td>
-<td>DRDY</td>
-<td>PIC18F57Q43 RC0</td>
-<td>Indicates new ADC conversion is ready</td>
+<td>PIC18F57Q43</td>
+<td>RB0 / ANB0</td>
+<td>Load_Cell</td>
+<td>ADC input</td>
 </tr>
 <tr>
 <td>PIC18F57Q43</td>
 <td>RA3</td>
-<td>J1 Pin 1 - C1</td>
+<td>Team connector Pin 1 — C1</td>
 <td>Weight-command bit 1 input</td>
 </tr>
 <tr>
 <td>PIC18F57Q43</td>
 <td>RA4</td>
-<td>J1 Pin 2 - C0</td>
+<td>Team connector Pin 2 — C0</td>
 <td>Weight-command bit 0 input</td>
 </tr>
 <tr>
 <td>PIC18F57Q43</td>
 <td>RE2</td>
-<td>J1 Pin 3 - S1</td>
+<td>Team connector Pin 3 — S1</td>
 <td>Weight-status bit 1 output</td>
 </tr>
 <tr>
 <td>PIC18F57Q43</td>
 <td>RC7</td>
-<td>J1 Pin 4 - S0</td>
+<td>Team connector Pin 4 — S0</td>
 <td>Weight-status bit 0 output</td>
 </tr>
 <tr>
@@ -1202,48 +1378,37 @@
 <td>Status LED output</td>
 </tr>
 <tr>
-<td>Team Connector J1</td>
-<td>Pin 1</td>
-<td>C1</td>
-<td>Weight-command bit 1 from main controller</td>
-</tr>
-<tr>
-<td>Team Connector J1</td>
-<td>Pin 2</td>
-<td>C0</td>
-<td>Weight-command bit 0 from main controller</td>
-</tr>
-<tr>
-<td>Team Connector J1</td>
-<td>Pin 3</td>
-<td>S1</td>
-<td>Weight-status bit 1 to main controller</td>
-</tr>
-<tr>
-<td>Team Connector J1</td>
-<td>Pin 4</td>
-<td>S0</td>
-<td>Weight-status bit 0 to main controller</td>
-</tr>
-<tr>
-<td>Team Connector J1</td>
-<td>Pins 5–7</td>
+<td>Team Connector</td>
+<td>Pin 5</td>
 <td>NC</td>
 <td>Unused</td>
 </tr>
 <tr>
-<td>Team Connector J1</td>
+<td>Team Connector</td>
+<td>Pin 6</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td>Team Connector</td>
+<td>Pin 7</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td>Team Connector</td>
 <td>Pin 8</td>
 <td>GND</td>
-<td>Common ground between team subsystems</td>
+<td>Common ground between subsystem boards</td>
 </tr>
 </tbody>
 </table>
 <h2 id="microcontroller-configuration">Microcontroller Configuration</h2>
-<p>The Liquid Amount Sensing subsystem uses a Microchip PIC18F57Q43 Curiosity Nano for processing, local control, and communication with the Fill-A-Bot main controller.</p>
-<p>The following PIC18F57Q43 pins are used by the final subsystem design:</p>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../MCC-Pin-Configuration.png" data-desc-position="bottom"><img alt="PIC18F57Q43 MCC Pin Configuration" src="../MCC-Pin-Configuration.png"></a></p>
-<p><strong>Figure 1:</strong> Final MCC pin configuration for the PIC18F57Q43 used in the Liquid Amount Sensing subsystem.</p>
+<p>The Liquid Amount Sensing subsystem uses a Microchip PIC18F57Q43 Curiosity Nano for analog measurement, local control, and communication with the Fill-A-Bot main controller.</p>
+<p>The final MCC pin configuration is shown below.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../MCC-Pin-Configuration-Final.png" data-desc-position="bottom"><img alt="PIC18F57Q43 Final MCC Pin Configuration" src="../MCC-Pin-Configuration-Final.png"></a></p>
+<p><strong>Figure 2:</strong> Final MCC configuration used by the Liquid Amount Sensing subsystem.</p>
+<p>The important final pin assignments are:</p>
 <table>
 <thead>
 <tr>
@@ -1254,19 +1419,14 @@
 </thead>
 <tbody>
 <tr>
-<td>RB2</td>
-<td>Digital output initially; direction controlled in software</td>
-<td>NAU7802 SDIO</td>
+<td>RB0 / ANB0</td>
+<td>Analog input</td>
+<td>Amplified Load_Cell signal</td>
 </tr>
 <tr>
-<td>RB1</td>
-<td>Digital output</td>
-<td>NAU7802 SCLK</td>
-</tr>
-<tr>
-<td>RC0</td>
+<td>RA0</td>
 <td>Digital input</td>
-<td>NAU7802 DRDY</td>
+<td>TARE/ZERO pushbutton</td>
 </tr>
 <tr>
 <td>RA3</td>
@@ -1279,9 +1439,9 @@
 <td>C0 weight-command bit 0</td>
 </tr>
 <tr>
-<td>RE2</td>
+<td>RC1</td>
 <td>Digital output</td>
-<td>S1 weight-status bit 1</td>
+<td>Status LED</td>
 </tr>
 <tr>
 <td>RC7</td>
@@ -1289,70 +1449,120 @@
 <td>S0 weight-status bit 0</td>
 </tr>
 <tr>
-<td>RA0</td>
-<td>Digital input</td>
-<td>TARE/ZERO pushbutton</td>
-</tr>
-<tr>
-<td>RC1</td>
+<td>RE2</td>
 <td>Digital output</td>
-<td>Status LED</td>
+<td>S1 weight-status bit 1</td>
 </tr>
 <tr>
 <td>RD0</td>
-<td>GPIO</td>
+<td>Digital output</td>
 <td>GPIO1 expansion</td>
 </tr>
 <tr>
 <td>RD1</td>
-<td>GPIO</td>
+<td>Digital output</td>
 <td>GPIO2 expansion</td>
 </tr>
 <tr>
 <td>RD2</td>
-<td>GPIO</td>
+<td>Digital output</td>
 <td>GPIO3 expansion</td>
 </tr>
 <tr>
 <td>RD3</td>
-<td>GPIO</td>
+<td>Digital output</td>
 <td>GPIO4 expansion</td>
 </tr>
 </tbody>
 </table>
-<p>The NAU7802 interface is local to the Liquid Amount Sensing subsystem. SDIO provides bidirectional ADC data and configuration, SCLK provides the digital clock, and DRDY indicates when a new conversion is available.</p>
-<p>RA3 and RA4 receive the two command bits from the main controller, while RE2 and RC7 return the two subsystem status bits. RA0 is used for the tare/zero input and RC1 controls the status LED.</p>
-<p>Unused Curiosity Nano pins are not required for normal subsystem operation.</p>
+<p>The amplified analog signal is connected to <strong>RB0 / ANB0</strong>, which is configured as an ADC input.</p>
+<p>This eliminates the need for the separate SDIO, SCLK, and DRDY interface that was part of the earlier NAU7802 design.</p>
 <h2 id="team-interface">Team Interface</h2>
 <p>The Liquid Amount Sensing subsystem communicates with the Fill-A-Bot main controller using a four-wire direct digital interface.</p>
-<p>C1 and C0 are two command inputs used to select one of four weight presets. They connect directly to PIC pins RA3 and RA4.</p>
+<p>The final team connector is:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Connector Pin</strong></th>
+<th><strong>Signal</strong></th>
+<th><strong>Direction</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pin 1</td>
+<td>C1</td>
+<td>Main Controller → Liquid Amount Sensing</td>
+</tr>
+<tr>
+<td>Pin 2</td>
+<td>C0</td>
+<td>Main Controller → Liquid Amount Sensing</td>
+</tr>
+<tr>
+<td>Pin 3</td>
+<td>S1</td>
+<td>Liquid Amount Sensing → Main Controller</td>
+</tr>
+<tr>
+<td>Pin 4</td>
+<td>S0</td>
+<td>Liquid Amount Sensing → Main Controller</td>
+</tr>
+<tr>
+<td>Pin 5</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td>Pin 6</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td>Pin 7</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td>Pin 8</td>
+<td>GND</td>
+<td>Common ground</td>
+</tr>
+</tbody>
+</table>
+<h3 id="weight-commands">Weight Commands</h3>
+<p>C1 and C0 allow the main controller to select one of four weight targets.</p>
 <table>
 <thead>
 <tr>
 <th><strong>C1 C0</strong></th>
-<th><strong>Command</strong></th>
+<th><strong>Target</strong></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>00</td>
-<td>Preset 1</td>
+<td>100 g</td>
 </tr>
 <tr>
 <td>01</td>
-<td>Preset 2</td>
+<td>200 g</td>
 </tr>
 <tr>
 <td>10</td>
-<td>Preset 3</td>
+<td>300 g</td>
 </tr>
 <tr>
 <td>11</td>
-<td>Preset 4</td>
+<td>400 g</td>
 </tr>
 </tbody>
 </table>
-<p>S1 and S0 are two status outputs used to report the current state of the Liquid Amount Sensing subsystem. S1 is generated by PIC pin RE2 and S0 is generated by PIC pin RC7.</p>
+<p>The command path is:</p>
+<p><strong>Main Controller → C1/C0 → RA3/RA4 → PIC18F57Q43</strong></p>
+<h3 id="weight-status">Weight Status</h3>
+<p>S1 and S0 allow the Liquid Amount Sensing subsystem to report its current state.</p>
 <table>
 <thead>
 <tr>
@@ -1379,9 +1589,26 @@
 </tr>
 </tbody>
 </table>
-<p>The S1 and S0 outputs will be initialized LOW by the subsystem software.</p>
-<p>J1 Pins 5 through 7 are unused, and Pin 8 provides the common ground connection between the Liquid Amount Sensing subsystem and the main controller.</p>
-<p>The team connector does not carry subsystem power.</p>
+<p>The status path is:</p>
+<p><strong>PIC18F57Q43 → RE2/RC7 → S1/S0 → Main Controller</strong></p>
+<p>Pin 8 provides the common ground connection required for reliable digital communication between the subsystem boards.</p>
+<h2 id="final-component-selection-summary">Final Component Selection Summary</h2>
+<p>The final sensing architecture differs from the original design considered during the early component-selection process.</p>
+<p>The completed subsystem uses:</p>
+<ul>
+<li><strong>Soldered Electronics 555026 / 100382 1 kg load cell</strong></li>
+<li><strong>MCP6004-I/P quad operational amplifier</strong></li>
+<li><strong>PIC18F57Q43 Curiosity Nano internal ADC</strong></li>
+<li><strong>RB0 / ANB0 analog measurement input</strong></li>
+<li><strong>RA3 / RA4 command inputs</strong></li>
+<li><strong>RE2 / RC7 status outputs</strong></li>
+<li><strong>RA0 tare/zero input</strong></li>
+<li><strong>RC1 status LED output</strong></li>
+</ul>
+<p>The final measurement path is:</p>
+<p><strong>Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43</strong></p>
+<p>The MCP6004 provides approximately <strong>382 V/V total gain</strong>, allowing the small differential load-cell signal to be measured using the PIC18F57Q43 internal ADC.</p>
+<p>This final architecture reduces the need for a separate load-cell ADC communication interface while providing the amplification required for the Liquid Amount Sensing subsystem.</p>
 
 
 
