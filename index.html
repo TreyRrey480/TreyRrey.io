@@ -517,10 +517,9 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Introduction">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
+</li>
+      
+        <li class="md-nav__item">
   <a href="#project-summary" class="md-nav__link">
     <span class="md-ellipsis">
       Project Summary
@@ -528,8 +527,17 @@
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
+  <a href="#analog-amplifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      Analog Amplifier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#my-contribution" class="md-nav__link">
     <span class="md-ellipsis">
       My Contribution
@@ -537,9 +545,49 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Interface
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      Team Communication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Hardware
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#datasheet-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Datasheet Sections
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-subsystem-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Subsystem Summary
+    </span>
+  </a>
   
 </li>
       
@@ -1052,10 +1100,9 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Introduction">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
+</li>
+      
+        <li class="md-nav__item">
   <a href="#project-summary" class="md-nav__link">
     <span class="md-ellipsis">
       Project Summary
@@ -1063,8 +1110,17 @@
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
+  <a href="#analog-amplifier" class="md-nav__link">
+    <span class="md-ellipsis">
+      Analog Amplifier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#my-contribution" class="md-nav__link">
     <span class="md-ellipsis">
       My Contribution
@@ -1072,9 +1128,49 @@
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#microcontroller-interface" class="md-nav__link">
+    <span class="md-ellipsis">
+      Microcontroller Interface
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      Team Communication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Hardware
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#datasheet-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Datasheet Sections
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#final-subsystem-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Subsystem Summary
+    </span>
+  </a>
   
 </li>
       
@@ -1112,23 +1208,193 @@ for<br>
 <p><strong>Individual Subsystem: Liquid Amount Sensing</strong>
 </p></center><p></p>
 <h2 id="introduction">Introduction</h2>
-<p>This datasheet documents the design, construction, and verification of my individual Liquid Amount Sensing subsystem for the Fill-A-Bot project.</p>
-<p>The subsystem is responsible for measuring the amount of liquid dispensed by using a 1 kg load cell. The load cell produces a small differential analog voltage that is amplified by an MCP6004 operational amplifier circuit before being measured by the PIC18F57Q43 Curiosity Nano.</p>
-<p>The PIC18F57Q43 processes the amplified load-cell signal and provides the digital control and status interface required for communication with the rest of the Fill-A-Bot system.</p>
-<h3 id="project-summary">Project Summary</h3>
+<p>This datasheet documents the design, construction, programming, and verification of my individual Liquid Amount Sensing subsystem for the Fill-A-Bot project.</p>
+<p>The subsystem is responsible for measuring the amount of liquid dispensed using an <strong>Adafruit Industries 4540 1 kg load cell</strong>.</p>
+<p>The load cell produces a small differential analog voltage that is amplified by an MCP6004 operational amplifier circuit before being measured by the internal ADC of the PIC18F57Q43 Curiosity Nano.</p>
+<p>The PIC18F57Q43 processes the amplified load-cell signal and provides the digital command and status interface required for communication with the Fill-A-Bot main controller.</p>
+<h2 id="project-summary">Project Summary</h2>
 <p>The Fill-A-Bot is a team embedded-systems project consisting of multiple subsystems that work together to control and monitor the dispensing of liquid.</p>
-<p>My portion of the project is the Liquid Amount Sensing subsystem. Its purpose is to measure changes in liquid weight so that the Fill-A-Bot can determine the amount of liquid being dispensed.</p>
-<p>The final subsystem is based around a 1 kg load cell, MCP6004 quad operational amplifier, and PIC18F57Q43 Curiosity Nano.</p>
-<p>The load cell is excited using the regulated 5 V supply and produces a small differential voltage. The MCP6004 amplifier circuitry increases this signal to a voltage range that can be measured by the PIC18F57Q43 ADC.</p>
-<h3 id="my-contribution">My Contribution</h3>
-<p>My individual contribution is the design, construction, programming, and verification of the Liquid Amount Sensing subsystem.</p>
-<p>This includes selecting the sensing components, designing the load-cell amplifier circuitry, designing the PCB, implementing the 5 V power system, interfacing the amplified sensor signal with the PIC18F57Q43, implementing the subsystem communication connections, programming the microcontroller, and testing the completed hardware.</p>
-<p>The analog signal path is:</p>
-<p><strong>Load Cell → MCP6004 Amplifier → Load_Cell Analog Signal → PIC18F57Q43 ADC</strong></p>
-<p>The amplified Load_Cell signal is connected to RB0 on the PIC18F57Q43.</p>
-<p>The subsystem also includes a tare/zero pushbutton, status LED, test points, GPIO expansion connections, and a team communication connector.</p>
-<p>Communication between the Liquid Amount Sensing subsystem and the Fill-A-Bot main controller uses four direct digital signals. C1 and C0 are command inputs from the main controller, while S1 and S0 are status outputs from the Liquid Amount Sensing subsystem.</p>
-<p>The following sections document the development and verification of my subsystem:</p>
+<p>My portion of the project is the <strong>Liquid Amount Sensing subsystem</strong>. Its purpose is to detect changes in liquid weight so that the Fill-A-Bot can determine when the requested amount of liquid has been dispensed.</p>
+<p>The final subsystem is based around:</p>
+<ul>
+<li>Adafruit Industries 4540 1 kg load cell</li>
+<li>MCP6004-I/P quad operational amplifier</li>
+<li>PIC18F57Q43 Curiosity Nano</li>
+<li>L78M05CV 5 V regulator</li>
+<li>Tare/zero pushbutton</li>
+<li>Status LED</li>
+<li>Team communication interface</li>
+<li>GPIO expansion header</li>
+<li>Hardware test points</li>
+</ul>
+<p>The load cell is excited using the regulated 5 V supply and produces a small differential voltage.</p>
+<p>The MCP6004 amplifier increases this signal before it reaches the PIC18F57Q43 ADC.</p>
+<p>The final measurement path is:</p>
+<p><strong>Adafruit Industries 4540 1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
+<h2 id="analog-amplifier">Analog Amplifier</h2>
+<p>The final MCP6004 amplifier uses two stages.</p>
+<p>The first-stage gain is approximately:</p>
+<p><strong>G1 = 20.1 V/V</strong></p>
+<p>The final second-stage resistor values are:</p>
+<p><strong>R9 = 1 kΩ</strong></p>
+<p><strong>R10 = 18 kΩ</strong></p>
+<p>The second-stage gain is:</p>
+<p><strong>G2 = 1 + (18 kΩ / 1 kΩ)</strong></p>
+<p><strong>G2 = 19 V/V</strong></p>
+<p>Therefore, the final total analog gain is approximately:</p>
+<p><strong>G_TOTAL = 20.1 × 19</strong></p>
+<p><strong>G_TOTAL ≈ 382 V/V</strong></p>
+<p>The amplified output is labeled <strong>Load_Cell</strong> and connects to <strong>RB0 / ANB0</strong> on the PIC18F57Q43.</p>
+<h2 id="my-contribution">My Contribution</h2>
+<p>My individual contribution included the design, construction, programming, and verification of the Liquid Amount Sensing subsystem.</p>
+<p>This work included:</p>
+<ul>
+<li>Selecting the sensing and interface components</li>
+<li>Designing the MCP6004 load-cell amplifier</li>
+<li>Designing the subsystem schematic</li>
+<li>Designing and routing the PCB</li>
+<li>Implementing the regulated 5 V power system</li>
+<li>Installing and soldering the PCB components</li>
+<li>Interfacing the amplified signal with the PIC18F57Q43 ADC</li>
+<li>Programming the PIC18F57Q43 using MPLAB X and MCC</li>
+<li>Implementing the team communication interface</li>
+<li>Implementing tare/zero control</li>
+<li>Testing the power and analog signal paths</li>
+<li>Verifying the status outputs and local status LED</li>
+<li>Documenting the completed hardware and design files</li>
+</ul>
+<h2 id="microcontroller-interface">Microcontroller Interface</h2>
+<p>The important final PIC18F57Q43 connections are:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Function</strong></th>
+<th><strong>PIC Pin</strong></th>
+<th><strong>Direction</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Load-cell ADC</td>
+<td>RB0 / ANB0</td>
+<td>Analog input</td>
+</tr>
+<tr>
+<td>Tare/Zero</td>
+<td>RA0</td>
+<td>Digital input</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>RA3</td>
+<td>Input from main controller</td>
+</tr>
+<tr>
+<td>C0</td>
+<td>RA4</td>
+<td>Input from main controller</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>RE2</td>
+<td>Output to main controller</td>
+</tr>
+<tr>
+<td>S0</td>
+<td>RC7</td>
+<td>Output to main controller</td>
+</tr>
+<tr>
+<td>Status LED</td>
+<td>RC1</td>
+<td>Digital output</td>
+</tr>
+</tbody>
+</table>
+<h2 id="team-communication">Team Communication</h2>
+<p>Communication between the Liquid Amount Sensing subsystem and the Fill-A-Bot main controller uses four direct digital signals.</p>
+<p><strong>C1</strong> and <strong>C0</strong> are command inputs from the main controller.</p>
+<p><strong>S1</strong> and <strong>S0</strong> are status outputs from the Liquid Amount Sensing subsystem.</p>
+<p>The command interface is:</p>
+<table>
+<thead>
+<tr>
+<th><strong>C1 C0</strong></th>
+<th><strong>Requested Target</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>100 g</td>
+</tr>
+<tr>
+<td>01</td>
+<td>200 g</td>
+</tr>
+<tr>
+<td>10</td>
+<td>300 g</td>
+</tr>
+<tr>
+<td>11</td>
+<td>400 g</td>
+</tr>
+</tbody>
+</table>
+<p>The status interface is:</p>
+<table>
+<thead>
+<tr>
+<th><strong>S1 S0</strong></th>
+<th><strong>Status</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>Not ready</td>
+</tr>
+<tr>
+<td>01</td>
+<td>Below target</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Target reached</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Error</td>
+</tr>
+</tbody>
+</table>
+<p>The overall communication path is:</p>
+<p><strong>Main Controller → C1/C0 → PIC18F57Q43 → S1/S0 → Main Controller</strong></p>
+<h2 id="final-hardware">Final Hardware</h2>
+<p>The final subsystem was constructed on a two-layer PCB designed in KiCad.</p>
+<p>The completed PCB includes:</p>
+<ul>
+<li>Load-cell interface</li>
+<li>MCP6004 analog amplifier</li>
+<li>PIC18F57Q43 Curiosity Nano</li>
+<li>Regulated 5 V power supply</li>
+<li>500 mA input fuse</li>
+<li>Team communication connector</li>
+<li>Tare/zero pushbutton</li>
+<li>Status LED</li>
+<li>GPIO expansion</li>
+<li>Multiple hardware test points</li>
+</ul>
+<p>The final PCB Design Rules Check reported:</p>
+<ul>
+<li><strong>0 violations</strong></li>
+<li><strong>0 unconnected items</strong></li>
+<li><strong>0 schematic parity errors</strong></li>
+</ul>
+<p>The completed hardware successfully demonstrated the load-cell signal path from the external sensor through the analog amplifier and into the PIC18F57Q43.</p>
+<h2 id="datasheet-sections">Datasheet Sections</h2>
+<p>The following sections document the development and verification of the Liquid Amount Sensing subsystem:</p>
 <ul>
 <li><a href="01-Block-Diagram/Block-Diagram/">Block Diagram</a></li>
 <li><a href="02-Component-Selection/Component-Selection/">Component Selection</a></li>
@@ -1137,7 +1403,16 @@ for<br>
 <li><a href="05-Power-Budget/Power-Budget/">Power Budget</a></li>
 <li><a href="06-PCB/pcb/">PCB Design</a></li>
 <li><a href="07-Microcontroller-Code/microcontroller-code/">Microcontroller Code</a></li>
+<li><a href="08-Hardware-V2/hardware-v2/">Hardware V2.0</a></li>
+<li><a href="09-Resources/resources/">Resources</a></li>
 </ul>
+<h2 id="final-subsystem-summary">Final Subsystem Summary</h2>
+<p>The final Liquid Amount Sensing subsystem converts the small differential signal produced by the Adafruit 4540 load cell into a measurable analog voltage using the MCP6004 amplifier.</p>
+<p>The amplified signal is measured through <strong>RB0 / ANB0</strong> by the PIC18F57Q43.</p>
+<p>The microcontroller processes the measurement and communicates the resulting load status to the Fill-A-Bot main controller using the <strong>C1/C0</strong> command inputs and <strong>S1/S0</strong> status outputs.</p>
+<p>The final subsystem signal path is:</p>
+<p><strong>Adafruit 4540 Load Cell → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 → S1/S0 → Main Controller</strong></p>
+<p>The final hardware uses <strong>R10 = 18 kΩ</strong> and has an analog gain of approximately <strong>382 V/V</strong>.</p>
 
 
 
