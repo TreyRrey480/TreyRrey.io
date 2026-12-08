@@ -739,9 +739,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#power-budget_1" class="md-nav__link">
+  <a href="#final-power-budget" class="md-nav__link">
     <span class="md-ellipsis">
-      Power Budget
+      Final Power Budget
     </span>
   </a>
   
@@ -757,6 +757,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#design-margin" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design Margin
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fuse-capacity" class="md-nav__link">
     <span class="md-ellipsis">
       Fuse Capacity
@@ -766,13 +775,13 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lm7805-thermal-analysis" class="md-nav__link">
+  <a href="#l78m05cv-thermal-analysis" class="md-nav__link">
     <span class="md-ellipsis">
-      LM7805 Thermal Analysis
+      L78M05CV Thermal Analysis
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="LM7805 Thermal Analysis">
+    <nav class="md-nav" aria-label="L78M05CV Thermal Analysis">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -795,6 +804,15 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thermal-budget-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Thermal Budget Summary
+    </span>
+  </a>
   
 </li>
       
@@ -1025,9 +1043,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#power-budget_1" class="md-nav__link">
+  <a href="#final-power-budget" class="md-nav__link">
     <span class="md-ellipsis">
-      Power Budget
+      Final Power Budget
     </span>
   </a>
   
@@ -1043,6 +1061,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#design-margin" class="md-nav__link">
+    <span class="md-ellipsis">
+      Design Margin
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fuse-capacity" class="md-nav__link">
     <span class="md-ellipsis">
       Fuse Capacity
@@ -1052,13 +1079,13 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#lm7805-thermal-analysis" class="md-nav__link">
+  <a href="#l78m05cv-thermal-analysis" class="md-nav__link">
     <span class="md-ellipsis">
-      LM7805 Thermal Analysis
+      L78M05CV Thermal Analysis
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="LM7805 Thermal Analysis">
+    <nav class="md-nav" aria-label="L78M05CV Thermal Analysis">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1081,6 +1108,15 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#thermal-budget-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Thermal Budget Summary
+    </span>
+  </a>
   
 </li>
       
@@ -1137,58 +1173,155 @@
 <h1 id="power-budget">Power Budget</h1>
 <h2 id="overview">Overview</h2>
 <p>A power budget was created for the Fill-A-Bot Liquid Amount Sensing subsystem to estimate the current and power required by the components operating from the regulated 5 V supply.</p>
-<p>The analysis includes the PIC18F57Q43 Curiosity Nano, NAU7802KGI load-cell ADC, external 1 kg load cell, status LED, tare/zero circuit, NAU7802 digital pull-up resistors, and Curiosity Nano external-power overhead.</p>
+<p>The final power budget includes the PIC18F57Q43 Curiosity Nano, MCP6004-I/P analog amplifier, external Adafruit Industries 4540 1 kg load cell, status LED, tare/zero circuit, and Curiosity Nano external-power overhead.</p>
 <p>A 25% design margin was added to the estimated operating current to provide additional capacity for component variation and operating conditions. The resulting design requirement was compared with the 500 mA fuse used to protect the subsystem.</p>
-<p>The LM7805CT linear regulator was also evaluated at both the minimum 9 V input and maximum 12 V input to estimate regulator power dissipation.</p>
-<h2 id="power-budget_1">Power Budget</h2>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../liquid-amount-sensing-power-budget.png" data-desc-position="bottom"><img alt="Liquid Amount Sensing Power Budget" src="../liquid-amount-sensing-power-budget.png"></a></p>
-<p><strong>Figure 1:</strong> Power budget for the Fill-A-Bot Liquid Amount Sensing subsystem.</p>
+<p>The L78M05CV linear regulator was also evaluated at both the minimum 9 V input and maximum 12 V input to estimate regulator power dissipation.</p>
+<h2 id="final-power-budget">Final Power Budget</h2>
+<p>The final power budget is shown below.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Power_Budget.png" data-desc-position="bottom"><img alt="Final Liquid Amount Sensing Power Budget" src="../Reynolds_EGR304_Power_Budget.png"></a></p>
+<p><strong>Figure 1:</strong> Final power budget for the Fill-A-Bot Liquid Amount Sensing subsystem.</p>
 <h2 id="current-and-power-analysis">Current and Power Analysis</h2>
-<p>The estimated operating current of the subsystem is <strong>71.79 mA</strong> at 5 V.</p>
-<p>This corresponds to an estimated 5 V load power of:</p>
+<p>The estimated operating current of the subsystem is:</p>
+<p><strong>I_TOTAL = 67.96 mA</strong></p>
+<p>At the regulated 5 V supply, the estimated load power is:</p>
 <p><strong>P = V × I</strong></p>
-<p><strong>P = 5 V × 0.07179 A = 0.35895 W</strong></p>
-<p>Therefore, the estimated subsystem load is approximately <strong>358.95 mW</strong>.</p>
-<p>A 25% design margin was added to the estimated operating current:</p>
-<p><strong>Design Margin = 71.79 mA × 0.25 = 17.95 mA</strong></p>
+<p><strong>P = 5 V × 0.06796 A</strong></p>
+<p><strong>P = 0.3398 W</strong></p>
+<p>Therefore, the estimated subsystem load power is:</p>
+<p><strong>339.8 mW</strong></p>
+<p>The major loads included in the final power budget are:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Component</strong></th>
+<th style="text-align: right;"><strong>Voltage</strong></th>
+<th style="text-align: right;"><strong>Current</strong></th>
+<th style="text-align: right;"><strong>Power</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PIC18F57Q43 Curiosity Nano</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">50 mA</td>
+<td style="text-align: right;">250 mW</td>
+</tr>
+<tr>
+<td>MCP6004-I/P</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">0.4 mA</td>
+<td style="text-align: right;">2 mW</td>
+</tr>
+<tr>
+<td>Adafruit 4540 1 kg Load Cell</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">15 mA</td>
+<td style="text-align: right;">75 mW</td>
+</tr>
+<tr>
+<td>Status LED + R3</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">1.96 mA</td>
+<td style="text-align: right;">9.8 mW</td>
+</tr>
+<tr>
+<td>Tare/Zero Pull-up R4</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">0.5 mA</td>
+<td style="text-align: right;">2.5 mW</td>
+</tr>
+<tr>
+<td>Curiosity Nano External-Power Overhead</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">0.1 mA</td>
+<td style="text-align: right;">0.5 mW</td>
+</tr>
+<tr>
+<td><strong>Estimated Total</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>67.96 mA</strong></td>
+<td style="text-align: right;"><strong>339.8 mW</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="design-margin">Design Margin</h2>
+<p>A 25% design margin was added to the estimated operating current.</p>
+<p><strong>Design Margin = 67.96 mA × 0.25</strong></p>
+<p><strong>Design Margin = 16.99 mA</strong></p>
 <p>The resulting design current requirement is:</p>
-<p><strong>Design Requirement = 71.79 mA + 17.95 mA = 89.74 mA</strong></p>
+<p><strong>Design Requirement = 67.96 mA + 16.99 mA</strong></p>
+<p><strong>Design Requirement = 84.95 mA</strong></p>
 <h2 id="fuse-capacity">Fuse Capacity</h2>
 <p>The subsystem uses a <strong>500 mA fuse</strong> on the power input.</p>
-<p>The remaining current margin after including the 25% design margin is:</p>
-<p><strong>Remaining Margin = 500 mA - 89.74 mA</strong></p>
-<p><strong>Remaining Margin = 410.26 mA</strong></p>
-<p>The estimated design requirement therefore remains well below the 500 mA fuse rating.</p>
-<h2 id="lm7805-thermal-analysis">LM7805 Thermal Analysis</h2>
-<p>Because the LM7805CT is a linear voltage regulator, the voltage difference between its input and 5 V output is dissipated as heat.</p>
-<p>Regulator power dissipation was estimated using:</p>
-<p><strong>P_D = (V_IN - V_OUT) × I</strong></p>
-<p>For the thermal analysis, the design current was rounded to <strong>0.09 A</strong>.</p>
+<p>The remaining current margin is:</p>
+<p><strong>Remaining Margin = 500 mA − 84.95 mA</strong></p>
+<p><strong>Remaining Margin = 415.05 mA</strong></p>
+<p>The final design requirement is therefore well below the 500 mA fuse rating.</p>
+<h2 id="l78m05cv-thermal-analysis">L78M05CV Thermal Analysis</h2>
+<p>Because the L78M05CV is a linear voltage regulator, the voltage difference between the input voltage and the regulated 5 V output is dissipated as heat.</p>
+<p>Regulator power dissipation is estimated using:</p>
+<p><strong>P_D = (V_IN − V_OUT) × I</strong></p>
+<p>The design current including the 25% margin is:</p>
+<p><strong>I = 84.95 mA = 0.08495 A</strong></p>
 <h3 id="9-v-input">9 V Input</h3>
 <p>At the minimum 9 V input:</p>
-<p><strong>P_D = (9 V - 5 V) × 0.09 A</strong></p>
-<p><strong>P_D = 0.36 W</strong></p>
+<p><strong>P_D = (9 V − 5 V) × 0.08495 A</strong></p>
+<p><strong>P_D = 0.3398 W</strong></p>
+<p>Therefore, the regulator is expected to dissipate approximately:</p>
+<p><strong>0.340 W</strong></p>
 <h3 id="12-v-input">12 V Input</h3>
 <p>At the maximum 12 V input:</p>
-<p><strong>P_D = (12 V - 5 V) × 0.09 A</strong></p>
-<p><strong>P_D = 0.63 W</strong></p>
-<p>The 12 V input condition produces the greatest estimated regulator dissipation and therefore represents the worst-case thermal condition evaluated in the power budget.</p>
+<p><strong>P_D = (12 V − 5 V) × 0.08495 A</strong></p>
+<p><strong>P_D = 0.59465 W</strong></p>
+<p>Therefore, the regulator is expected to dissipate approximately:</p>
+<p><strong>0.595 W</strong></p>
+<p>The 12 V input condition produces the greatest estimated regulator dissipation and represents the worst-case thermal condition evaluated in the power budget.</p>
+<h2 id="thermal-budget-summary">Thermal Budget Summary</h2>
+<table>
+<thead>
+<tr>
+<th><strong>Condition</strong></th>
+<th style="text-align: right;"><strong>Input Voltage</strong></th>
+<th style="text-align: right;"><strong>Output Voltage</strong></th>
+<th style="text-align: right;"><strong>Design Current</strong></th>
+<th style="text-align: right;"><strong>Regulator Dissipation</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimum Input</td>
+<td style="text-align: right;">9 V</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">0.08495 A</td>
+<td style="text-align: right;">0.3398 W</td>
+</tr>
+<tr>
+<td>Maximum Input</td>
+<td style="text-align: right;">12 V</td>
+<td style="text-align: right;">5 V</td>
+<td style="text-align: right;">0.08495 A</td>
+<td style="text-align: right;">0.59465 W</td>
+</tr>
+</tbody>
+</table>
 <h2 id="design-impact-of-the-power-budget">Design Impact of the Power Budget</h2>
-<p>The power budget was used to determine whether the selected power components could safely support the Liquid Amount Sensing subsystem under expected operating conditions.</p>
-<p>The calculated design requirement of approximately <strong>89.74 mA</strong>, including the 25% design margin, shows that the subsystem requires substantially less current than the <strong>500 mA fuse rating</strong>. This confirms that the selected fuse provides sufficient operating margin while still providing input protection for the subsystem.</p>
-<p>The analysis also showed that current capacity is not the primary limitation of the power design. Instead, the largest concern is the power dissipated by the <strong>LM7805CT linear regulator</strong> as the input voltage increases. At a 12 V input, the regulator is estimated to dissipate approximately <strong>0.63 W</strong>, compared with approximately <strong>0.36 W</strong> at a 9 V input.</p>
-<p>Based on these results, the subsystem power supply has sufficient current capacity, but regulator temperature should be monitored during hardware testing. Operating closer to the lower end of the 9–12 V input range will also reduce the power that must be dissipated by the LM7805CT.</p>
+<p>The power budget was used to verify that the selected power system could support the final Liquid Amount Sensing subsystem.</p>
+<p>The estimated operating current is <strong>67.96 mA</strong>. After including the 25% design margin, the design requirement is <strong>84.95 mA</strong>.</p>
+<p>This remains substantially below the <strong>500 mA fuse rating</strong>, leaving approximately <strong>415.05 mA of remaining current margin</strong>.</p>
+<p>The analysis shows that current capacity is not the primary limitation of the power system. The larger consideration is the heat dissipated by the L78M05CV as the input voltage increases.</p>
+<p>The regulator is estimated to dissipate approximately <strong>0.340 W at a 9 V input</strong> and <strong>0.595 W at a 12 V input</strong>.</p>
+<p>Operating closer to the lower end of the 9–12 V input range reduces regulator power dissipation.</p>
 <h2 id="conclusions">Conclusions</h2>
-<p>The Liquid Amount Sensing subsystem has an estimated operating current of <strong>71.79 mA</strong> and an estimated load power of <strong>358.95 mW</strong> at 5 V.</p>
-<p>After applying a 25% design margin, the required current increases to approximately <strong>89.74 mA</strong>.</p>
-<p>This is substantially below the <strong>500 mA fuse limit</strong>, leaving approximately <strong>410.26 mA of current margin</strong>.</p>
-<p>The LM7805CT is expected to dissipate approximately <strong>0.36 W at a 9 V input</strong> and <strong>0.63 W at a 12 V input</strong> using the rounded 90 mA design current. The 12 V input therefore represents the highest thermal load considered in this analysis.</p>
-<p>Based on the calculated current requirement, the selected power system provides sufficient electrical capacity for the Liquid Amount Sensing subsystem. The regulator thermal performance should also be verified during hardware testing, particularly when operating from the maximum 12 V input.</p>
+<p>The final Liquid Amount Sensing subsystem has an estimated operating current of <strong>67.96 mA</strong> and an estimated load power of <strong>339.8 mW</strong> at 5 V.</p>
+<p>After applying a 25% design margin, the design current requirement is <strong>84.95 mA</strong>.</p>
+<p>This is substantially below the <strong>500 mA fuse limit</strong>, leaving approximately <strong>415.05 mA of current margin</strong>.</p>
+<p>The L78M05CV is expected to dissipate approximately <strong>0.340 W at 9 V input</strong> and <strong>0.595 W at 12 V input</strong>.</p>
+<p>Based on these calculations, the selected power system provides sufficient current capacity for the final Liquid Amount Sensing subsystem.</p>
 <h2 id="resources">Resources</h2>
-<p>The complete power budget is available in the following formats:</p>
+<p>The complete final power budget is available below:</p>
 <ul>
-<li><a href="../liquid-amount-sensing-power-budget.pdf">Download the Power Budget PDF</a></li>
-<li><a href="../liquid-amount-sensing-power-budget.xlsx">Download the Power Budget Excel Spreadsheet</a></li>
+<li><a href="../Reynolds_EGR304_Power_Budget.pdf">Download the Final Power Budget PDF</a></li>
+<li><a href="../Reynolds_EGR304_Power_Budget.xlsx">Download the Final Power Budget Excel Spreadsheet</a></li>
 </ul>
 
 
