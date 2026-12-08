@@ -12,7 +12,7 @@ A load cell produces a very small differential analog voltage. The final subsyst
 
 The final measurement path is:
 
-**1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC**
+**Adafruit 4540 1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC**
 
 The following sections document the components considered during development and the components used in the final subsystem.
 
@@ -28,9 +28,9 @@ The following sections document the components considered during development and
 | ![](loadcell_adafruit_4540.png)<br>**Option 2**<br>Adafruit Industries 4540<br>1 kg Load Cell<br>$3.95/each<br>[Link to product](https://www.digikey.com/en/products/detail/adafruit-industries-llc/4540/12323569) | * 1 kg measurement range is appropriate for the project<br>* Lowest-cost load cell of the three options<br>* Compact load-cell design | * Requires an external amplifier/ADC<br>* Requires calibration before accurate measurements can be made<br>* Less detailed electrical documentation |
 | ![](loadcell_seeed_314990000.png)<br>**Option 3**<br>Seeed Technology 314990000<br>0-500 g Load Cell<br>$17.00/each<br>[Link to product](https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/314990000/5488115) | * Designed for electronic weighing applications<br>* Recommended 5 V excitation matches the subsystem supply<br>* 0.5 ±0.1 mV/V output sensitivity<br>* ±0.05% full-scale nonlinearity | * Maximum capacity is only 500 g<br>* Container plus liquid could exceed the 500 g limit<br>* Most expensive load-cell option<br>* Requires an external amplifier/ADC |
 
-**Final Choice: Option 1 — Soldered Electronics 555026 / 100382 1 kg Load Cell**
+**Final Choice: Option 2 — Adafruit Industries 4540 1 kg Load Cell**
 
-**Rationale:** The Soldered Electronics 1 kg load cell was used in the final subsystem because its 1 kg measurement range is appropriate for the Fill-A-Bot liquid container and its electrical characteristics are well documented. The load cell operates from the subsystem's regulated 5 V supply and produces a differential analog output that can be amplified by the MCP6004 circuitry.
+**Rationale:** The Adafruit Industries 4540 1 kg load cell was used in the final subsystem because its 1 kg measurement range is appropriate for the Fill-A-Bot liquid container and it provides a compact, low-cost solution for measuring liquid weight. The load cell operates with the subsystem's 5 V excitation and produces a small differential analog output that is amplified by the MCP6004 circuitry before being measured by the PIC18F57Q43 internal ADC.
 
 The load cell is external to the Liquid Amount Sensing PCB and connects to the board through the 4-position load-cell connector using:
 
@@ -108,7 +108,7 @@ The amplified output from the MCP6004 is labeled **Load_Cell** and connects dire
 
 The final analog path is:
 
-**Load Cell A+/A− → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC**
+**Adafruit 4540 Load Cell A+/A− → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC**
 
 ## Pin Table
 
@@ -116,10 +116,10 @@ The final analog path is:
 
 | **Component** | **Pin / Signal** | **Connection** | **Purpose** |
 | --- | --- | --- | --- |
-| Soldered Electronics Load Cell | E+ | +5 V | Positive bridge excitation |
-| Soldered Electronics Load Cell | E− | GND | Negative bridge excitation |
-| Soldered Electronics Load Cell | A+ | MCP6004 amplifier input | Positive differential load-cell signal |
-| Soldered Electronics Load Cell | A− | MCP6004 amplifier input | Negative differential load-cell signal |
+| Adafruit 4540 Load Cell | E+ | +5 V | Positive bridge excitation |
+| Adafruit 4540 Load Cell | E− | GND | Negative bridge excitation |
+| Adafruit 4540 Load Cell | A+ | MCP6004 amplifier input | Positive differential load-cell signal |
+| Adafruit 4540 Load Cell | A− | MCP6004 amplifier input | Negative differential load-cell signal |
 | MCP6004 | A+ / A− inputs | Load-cell connector | Receives differential load-cell signal |
 | MCP6004 | Load_Cell output | PIC RB0 / ANB0 | Amplified analog measurement |
 | PIC18F57Q43 | RB0 / ANB0 | Load_Cell | ADC input |
@@ -219,7 +219,7 @@ The final sensing architecture differs from the original design considered durin
 
 The completed subsystem uses:
 
-- **Soldered Electronics 555026 / 100382 1 kg load cell**
+- **Adafruit Industries 4540 1 kg load cell**
 - **MCP6004-I/P quad operational amplifier**
 - **PIC18F57Q43 Curiosity Nano internal ADC**
 - **RB0 / ANB0 analog measurement input**
@@ -230,7 +230,7 @@ The completed subsystem uses:
 
 The final measurement path is:
 
-**Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43**
+**Adafruit 4540 Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43**
 
 The MCP6004 provides approximately **382 V/V total gain**, allowing the small differential load-cell signal to be measured using the PIC18F57Q43 internal ADC.
 
