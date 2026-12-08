@@ -28,8 +28,6 @@ The following 3D views show the physical component placement and board layout of
 
 **Figure 2:** Front 3D view of the Liquid Amount Sensing PCB.
 
-A PDF version of the front 3D view is also available:
-
 [Download the Front 3D View PDF](Reynolds_EGR304_Subsystem_PCB_3D_Front.pdf)
 
 ### Back 3D View
@@ -38,9 +36,53 @@ A PDF version of the front 3D view is also available:
 
 **Figure 3:** Back 3D view of the Liquid Amount Sensing PCB.
 
-A PDF version of the back 3D view is also available:
-
 [Download the Back 3D View PDF](Reynolds_EGR304_Subsystem_PCB_3D_Back.pdf)
+
+## Physical PCB
+
+The physical Liquid Amount Sensing PCB was documented before component population and again after final assembly and hardware testing.
+
+### Raw PCB
+
+The following images show the manufactured PCB before components were installed.
+
+![Raw Liquid Amount Sensing PCB Front](Reynolds_EGR304_Raw_PCB_Front.jpg)
+
+**Figure 4:** Front of the manufactured Liquid Amount Sensing PCB before component population.
+
+![Raw Liquid Amount Sensing PCB Back](Reynolds_EGR304_Raw_PCB_Back.jpg)
+
+**Figure 5:** Back of the manufactured Liquid Amount Sensing PCB before component population.
+
+The raw PCB shows the fabricated copper routing, plated through-holes, component footprints, silkscreen markings, and board identification.
+
+### Final Populated PCB
+
+The following images show the completed Liquid Amount Sensing PCB after component installation, soldering, and hardware testing.
+
+![Final Liquid Amount Sensing PCB Front](Reynolds_EGR304_Final_PCB_Front.jpg)
+
+**Figure 6:** Front of the final populated Liquid Amount Sensing PCB with the external load cell connected.
+
+![Final Liquid Amount Sensing PCB Back](Reynolds_EGR304_Final_PCB_Back.jpg)
+
+**Figure 7:** Back of the final populated Liquid Amount Sensing PCB showing the soldered through-hole connections.
+
+The completed PCB includes the PIC18F57Q43 Curiosity Nano, MCP6004 analog amplifier, power circuitry, team communication connector, tare/zero pushbutton, status LED, test points, and external load-cell connection.
+
+The final assembled hardware uses **R10 = 18 kΩ**.
+
+The second-stage amplifier gain is:
+
+**G2 = 1 + (18 kΩ / 1 kΩ)**
+
+**G2 = 19 V/V**
+
+With the first-stage gain of approximately **20.1 V/V**, the final total analog gain is:
+
+**G_TOTAL = 20.1 × 19**
+
+**G_TOTAL ≈ 382 V/V**
 
 ## Design Rule Check
 
@@ -114,4 +156,14 @@ The PCB provides the electrical connections required for:
 - Status indication
 - Testing and debugging
 
+The final signal path is:
+
+**Adafruit Industries 4540 1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43**
+
+The final MCP6004 amplifier has a total gain of approximately:
+
+**382 V/V**
+
 The final KiCad Design Rules Check reports **0 violations, 0 unconnected items, and 0 schematic parity errors**.
+
+The final PCB documentation includes the routed PCB layout, front and back 3D views, photographs of the raw manufactured PCB, photographs of the final populated PCB, the complete KiCad ECAD project, and the final Gerber manufacturing package.
