@@ -858,6 +858,39 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#physical-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Physical PCB
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Physical PCB">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#raw-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Raw PCB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#final-populated-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Populated PCB
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#design-rule-check" class="md-nav__link">
     <span class="md-ellipsis">
       Design Rule Check
@@ -1190,6 +1223,39 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#physical-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Physical PCB
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Physical PCB">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#raw-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Raw PCB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#final-populated-pcb" class="md-nav__link">
+    <span class="md-ellipsis">
+      Final Populated PCB
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#design-rule-check" class="md-nav__link">
     <span class="md-ellipsis">
       Design Rule Check
@@ -1279,13 +1345,34 @@
 <h3 id="front-3d-view">Front 3D View</h3>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Subsystem_PCB_3D_Front.png" data-desc-position="bottom"><img alt="Liquid Amount Sensing PCB Front 3D View" src="../Reynolds_EGR304_Subsystem_PCB_3D_Front.png"></a></p>
 <p><strong>Figure 2:</strong> Front 3D view of the Liquid Amount Sensing PCB.</p>
-<p>A PDF version of the front 3D view is also available:</p>
 <p><a href="../Reynolds_EGR304_Subsystem_PCB_3D_Front.pdf">Download the Front 3D View PDF</a></p>
 <h3 id="back-3d-view">Back 3D View</h3>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Subsystem_PCB_3D_Back.png" data-desc-position="bottom"><img alt="Liquid Amount Sensing PCB Back 3D View" src="../Reynolds_EGR304_Subsystem_PCB_3D_Back.png"></a></p>
 <p><strong>Figure 3:</strong> Back 3D view of the Liquid Amount Sensing PCB.</p>
-<p>A PDF version of the back 3D view is also available:</p>
 <p><a href="../Reynolds_EGR304_Subsystem_PCB_3D_Back.pdf">Download the Back 3D View PDF</a></p>
+<h2 id="physical-pcb">Physical PCB</h2>
+<p>The physical Liquid Amount Sensing PCB was documented before component population and again after final assembly and hardware testing.</p>
+<h3 id="raw-pcb">Raw PCB</h3>
+<p>The following images show the manufactured PCB before components were installed.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Raw_PCB_Front.jpg" data-desc-position="bottom"><img alt="Raw Liquid Amount Sensing PCB Front" src="../Reynolds_EGR304_Raw_PCB_Front.jpg"></a></p>
+<p><strong>Figure 4:</strong> Front of the manufactured Liquid Amount Sensing PCB before component population.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Raw_PCB_Back.jpg" data-desc-position="bottom"><img alt="Raw Liquid Amount Sensing PCB Back" src="../Reynolds_EGR304_Raw_PCB_Back.jpg"></a></p>
+<p><strong>Figure 5:</strong> Back of the manufactured Liquid Amount Sensing PCB before component population.</p>
+<p>The raw PCB shows the fabricated copper routing, plated through-holes, component footprints, silkscreen markings, and board identification.</p>
+<h3 id="final-populated-pcb">Final Populated PCB</h3>
+<p>The following images show the completed Liquid Amount Sensing PCB after component installation, soldering, and hardware testing.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Final_PCB_Front.jpg" data-desc-position="bottom"><img alt="Final Liquid Amount Sensing PCB Front" src="../Reynolds_EGR304_Final_PCB_Front.jpg"></a></p>
+<p><strong>Figure 6:</strong> Front of the final populated Liquid Amount Sensing PCB with the external load cell connected.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Reynolds_EGR304_Final_PCB_Back.jpg" data-desc-position="bottom"><img alt="Final Liquid Amount Sensing PCB Back" src="../Reynolds_EGR304_Final_PCB_Back.jpg"></a></p>
+<p><strong>Figure 7:</strong> Back of the final populated Liquid Amount Sensing PCB showing the soldered through-hole connections.</p>
+<p>The completed PCB includes the PIC18F57Q43 Curiosity Nano, MCP6004 analog amplifier, power circuitry, team communication connector, tare/zero pushbutton, status LED, test points, and external load-cell connection.</p>
+<p>The final assembled hardware uses <strong>R10 = 18 kΩ</strong>.</p>
+<p>The second-stage amplifier gain is:</p>
+<p><strong>G2 = 1 + (18 kΩ / 1 kΩ)</strong></p>
+<p><strong>G2 = 19 V/V</strong></p>
+<p>With the first-stage gain of approximately <strong>20.1 V/V</strong>, the final total analog gain is:</p>
+<p><strong>G_TOTAL = 20.1 × 19</strong></p>
+<p><strong>G_TOTAL ≈ 382 V/V</strong></p>
 <h2 id="design-rule-check">Design Rule Check</h2>
 <p>The final PCB was checked using the KiCad Design Rules Checker.</p>
 <p>The final DRC results were:</p>
@@ -1340,7 +1427,12 @@
 <li>Status indication</li>
 <li>Testing and debugging</li>
 </ul>
+<p>The final signal path is:</p>
+<p><strong>Adafruit Industries 4540 1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43</strong></p>
+<p>The final MCP6004 amplifier has a total gain of approximately:</p>
+<p><strong>382 V/V</strong></p>
 <p>The final KiCad Design Rules Check reports <strong>0 violations, 0 unconnected items, and 0 schematic parity errors</strong>.</p>
+<p>The final PCB documentation includes the routed PCB layout, front and back 3D views, photographs of the raw manufactured PCB, photographs of the final populated PCB, the complete KiCad ECAD project, and the final Gerber manufacturing package.</p>
 
 
 
