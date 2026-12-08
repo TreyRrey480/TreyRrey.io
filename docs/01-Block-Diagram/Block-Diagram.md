@@ -44,8 +44,7 @@ This power section allows the Liquid Amount Sensing subsystem to operate from th
 
 ## Liquid Amount Sensing
 
-The subsystem uses an external 1 kg load cell manufactured by Soldered Electronics.
-
+The subsystem uses an external **Adafruit Industries 4540 1 kg load cell**.
 The load cell uses four electrical connections:
 
 - **E+** — Positive bridge excitation
@@ -249,4 +248,4 @@ The final block diagram files are available below:
 
 - [Download the Individual Block Diagram PDF](Reynolds_EGR304_Subsystem_Block_Diagram.pdf)
 - [Download the Individual Block Diagram PNG](Reynolds_EGR304_Subsystem_Block_Diagram.png)
-- [Download the Editable Block Diagram Source](Reynolds_EGR304_Subsystem_Block_Diagram_Source.zip)
+- [Download the Editable Block Diagram Source](Reynolds_EGR304_Subsystem_Block_Diagram_Source.xml)
