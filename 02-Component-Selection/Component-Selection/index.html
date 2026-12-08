@@ -1313,7 +1313,7 @@
 <p>The Liquid Amount Sensing subsystem measures the amount of liquid in the Fill-A-Bot using an external load cell.</p>
 <p>A load cell produces a very small differential analog voltage. The final subsystem uses an MCP6004 analog amplifier to increase this signal before it is measured by the internal ADC of the PIC18F57Q43 Curiosity Nano.</p>
 <p>The final measurement path is:</p>
-<p><strong>1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
+<p><strong>Adafruit 4540 1 kg Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
 <p>The following sections document the components considered during development and the components used in the final subsystem.</p>
 <h2 id="load-cell-selection">Load Cell Selection</h2>
 <p><em>Table 1: Load cell component selection</em></p>
@@ -1344,8 +1344,8 @@
 </tr>
 </tbody>
 </table>
-<p><strong>Final Choice: Option 1 — Soldered Electronics 555026 / 100382 1 kg Load Cell</strong></p>
-<p><strong>Rationale:</strong> The Soldered Electronics 1 kg load cell was used in the final subsystem because its 1 kg measurement range is appropriate for the Fill-A-Bot liquid container and its electrical characteristics are well documented. The load cell operates from the subsystem's regulated 5 V supply and produces a differential analog output that can be amplified by the MCP6004 circuitry.</p>
+<p><strong>Final Choice: Option 2 — Adafruit Industries 4540 1 kg Load Cell</strong></p>
+<p><strong>Rationale:</strong> The Adafruit Industries 4540 1 kg load cell was used in the final subsystem because its 1 kg measurement range is appropriate for the Fill-A-Bot liquid container and it provides a compact, low-cost solution for measuring liquid weight. The load cell operates with the subsystem's 5 V excitation and produces a small differential analog output that is amplified by the MCP6004 circuitry before being measured by the PIC18F57Q43 internal ADC.</p>
 <p>The load cell is external to the Liquid Amount Sensing PCB and connects to the board through the 4-position load-cell connector using:</p>
 <ul>
 <li><strong>E+</strong> — Positive excitation</li>
@@ -1418,7 +1418,7 @@
 <p><strong>G_TOTAL ≈ 382 V/V</strong></p>
 <p>The amplified output from the MCP6004 is labeled <strong>Load_Cell</strong> and connects directly to the PIC18F57Q43 analog input.</p>
 <p>The final analog path is:</p>
-<p><strong>Load Cell A+/A− → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
+<p><strong>Adafruit 4540 Load Cell A+/A− → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
 <h2 id="pin-table">Pin Table</h2>
 <p><em>Table 2: Final Liquid Amount Sensing subsystem pin connections</em></p>
 <table>
@@ -1432,25 +1432,25 @@
 </thead>
 <tbody>
 <tr>
-<td>Soldered Electronics Load Cell</td>
+<td>Adafruit 4540 Load Cell</td>
 <td>E+</td>
 <td>+5 V</td>
 <td>Positive bridge excitation</td>
 </tr>
 <tr>
-<td>Soldered Electronics Load Cell</td>
+<td>Adafruit 4540 Load Cell</td>
 <td>E−</td>
 <td>GND</td>
 <td>Negative bridge excitation</td>
 </tr>
 <tr>
-<td>Soldered Electronics Load Cell</td>
+<td>Adafruit 4540 Load Cell</td>
 <td>A+</td>
 <td>MCP6004 amplifier input</td>
 <td>Positive differential load-cell signal</td>
 </tr>
 <tr>
-<td>Soldered Electronics Load Cell</td>
+<td>Adafruit 4540 Load Cell</td>
 <td>A−</td>
 <td>MCP6004 amplifier input</td>
 <td>Negative differential load-cell signal</td>
@@ -1728,7 +1728,7 @@
 <p>The final sensing architecture differs from the original design considered during the early component-selection process.</p>
 <p>The completed subsystem uses:</p>
 <ul>
-<li><strong>Soldered Electronics 555026 / 100382 1 kg load cell</strong></li>
+<li><strong>Adafruit Industries 4540 1 kg load cell</strong></li>
 <li><strong>MCP6004-I/P quad operational amplifier</strong></li>
 <li><strong>PIC18F57Q43 Curiosity Nano internal ADC</strong></li>
 <li><strong>RB0 / ANB0 analog measurement input</strong></li>
@@ -1738,7 +1738,7 @@
 <li><strong>RC1 status LED output</strong></li>
 </ul>
 <p>The final measurement path is:</p>
-<p><strong>Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43</strong></p>
+<p><strong>Adafruit 4540 Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43</strong></p>
 <p>The MCP6004 provides approximately <strong>382 V/V total gain</strong>, allowing the small differential load-cell signal to be measured using the PIC18F57Q43 internal ADC.</p>
 <p>This final architecture reduces the need for a separate load-cell ADC communication interface while providing the amplification required for the Liquid Amount Sensing subsystem.</p>
 
