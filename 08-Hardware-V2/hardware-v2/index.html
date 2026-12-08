@@ -1,0 +1,1536 @@
+<!DOCTYPE html><html lang="en" class="no-js"><head>
+    
+
+<meta name="robots" content="nofollow">
+
+
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://embedded-systems-design.github.io/EGR304TroyReynoldsDataSheet/08-Hardware-V2/hardware-v2/">
+      
+      
+        <link rel="prev" href="../../07-Microcontroller-Code/microcontroller-code/">
+      
+      
+        <link rel="next" href="../../Appendix/">
+      
+      
+      <link rel="icon" href="../../static/logo304.png">
+      <meta name="generator" content="mkdocs-1.5.3, mkdocs-material-9.5.18">
+            
+
+    
+
+    
+      
+        <title>Hardware V2.0 - EGR 304 Troy Reynolds Data Sheet</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.66ac8b77.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+
+
+  <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#hardware-v20" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="EGR 304 Troy Reynolds Data Sheet" class="md-header__button md-logo" aria-label="EGR 304 Troy Reynolds Data Sheet" data-md-component="logo">
+      
+  <img src="../../static/logo304.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2Z"></path></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            EGR 304 Troy Reynolds Data Sheet
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Hardware V2.0
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5Z"></path></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41Z"></path></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix="">
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/embedded-systems-design/EGR304TroyReynoldsDataSheet" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+    
+  
+  Welcome
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../01-Block-Diagram/Block-Diagram/" class="md-tabs__link">
+          
+  
+    
+  
+  01 Block Diagram
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../02-Component-Selection/Component-Selection/" class="md-tabs__link">
+          
+  
+    
+  
+  02 Component Selection
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../03-BOM/BOM/" class="md-tabs__link">
+          
+  
+    
+  
+  03 BOM
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../04-Schematic/schematic/" class="md-tabs__link">
+          
+  
+    
+  
+  04 Schematic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../05-Power-Budget/Power-Budget/" class="md-tabs__link">
+          
+  
+    
+  
+  05 Power Budget
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../06-PCB/pcb/" class="md-tabs__link">
+          
+  
+    
+  
+  06 PCB
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../07-Microcontroller-Code/microcontroller-code/" class="md-tabs__link">
+          
+  
+    
+  
+  07 Microcontroller Code
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+    
+  
+  08 Hardware V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../Appendix/" class="md-tabs__link">
+          
+  
+    
+  
+  Appendix
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="EGR 304 Troy Reynolds Data Sheet" class="md-nav__button md-logo" aria-label="EGR 304 Troy Reynolds Data Sheet" data-md-component="logo">
+      
+  <img src="../../static/logo304.svg" alt="logo">
+
+    </a>
+    EGR 304 Troy Reynolds Data Sheet
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/embedded-systems-design/EGR304TroyReynoldsDataSheet" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"></path></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix="">
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Welcome
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../01-Block-Diagram/Block-Diagram/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    01 Block Diagram
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../02-Component-Selection/Component-Selection/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    02 Component Selection
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../03-BOM/BOM/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    03 BOM
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../04-Schematic/schematic/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    04 Schematic
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../05-Power-Budget/Power-Budget/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    05 Power Budget
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../06-PCB/pcb/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    06 PCB
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-Microcontroller-Code/microcontroller-code/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    07 Microcontroller Code
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" checked="">
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    08 Hardware V2
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            08 Hardware V2
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Hardware V2.0
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Hardware V2.0
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-finalize-the-amplifier-gain-before-pcb-fabrication" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Finalize the Amplifier Gain Before PCB Fabrication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-improve-analog-signal-test-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Improve Analog Signal Test Access
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-improve-load-cell-connector-labeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Improve Load-Cell Connector Labeling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-improve-team-connector-labeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Improve Team Connector Labeling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-improve-analog-and-digital-layout-separation" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Improve Analog and Digital Layout Separation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-improve-ground-routing" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Improve Ground Routing
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-improve-power-regulation-and-thermal-margin" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Improve Power Regulation and Thermal Margin
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-make-calibration-easier" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Make Calibration Easier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-add-more-flexible-analog-gain-adjustment" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Add More Flexible Analog Gain Adjustment
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-improve-overall-serviceability" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Improve Overall Serviceability
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-v20-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hardware V2.0 Summary
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../Appendix/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Appendix
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      Overview
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-finalize-the-amplifier-gain-before-pcb-fabrication" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. Finalize the Amplifier Gain Before PCB Fabrication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-improve-analog-signal-test-access" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. Improve Analog Signal Test Access
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-improve-load-cell-connector-labeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. Improve Load-Cell Connector Labeling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-improve-team-connector-labeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. Improve Team Connector Labeling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-improve-analog-and-digital-layout-separation" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Improve Analog and Digital Layout Separation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-improve-ground-routing" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. Improve Ground Routing
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-improve-power-regulation-and-thermal-margin" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. Improve Power Regulation and Thermal Margin
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-make-calibration-easier" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. Make Calibration Easier
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-add-more-flexible-analog-gain-adjustment" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. Add More Flexible Analog Gain Adjustment
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-improve-overall-serviceability" class="md-nav__link">
+    <span class="md-ellipsis">
+      10. Improve Overall Serviceability
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-v20-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hardware V2.0 Summary
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/embedded-systems-design/EGR304TroyReynoldsDataSheet/edit/main/docs/08-Hardware-V2/hardware-v2.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4v-2m10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1 2.1 2.1Z"></path></svg>
+    </a>
+  
+  
+
+
+<h1 id="hardware-v20">Hardware V2.0</h1>
+<h2 id="overview">Overview</h2>
+<p>The final Liquid Amount Sensing subsystem successfully demonstrated the ability to detect changes in load using an external 1 kg load cell, MCP6004 analog amplifier, and PIC18F57Q43 Curiosity Nano.</p>
+<p>Although the final hardware was functional, several improvements could be made in a second version of the PCB. These changes would improve measurement reliability, simplify testing and assembly, and make the subsystem easier to integrate with the rest of the Fill-A-Bot.</p>
+<p>The final Version 1.0 measurement path is:</p>
+<p><strong>Adafruit 4540 Load Cell → MCP6004 Analog Amplifier → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
+<p>The following improvements would be considered for a Hardware V2.0 design.</p>
+<h2 id="1-finalize-the-amplifier-gain-before-pcb-fabrication">1. Finalize the Amplifier Gain Before PCB Fabrication</h2>
+<p>One of the most important changes made during hardware testing was the second-stage amplifier gain.</p>
+<p>The original schematic used:</p>
+<p><strong>R9 = 1 kΩ</strong></p>
+<p><strong>R10 = 39 kΩ</strong></p>
+<p>This produced:</p>
+<p><strong>G2 = 1 + (39 kΩ / 1 kΩ) = 40 V/V</strong></p>
+<p>Combined with the first-stage gain of approximately 20.1 V/V, the original total gain was:</p>
+<p><strong>G_TOTAL = 20.1 × 40 = 804 V/V</strong></p>
+<p>During development, R10 was changed to:</p>
+<p><strong>R10 = 18 kΩ</strong></p>
+<p>The final second-stage gain became:</p>
+<p><strong>G2 = 1 + (18 kΩ / 1 kΩ) = 19 V/V</strong></p>
+<p>Therefore:</p>
+<p><strong>G_TOTAL = 20.1 × 19 ≈ 382 V/V</strong></p>
+<p>The lower gain provides significantly more analog output headroom and reduces the possibility of saturating the amplifier or microcontroller ADC input.</p>
+<p>For Hardware V2.0, the schematic and PCB would be designed from the beginning with the final <strong>18 kΩ R10</strong> value.</p>
+<p>This would eliminate the need for a component-value modification after PCB fabrication.</p>
+<h2 id="2-improve-analog-signal-test-access">2. Improve Analog Signal Test Access</h2>
+<p>The load-cell signal is very small before amplification, which makes debugging the analog signal path important.</p>
+<p>The current PCB includes several test points, including access to power and amplifier-related signals. These test points were useful during hardware verification.</p>
+<p>For Hardware V2.0, additional clearly labeled test points would be placed directly at important stages of the measurement path:</p>
+<ul>
+<li>Load-cell A+</li>
+<li>Load-cell A−</li>
+<li>First amplifier-stage output</li>
+<li>Final amplifier output</li>
+<li>RB0 / ANB0 ADC input</li>
+<li>+5 V</li>
+<li>GND</li>
+</ul>
+<p>This would make it easier to measure the signal at each stage and determine where a problem occurs.</p>
+<p>The improved debugging path would be:</p>
+<p><strong>Load Cell → Input Test Points → Stage 1 → Stage 1 Test Point → Stage 2 → ADC Test Point → PIC18F57Q43</strong></p>
+<h2 id="3-improve-load-cell-connector-labeling">3. Improve Load-Cell Connector Labeling</h2>
+<p>The load cell uses four connections:</p>
+<ul>
+<li>E+</li>
+<li>E−</li>
+<li>A+</li>
+<li>A−</li>
+</ul>
+<p>Correct wiring is important because reversing excitation or differential measurement connections can produce incorrect measurements or reverse the direction of the measured signal.</p>
+<p>For Hardware V2.0, the PCB silkscreen would clearly identify all four load-cell connector positions directly next to the connector.</p>
+<p>Additional markings could identify:</p>
+<p><strong>E+ | E− | A+ | A−</strong></p>
+<p>This would make assembly and troubleshooting easier and reduce the possibility of wiring the external load cell incorrectly.</p>
+<h2 id="4-improve-team-connector-labeling">4. Improve Team Connector Labeling</h2>
+<p>The team communication connector uses:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;"><strong>Pin</strong></th>
+<th><strong>Signal</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>C1</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>C0</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>S1</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>S0</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>NC</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>NC</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>NC</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>GND</td>
+</tr>
+</tbody>
+</table>
+<p>For Hardware V2.0, these signal names would be printed more clearly on the PCB silkscreen near J5.</p>
+<p>A clear Pin 1 indicator would also be added.</p>
+<p>This would make it easier to verify ribbon-cable orientation and reduce the possibility of connecting the team cable backwards.</p>
+<h2 id="5-improve-analog-and-digital-layout-separation">5. Improve Analog and Digital Layout Separation</h2>
+<p>The load-cell measurement begins as a very small differential analog signal, while the PIC18F57Q43 and team interface contain digital signals that can switch between LOW and HIGH states.</p>
+<p>For Hardware V2.0, the PCB layout would provide greater physical separation between the sensitive load-cell amplifier circuitry and the digital communication traces.</p>
+<p>The analog section would be grouped around:</p>
+<ul>
+<li>Load-cell connector</li>
+<li>MCP6004</li>
+<li>Gain-setting resistors</li>
+<li>Analog filtering</li>
+<li>ADC input</li>
+</ul>
+<p>The digital section would be grouped around:</p>
+<ul>
+<li>PIC18F57Q43</li>
+<li>C1/C0</li>
+<li>S1/S0</li>
+<li>Status LED</li>
+<li>GPIO expansion</li>
+</ul>
+<p>This separation could reduce unwanted electrical noise coupling into the low-level load-cell signal.</p>
+<h2 id="6-improve-ground-routing">6. Improve Ground Routing</h2>
+<p>The current PCB uses a ground copper zone to provide a common ground connection.</p>
+<p>For Hardware V2.0, the ground layout would be reviewed specifically around the analog amplifier and load-cell input circuitry.</p>
+<p>Sensitive analog return paths would be kept short and direct, while digital return currents would be kept away from the low-level load-cell input where practical.</p>
+<p>Additional ground vias could also be used where appropriate to improve the connection between ground regions.</p>
+<p>This could improve measurement stability and reduce noise in the ADC reading.</p>
+<h2 id="7-improve-power-regulation-and-thermal-margin">7. Improve Power Regulation and Thermal Margin</h2>
+<p>The subsystem uses an L78M05CV linear regulator to convert the external input voltage to 5 V.</p>
+<p>The final power budget estimated a design requirement of approximately:</p>
+<p><strong>84.95 mA</strong></p>
+<p>The estimated regulator dissipation is:</p>
+<p><strong>0.340 W at 9 V input</strong></p>
+<p>and:</p>
+<p><strong>0.595 W at 12 V input</strong></p>
+<p>The 12 V condition therefore produces significantly more heat.</p>
+<p>For Hardware V2.0, one improvement would be to design the subsystem around a lower input voltage when possible or evaluate a more efficient voltage-regulation method.</p>
+<p>A switching regulator could reduce the amount of input power converted directly into heat, especially when operating from the maximum input voltage.</p>
+<h2 id="8-make-calibration-easier">8. Make Calibration Easier</h2>
+<p>The final system uses software to establish a zero reference and determine whether the measured load has crossed a programmed threshold.</p>
+<p>For Hardware V2.0, calibration could be made easier by providing dedicated firmware support for recording ADC values with known weights.</p>
+<p>For example, the user could:</p>
+<ol>
+<li>Remove all weight and press TARE/ZERO.</li>
+<li>Place a known calibration weight on the load cell.</li>
+<li>Record the corresponding ADC measurement.</li>
+<li>Calculate the ADC-counts-per-gram calibration value.</li>
+<li>Store the calibration value for normal operation.</li>
+</ol>
+<p>This would make the weight measurement more accurate than relying only on theoretical amplifier gain.</p>
+<h2 id="9-add-more-flexible-analog-gain-adjustment">9. Add More Flexible Analog Gain Adjustment</h2>
+<p>The final hardware uses fixed resistor values to establish the amplifier gain.</p>
+<p>For Hardware V2.0, the second amplifier stage could be designed to make gain adjustment easier.</p>
+<p>Possible options include:</p>
+<ul>
+<li>Providing multiple resistor footprints</li>
+<li>Providing a jumper-selectable gain</li>
+<li>Adding a small calibration potentiometer where appropriate</li>
+<li>Designing around a final experimentally verified fixed gain before fabrication</li>
+</ul>
+<p>This would make it easier to compensate for differences between theoretical and measured load-cell output.</p>
+<h2 id="10-improve-overall-serviceability">10. Improve Overall Serviceability</h2>
+<p>A major goal of Hardware V2.0 would be to make the PCB easier to assemble, test, and repair.</p>
+<p>Improvements would include:</p>
+<ul>
+<li>Clearer component labels</li>
+<li>Clear connector pin labels</li>
+<li>More accessible test points</li>
+<li>Better separation of analog and digital sections</li>
+<li>Clear Pin 1 indicators</li>
+<li>Finalized resistor values before fabrication</li>
+<li>Easier access to important power and measurement signals</li>
+</ul>
+<p>These changes would reduce troubleshooting time and make the subsystem easier for another engineer to understand and maintain.</p>
+<h2 id="hardware-v20-summary">Hardware V2.0 Summary</h2>
+<p>The original Liquid Amount Sensing PCB demonstrated the required signal path:</p>
+<p><strong>Load Cell → MCP6004 → PIC18F57Q43</strong></p>
+<p>and provided communication with the Fill-A-Bot main controller through:</p>
+<p><strong>C1/C0 → PIC18F57Q43 → S1/S0</strong></p>
+<p>The most important Hardware V2.0 improvements would be:</p>
+<ol>
+<li>Design the PCB with the final <strong>18 kΩ R10</strong> and approximately <strong>382 V/V gain</strong> from the beginning.</li>
+<li>Add and improve test points throughout the analog measurement path.</li>
+<li>Improve load-cell and team-connector silkscreen labeling.</li>
+<li>Improve separation between sensitive analog circuitry and digital signals.</li>
+<li>Improve ground routing and analog return paths.</li>
+<li>Evaluate improvements to the 5 V regulator for lower thermal dissipation.</li>
+<li>Make calibration and gain adjustment easier.</li>
+</ol>
+<p>These changes would preserve the basic architecture of the working subsystem while improving reliability, testability, calibration, and ease of integration.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12Z"></path></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="../../07-Microcontroller-Code/microcontroller-code/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Microcontroller Code">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12Z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Microcontroller Code
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../Appendix/" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix - Main Page">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Appendix - Main Page
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11H4Z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright © 2025 team-name-here
+    </div>
+  
+  
+</div>
+      
+        <div class="md-social">
+  
+    
+    
+    
+    
+    <a href="/2025_fall" target="_blank" rel="noopener" title="2023 Site" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M64 464c-8.8 0-16-7.2-16-16V64c0-8.8 7.2-16 16-16h160v80c0 17.7 14.3 32 32 32h80v288c0 8.8-7.2 16-16 16H64zM64 0C28.7 0 0 28.7 0 64v384c0 35.3 28.7 64 64 64h256c35.3 0 64-28.7 64-64V154.5c0-17-6.7-33.3-18.7-45.3l-90.6-90.5C262.7 6.7 246.5 0 229.5 0H64zm97 289c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0L79 303c-9.4 9.4-9.4 24.6 0 33.9l48 48c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-31-31 31-31zm96-34c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l31 31-31 31c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l48-48c9.4-9.4 9.4-24.6 0-33.9l-48-48z"></path></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "toc.follow", "navigation.top", "navigation.path", "navigation.indexes", "navigation.prune", "content.action.edit", "navigation.footer"], "search": "../../assets/javascripts/workers/search.b8dbb3d2.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.3220b9d7.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
