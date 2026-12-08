@@ -871,9 +871,99 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#hardware-verification-code" class="md-nav__link">
+  <a href="#final-microcontroller-pin-configuration" class="md-nav__link">
     <span class="md-ellipsis">
-      Hardware Verification Code
+      Final Microcontroller Pin Configuration
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adc-measurement" class="md-nav__link">
+    <span class="md-ellipsis">
+      ADC Measurement
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hardware Verification
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      Team Communication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weight-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Commands
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weight-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Status
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team-connector" class="md-nav__link">
+    <span class="md-ellipsis">
+      Team Connector
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#communication-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Communication Verification
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tare-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tare / Zero
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#software-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Software Operation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verification Summary
     </span>
   </a>
   
@@ -1088,9 +1178,99 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#hardware-verification-code" class="md-nav__link">
+  <a href="#final-microcontroller-pin-configuration" class="md-nav__link">
     <span class="md-ellipsis">
-      Hardware Verification Code
+      Final Microcontroller Pin Configuration
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adc-measurement" class="md-nav__link">
+    <span class="md-ellipsis">
+      ADC Measurement
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hardware Verification
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team-communication" class="md-nav__link">
+    <span class="md-ellipsis">
+      Team Communication
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weight-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Commands
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#weight-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weight Status
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#team-connector" class="md-nav__link">
+    <span class="md-ellipsis">
+      Team Connector
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#communication-verification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Communication Verification
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tare-zero" class="md-nav__link">
+    <span class="md-ellipsis">
+      Tare / Zero
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#software-operation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Software Operation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verification-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Verification Summary
     </span>
   </a>
   
@@ -1130,20 +1310,281 @@
 
 <h1 id="microcontroller-code">Microcontroller Code</h1>
 <h2 id="overview">Overview</h2>
-<p>The Liquid Amount Sensing subsystem uses a Microchip PIC18F57Q43 Curiosity Nano to read the amplified analog signal from the load-cell circuitry.</p>
-<p>The load-cell signal is amplified by the MCP6004 circuitry and connected to the PIC18F57Q43 through the Load_Cell analog input on RB0.</p>
-<p>The microcontroller code was developed using MPLAB X IDE and MPLAB Code Configurator (MCC).</p>
-<h2 id="hardware-verification-code">Hardware Verification Code</h2>
-<p>The hardware verification program was used to confirm that the PIC18F57Q43 could successfully read changes in the amplified load-cell signal.</p>
-<p>At startup, the program takes an initial no-load ADC measurement as a zero reference. The microcontroller then continuously reads the amplified load-cell signal through the ADC.</p>
-<p>When the ADC measurement increases above the zero reference by the programmed threshold, the subsystem status LED is turned on. When the measurement is below the threshold, the status LED is turned off.</p>
-<p>This verifies the complete sensor signal path:</p>
-<p><strong>Load Cell → MCP6004 Amplifier → Load_Cell Analog Signal → PIC18F57Q43 ADC → Status LED</strong></p>
-<p>The verification demonstrated that the microcontroller could detect a change in the amplified load-cell signal.</p>
+<p>The Liquid Amount Sensing subsystem uses a Microchip PIC18F57Q43 Curiosity Nano to process the amplified analog signal from the load-cell circuitry and communicate the resulting weight status to the Fill-A-Bot main controller.</p>
+<p>The load-cell signal is amplified by the MCP6004 circuitry and connected to the PIC18F57Q43 through:</p>
+<p><strong>Load_Cell → RB0 / ANB0</strong></p>
+<p>The microcontroller firmware was developed using MPLAB X IDE and MPLAB Code Configurator (MCC).</p>
+<p>The final software performs three main functions:</p>
+<ul>
+<li>Reads and averages the amplified load-cell ADC signal</li>
+<li>Determines whether the measured load has crossed the programmed threshold</li>
+<li>Sends the resulting status to the Fill-A-Bot main controller using S1 and S0</li>
+</ul>
+<h2 id="final-microcontroller-pin-configuration">Final Microcontroller Pin Configuration</h2>
+<p>The final MCC configuration uses the following signals:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Function</strong></th>
+<th><strong>PIC Pin</strong></th>
+<th><strong>Direction</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Load-cell ADC</td>
+<td>RB0 / ANB0</td>
+<td>Analog input</td>
+</tr>
+<tr>
+<td>Tare/Zero</td>
+<td>RA0</td>
+<td>Digital input</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>RA3</td>
+<td>Input from main controller</td>
+</tr>
+<tr>
+<td>C0</td>
+<td>RA4</td>
+<td>Input from main controller</td>
+</tr>
+<tr>
+<td>Status LED</td>
+<td>RC1</td>
+<td>Digital output</td>
+</tr>
+<tr>
+<td>S0</td>
+<td>RC7</td>
+<td>Output to main controller</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>RE2</td>
+<td>Output to main controller</td>
+</tr>
+</tbody>
+</table>
+<p>The load-cell measurement is read through the internal ADC on <strong>RB0 / ANB0</strong>.</p>
+<p>C1 and C0 provide command inputs from the main controller, while S1 and S0 provide status outputs from the Liquid Amount Sensing subsystem.</p>
+<h2 id="adc-measurement">ADC Measurement</h2>
+<p>The firmware reads the amplified load-cell signal using the PIC18F57Q43 internal ADC.</p>
+<p>To reduce noise, multiple ADC measurements are averaged together before the value is used by the program.</p>
+<p>The measurement path is:</p>
+<p><strong>Adafruit 4540 Load Cell → MCP6004 → Load_Cell → RB0 / ANB0 → PIC18F57Q43 ADC</strong></p>
+<p>At startup, the firmware allows the analog circuitry to settle and then records an initial ADC measurement as the zero reference.</p>
+<p>Subsequent ADC measurements are compared with this zero reference to detect an applied load.</p>
+<h2 id="hardware-verification">Hardware Verification</h2>
+<p>The subsystem was first tested independently using the status LED.</p>
+<p>With no load applied, the measured ADC value remains near the stored zero reference.</p>
+<p>When sufficient force is applied to the load cell and the ADC measurement crosses the programmed threshold, the status LED changes state.</p>
+<p>This test verified the complete local signal path:</p>
+<p><strong>Load Cell → MCP6004 Amplifier → RB0 / ANB0 → PIC18F57Q43 ADC → Status LED</strong></p>
+<p>The successful LED test demonstrated that the microcontroller could detect changes in the amplified load-cell signal.</p>
+<h2 id="team-communication">Team Communication</h2>
+<p>The final firmware communicates the load-cell state to the Fill-A-Bot main controller.</p>
+<p>The team interface uses four direct digital signals:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Signal</strong></th>
+<th><strong>PIC Pin</strong></th>
+<th><strong>Direction</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>RA3</td>
+<td>Main Controller → Liquid Amount Sensing</td>
+</tr>
+<tr>
+<td>C0</td>
+<td>RA4</td>
+<td>Main Controller → Liquid Amount Sensing</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>RE2</td>
+<td>Liquid Amount Sensing → Main Controller</td>
+</tr>
+<tr>
+<td>S0</td>
+<td>RC7</td>
+<td>Liquid Amount Sensing → Main Controller</td>
+</tr>
+</tbody>
+</table>
+<p>The boards also share a common ground through Pin 8 of the team connector.</p>
+<h2 id="weight-commands">Weight Commands</h2>
+<p>C1 and C0 form a two-bit command from the Fill-A-Bot main controller.</p>
+<p>The command determines the requested weight target.</p>
+<table>
+<thead>
+<tr>
+<th><strong>C1 C0</strong></th>
+<th><strong>Target</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>100 g</td>
+</tr>
+<tr>
+<td>01</td>
+<td>200 g</td>
+</tr>
+<tr>
+<td>10</td>
+<td>300 g</td>
+</tr>
+<tr>
+<td>11</td>
+<td>400 g</td>
+</tr>
+</tbody>
+</table>
+<p>The command path is:</p>
+<p><strong>Main Controller → C1/C0 → RA3/RA4 → PIC18F57Q43</strong></p>
+<h2 id="weight-status">Weight Status</h2>
+<p>S1 and S0 form a two-bit status output from the Liquid Amount Sensing subsystem.</p>
+<table>
+<thead>
+<tr>
+<th><strong>S1 S0</strong></th>
+<th><strong>Status</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00</td>
+<td>Not ready</td>
+</tr>
+<tr>
+<td>01</td>
+<td>Below target</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Target reached</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Error</td>
+</tr>
+</tbody>
+</table>
+<p>The status path is:</p>
+<p><strong>PIC18F57Q43 → RE2/RC7 → S1/S0 → Main Controller</strong></p>
+<p>During startup, the outputs are placed in the:</p>
+<p><strong>00 = Not Ready</strong></p>
+<p>state.</p>
+<p>During normal measurement, the subsystem can report:</p>
+<p><strong>01 = Below Target</strong></p>
+<p>or:</p>
+<p><strong>10 = Target Reached</strong></p>
+<p>The target-reached state tells the main controller that the requested amount of liquid has been detected.</p>
+<h2 id="team-connector">Team Connector</h2>
+<p>The software signals correspond to the following J5 connector pins:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;"><strong>J5 Pin</strong></th>
+<th><strong>Signal</strong></th>
+<th><strong>Function</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>C1</td>
+<td>Weight command bit 1</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>C0</td>
+<td>Weight command bit 0</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>S1</td>
+<td>Weight status bit 1</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>S0</td>
+<td>Weight status bit 0</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td>NC</td>
+<td>Unused</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td>GND</td>
+<td>Common ground</td>
+</tr>
+</tbody>
+</table>
+<p>The team connector carries the communication signals and common ground. It does not provide the main power for the subsystem.</p>
+<h2 id="communication-verification">Communication Verification</h2>
+<p>The S1 and S0 outputs were verified directly at J5.</p>
+<p>For the below-target state:</p>
+<p><strong>S1 S0 = 01</strong></p>
+<p>S1 remains LOW while S0 is HIGH.</p>
+<p>For the target-reached state:</p>
+<p><strong>S1 S0 = 10</strong></p>
+<p>S1 becomes HIGH while S0 becomes LOW.</p>
+<p>The local status LED also provides a visual indication of the firmware state.</p>
+<p>This verifies the communication path:</p>
+<p><strong>Load Cell → MCP6004 → PIC18F57Q43 → S1/S0 → Team Connector → Main Controller</strong></p>
+<h2 id="tare-zero">Tare / Zero</h2>
+<p>The subsystem includes a tare/zero pushbutton connected to <strong>RA0</strong>.</p>
+<p>The input is active LOW.</p>
+<p>When the button is pressed, the software records the current ADC measurement as the new zero reference.</p>
+<p>This allows the subsystem to remove the weight of an empty container before measuring the liquid added to it.</p>
+<h2 id="software-operation">Software Operation</h2>
+<p>The overall firmware sequence is:</p>
+<ol>
+<li>Initialize the PIC18F57Q43 peripherals and GPIO.</li>
+<li>Set S1 and S0 to the safe startup state.</li>
+<li>Allow the load-cell amplifier to settle.</li>
+<li>Record the initial ADC value as the zero reference.</li>
+<li>Continuously average load-cell ADC measurements.</li>
+<li>Read the C1/C0 command inputs.</li>
+<li>Determine the requested weight target.</li>
+<li>Compare the measured load with the target.</li>
+<li>Set S1/S0 to indicate the current status.</li>
+<li>Update the local status LED.</li>
+<li>Repeat continuously.</li>
+</ol>
+<p>The overall software signal flow is:</p>
+<p><strong>C1/C0 Command → PIC18F57Q43 → Load-Cell Measurement → Status Decision → S1/S0</strong></p>
+<h2 id="verification-summary">Verification Summary</h2>
+<p>The final microcontroller implementation provides the connection between the analog load-cell hardware and the Fill-A-Bot main controller.</p>
+<p>The complete subsystem path is:</p>
+<p><strong>Adafruit 4540 Load Cell → MCP6004 Amplifier → RB0 / ANB0 → PIC18F57Q43 → S1/S0 → Main Controller</strong></p>
+<p>The local status LED provides an additional indication of the firmware state.</p>
+<p>This allows the Liquid Amount Sensing subsystem to provide sensor information to another subsystem in the Fill-A-Bot.</p>
 <h2 id="mplab-x-project">MPLAB X Project</h2>
-<p>The complete MPLAB X project used for subsystem hardware verification is available below.</p>
+<p>The complete MPLAB X project for the Liquid Amount Sensing subsystem is available below.</p>
 <p>The project was packaged directly from MPLAB X using the Package function.</p>
-<p><a href="../TReynolds_Liquid_Amount_Sensing.zip">Download the Liquid Amount Sensing Microcontroller Code</a></p>
+<p><a href="../TReynolds_Liquid_Amount_Sensing.zip">Download the Final Liquid Amount Sensing Microcontroller Code</a></p>
 
 
 
